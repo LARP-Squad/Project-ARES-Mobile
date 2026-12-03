@@ -1,0 +1,111 @@
+<!--HELMET DESC-->
+
+@mich2000_tan_desc=Modular Integrated Communications Helmet.\n\nAlthough a little bulky, the MICH-2000 serves as great protection and headborne device mount.\n\nColor: Tan.\nIn service 2001-2015
+@mich2000_black_desc=Modular Integrated Communications Helmet.\n\nAlthough a little bulky, the MICH-2000 serves as great protection and headborne device mount, these have been in Regiment for ages and are starting to look a little worn.\n\nColor: Blackish\nIn service 2001-2015
+@mich2000_forestpaint_desc=Modular Integrated Communications Helmet.\n\nAlthough a little bulky, the MICH-2000 serves as great protection and headborne device mount. Throwing them around, bashing them on the doorframes of vicks, and ducking too close to breaching charges has them looking pretty rough.\n\nColor: Painted\nIn service 2001-2015
+@mich2000_covered_desc=Modular Integrated Communications Helmet.\n\nEventually our trusty helmets have built up too many coats of paint and we can't just keep spraying them anymore.\n\nThe Regiment has resorted to these fabric covers, and yes they were a b**** to get on.\n\nColor: Multicam\nIn service: 2011-2013
+
+@airframe_tan_desc=Crye Precision AirFrame helmet with a two piece overlapping shell allowing ventilation.\n\nColor: Tan.\nIn service: 2012-Present
+@airframe_covered_desc=Crye Precision AirFrame helmet with a two piece overlapping shell allowing ventilation.\n\nColor: Tan/Multicam.\nIn service: 2012-Present
+@airframe_green_desc=Crye Precision AirFrame helmet with a two piece overlapping shell allowing ventilation.\n\nColor: Olive Drab.\nIn service: 2012-Present
+@airframe_snakeskin_desc=Crye Precision AirFrame helmet with a two piece overlapping shell allowing ventilation.\n\nColor: Snakeskin.\nIn service: 2012-Present
+
+@fastxp_tan_desc=Gentex Ops-Core FAST XP/High Cut.\n\nOne of the most commonly fielded helmets in the last decade.\nhigh cut and lightweight.\nSports ARC rails on either side for mounting accessories and 100MPH tape for cable management.\n\nColor: Desert Tan\nIn service: 2009-Present
+@fastxp_covered_desc=Gentex Ops-Core FAST XP/High Cut.\n\nOne of the most commonly fielded helmets in the last decade.\nhigh cut and lightweight.\nSports ARC rails on either side for mounting accessories and 100MPH tape for cable management.\n\nColor: Desert Tan/Multicam\nIn service: 2009-Present
+@fastxp_mc_desc=Gentex Ops-Core FAST XP/High Cut.\n\nOne of the most commonly fielded helmets in the last decade.\nhigh cut and lightweight.\nSports ARC rails on either side for mounting accessories and 100MPH tape for cable management.\n\nColor: Multicam\nIn service: 2011-Present
+@fastxp_mccovered_desc=Gentex Ops-Core FAST XP/High Cut.\n\nOne of the most commonly fielded helmets in the last decade.\nhigh cut and lightweight.\nSports ARC rails on either side for mounting accessories and 100MPH tape for cable management.\n\nColor: Multicam\nIn service: 2015-Present
+@fastxp_aor1_desc=Gentex Ops-Core FAST XP/High Cut.\n\nOne of the most commonly fielded helmets in the last decade.\nhigh cut and lightweight.\nSports ARC rails on either side for mounting accessories and 100MPH tape for cable management.\n\nColor: AOR1\nIn service: 2011-Present
+@fastxp_aor2_desc=Gentex Ops-Core FAST XP/High Cut.\n\nOne of the most commonly fielded helmets in the last decade.\nhigh cut and lightweight.\nSports ARC rails on either side for mounting accessories and 100MPH tape for cable management.\n\nColor: AOR2\nIn service: 2011-Present
+
+@fastmt_tan_desc=Gentex Ops-Core FAST MT/Maritime Cut.\n\nOffers a little less side protection than the XP in favor of reduced weight and a more aggressive profile.\n\nColor: Desert Tan\nIn service: 2011-Present.
+@fastmt_covered_desc=Gentex Ops-Core FAST MT/Maritime Cut.\n\nOffers a little less side protection than the XP in favor of reduced weight and a more aggressive profile.\n\nColor: Multicam Cover\nIn service: 2011-Present.
+@fastmt_camo_desc=Gentex Ops-Core FAST MT/Maritime Cut.\n\nOffers a little less side protection than the XP in favor of reduced weight and a more aggressive profile. Rangers are known to place camo net scrim devices on their helmets when conducting recon missions.\n\nColor: Camo Netting Scrim\nIn service: 2011-Present
+@fastmt_snakeskin_desc=Gentex Ops-Core FAST MT/Maritime Cut.\n\nOffers a little less side protection than the XP in favor of reduced weight and a more aggressive profile.\n\nColor: Snakeskin.\nIn service: 2011-Present.
+@fastmt_aor1_desc=Gentex Ops-Core FAST MT/Maritime Cut.\n\nOffers a little less side protection than the XP in favor of reduced weight and a more aggressive profile.\n\nColor: AOR1.\nIn service: 2011-Present.
+
+@fastfths_tan_desc=Gentex Ops-Core FAST FTHS Ground Ballistic Helmet.\n\nUSSOCOM's newest bucket, a spin on the FAST SF, Offers the same profile as the FAST MT and jagged velcro pieces to aid in signature concealment.\n\nColor: Tan 499\nIn service: 2020-Present
+@fastfths_tancovered_desc=Gentex Ops-Core FAST FTHS Ground Ballistic Helmet.\n\nUSSOCOM's newest bucket, a spin on the FAST SF, Offers the same profile as the FAST MT and jagged velcro pieces to aid in signature concealment.\n\nColor: Tan 499/Multicam\nIn service: 2020-Present
+@fastfths_snakeskin_desc=Gentex Ops-Core FAST FTHS Ground Ballistic Helmet.\n\nMembers of our ODA have been temporarily assigned to CTAC aka "Kill Cell", an elite team of operators deployed to eliminate top secret hard targets.\n\nColor: Custom Black\nIn service: 2020-Present
+@fastfths_gray_desc=Gentex Ops-Core FAST FTHS Ground Ballistic Helmet.\n\nUSSOCOM's newest bucket, a spin on the FAST SF.\nOffers the same profile as the FAST MT and jagged velcro pieces to aid in signature concealment.\n\nColor: Gray.\nIn service: 2020-Present
+@fastfths_graycovered_desc=Gentex Ops-Core FAST FTHS Ground Ballistic Helmet.\n\nUSSOCOM's newest bucket, a spin on the FAST SF.\nOffers the same profile as the FAST MT and jagged velcro pieces to aid in signature concealment.\n\nColor: Gray/Multicam\nIn service: 2020-Present
+@fastfths_mc_desc=Gentex Ops-Core FAST FTHS Ground Ballistic Helmet.\n\nUSSOCOM's newest bucket, a spin on the FAST SF.\nOffers the same profile as the FAST MT and jagged velcro pieces to aid in signature concealment.\n\nColor: Multicam.\nIn service: 2020-Present
+
+<!--HELMET NAMES-->
+
+@mich2000_tan_name=MICH 2000
+@mich2000_black_name=MICH 2000
+@mich2000_forestpaint_name=MICH 2000
+@mich2000_covered_name=MICH 2000 Covered
+
+@airframe_tan_name=AirFrame
+@airframe_covered_name=AirFrame
+@airframe_green_name=AirFrame
+@airframe_snakeskin_name=AirFrame
+
+@fastxp_tan_name=FAST XP
+@fastxp_covered_name=FAST XP
+@fastxp_mc_name=FAST XP Multicam
+@fastxp_aor1_name=FAST XP AOR1
+@fastxp_aor2_name=FAST XP AOR2
+
+@fastmt_tan_name=FAST MT
+@fastmt_covered_name=FAST MT
+@fastmt_snakeskin_name=FAST MT
+@fastmt_aor1_name=FAST MT
+@fastmt_camo_name=FAST MT Recce
+
+@fastfths_tan_name=FTHS GBH
+@fastfths_covered_name=FTHS GBH
+@fastfths_snakeskin_name=FTHS Kill Cell
+@fastfths_mc_name=FTHS GBH
+
+<!--NVG-->
+
+@pvs14_desc=Single-Tube green phosphor Night Vision Goggles.\n\nDue to its single-tube design, the PVS-14 only provides picture on one eye unless installed on a dual-bridge. The tube has a 40 degree field of view.\n\nPermits observation of the enemy in the dark while remaining hidden.
+@pvs14_name=AN/PVS-14
+
+@pvs15_desc=Advanced 3rd-generation dual tube technology transforms us into wizards with guns.\n\nOffers depth perception and a 60 degree total field of view from both tubes, but image quality is still not good enough to PID out past 30m.
+@pvs15_name=AN/PVS-15
+
+@pvs31_desc=Newer Go-to Dual-Tube white phosphor Night Vision Goggles.\n\nOffers depth perception and a 60 degree total field of view from both tubes. The latest Gen III+ components permit unlimited range for target ID.
+@pvs31_name=AN/PVS-31A
+
+@usf_gpnvg_name=GPNVG-18
+@usf_gpnvg_desc=Ruggedized successor to the ANVIS-10.\nIt offers the same wide 97 degree FOV and unlimited depth as its predecessor in a much more durable casing for a steep price of $49,999.\n\nMade famous by the Abbottabad raid by DEVGRU, these phenomenal NODs turn the men of JSOC into four-eyed demons striking terror in the hearts of men in the dead of night.\n\nNowheraki have a name for them... 'Ghor Baba'.
+
+@usf_empty_nvg_name=Empty
+@usf_empty_nvg_desc=On ops that take place in broad daylight with no real chance of going internal, it's best to leave the nods safely in their pouch.
+
+<!--Hats-->
+@usf_boonie_mc_name=Boonie Multicam
+@usf_boonie_mc_desc=Perfect for RECCE and tropical AOs. A classic operator staple.\n\nColor: Multicam
+
+@usf_boonie_m81_name=Boonie M81
+@usf_boonie_m81_desc=Perfect for RECCE and tropical AOs. A classic operator staple.\n\nColor: M81
+
+@usf_ballcap_name=Ballcap
+@usf_ballcap_desc=Despite from looking cool and keeping the hot Nowheraki sun out of your eyes ball caps are also used to distinct yourself from regular boots on the ground personal and to put off any insurgent that may consider taking pop shots at your moving convoy.
+
+@usf_ballcap_reverse_name=Reverse Ballcap
+@usf_ballcap_reverse_desc=For ultra special forces swag take your trusted ball cap and flip it around.
+
+@beret_com_desc=Inspired by the ODA teams teaching them the art of war, the Brigade has switched to green berets, but of a more vivid green.\n\nColor: Green
+@beret_com_nso_desc=As an NCO you get your own special beret, better material and better quality compared to the others but we don't tell them that.\n\nHowever that might be all fine and dandy but you are casting yourself as a high value target.\n\nColor: Black
+@beret_sf_desc=The classic green beret worn famously by US Army Special Forces and origin of why these warriors go by "Green Berets". \n\nColor: Green
+
+@beret_name=Beret
+@beret_com_nso_name=NCO Beret
+
+@usf_pakol_tan_name=Pakol Tan
+@usf_pakol_tan_desc=A popular local hat within local shepherd and warrior cultures.\n\nColor: Tan
+
+@usf_pakol_blk_name=Pakol Black
+@usf_pakol_blk_desc=A popular local hat within local shepherd and warrior cultures.\n\nColor: Black
+
+@usf_bullcap_desc=Standard baseball cap for a lower profile look when ballistic protection is less needed.\n\nAlso suitable for baseball.
+@usf_headgear_empty=Not wearing any protected headgear at all is not the exactly smartest thing in the world, especially if you think you going to catch yourself in a gun fight or in a shrapnel blast.\n\nBut hey at least it will provide a cold breeze to your scalp.
+@rrc_pakol_desc=A men's hat, popular amongst local shepherds and warriors.\n\nGood for shielding yourself from the elements - but not bullets - while also useful for blending right in with the local populace.
+
+@usf_beanie_name=Beanie
+@usf_beanie_desc=Not a uncommon find in millennial and tactiCOOL operators lockers, a simple wool hat thats shows you mean business - or have a large ego.
+Not a uncommon find in millennial and tactiCOOL operators lockers, a simple wool hat thats shows you mean business - or a large ego.\n\nWhile it wont help you blend in as much as rest of the hats but at least fashion takes priority.

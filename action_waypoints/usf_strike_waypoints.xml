@@ -1,0 +1,38 @@
+
+<ActionWaypoints>
+
+
+	<!--Airstrike-->
+		<wp
+		type="ROCKET_LAUNCHER"
+		equipment="Airstrike F18 AresRangers"
+		ui_prefix="data/textures/gui_ingame/waypoints/f18_strike"
+		ttip="@menu_game_airstrike_ttip"
+		ttip_disabled="@menu_generic_cannot_use"
+		ttip_empty="@menu_game_airstrike_none_ttip"/>
+
+		<wp
+		type="ROCKET_LAUNCHER"
+		equipment="Airstrike A10 AresRangers"
+		ui_prefix="data/textures/gui_ingame/waypoints/usf_brrrrr"
+		ttip="@menu_game_airstrike_ttip"
+		ttip_disabled="@menu_generic_cannot_use"
+		ttip_empty="@menu_game_airstrike_none_ttip"/>
+
+		<wp
+		type="ROCKET_LAUNCHER"
+		equipment="Mortar Strike AresRangers"
+		ui_prefix="data/textures/gui_ingame/waypoints/mortar"
+		ttip="@menu_game_usf_mortar_ttip"
+		ttip_disabled="@menu_generic_cannot_use"
+		ttip_empty="@menu_game_usf_mortar_none"/>
+
+		<wp
+			type="ROCKET_LAUNCHER"
+			equipment="Airstrike AC130-105 JSOC"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_support_ac130"
+			ttip="@menu_game_airstrike_ttip"
+			ttip_disabled="@menu_game_airstrike_disabled_ttip"
+			ttip_empty="@menu_game_airstrike_disabled_ttip"/>
+
+</ActionWaypoints>

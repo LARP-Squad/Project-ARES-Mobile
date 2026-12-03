@@ -1,0 +1,38 @@
+<Equipment>
+
+<Disguise name="ISA_Man_Dress_01" inventoryBinding="SupportGear1"
+			tooltip="@usf_man_dress_name"
+			description="@usf_man_dress_desc"
+			img="data/models/equipment/poncho_ui.dds"
+			movie="data/movies/poncho.ogv"
+			quantity="1"
+
+			animationSet="generic_device"
+			discardWithEntityWhenEmpty="DroppedPoncho"
+		>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_isa_shawl.khm" diffuseTex="data/models/humans/attachments/jsoc_isa_shawl_01.dds" windAnimated="1"/>
+
+		<ConcealmentModifier add="5"/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+	</Disguise>
+
+
+	<Disguise name="ISA_Man_Dress_02" inventoryBinding="SupportGear1"
+			tooltip="@usf_man_dress_name"
+			description="@usf_man_dress_desc"
+			img="data/models/equipment/poncho_ui.dds"
+			movie="data/movies/poncho.ogv"
+			quantity="1"
+
+			animationSet="generic_device"
+			discardWithEntityWhenEmpty="DroppedPoncho"
+		>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_isa_shawl.khm" diffuseTex="data/models/humans/attachments/jsoc_isa_shawl_02.dds" windAnimated="1"/>
+
+		<ConcealmentModifier add="5"/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+	</Disguise>
+
+</Equipment>

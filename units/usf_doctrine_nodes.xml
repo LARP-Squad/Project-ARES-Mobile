@@ -1,0 +1,928 @@
+<!--
+
+Doctrine nodes and their effects are defined here for all units.
+
+The relationships between nodes (inheritance, minimum squad level, max points you can put into a
+node) are defined in units.xml, for each unit separately.
+A node can by referenced by the doctrine of multiple units.
+If you change names here, make sure you also change them in units.xml and in gui/doctrine.xml.
+
+Parameters:
+	'name' is the one we reference in units.xml/doctrine.xml, it can have max 48 characters!!!
+	'nameUI' is the one that shows up for the user
+	'description' shows up in the tooltip
+	'texturePrefix' is the texture for this node, but only the prefix. We then add additional suffixes
+like *_normal.dds, *_hover.dds
+
+You can apply doctrine effects on humans directly by adding a <Doctrine name="NodeName"/> in the
+Entity/Human template xml. See the SWAT Leader template for an example
+
+************
+Doctrine nodes can modify any "ModifiableParams" field from attacktypes/equipment. Currently only
+ADDING to existing params is possible. Replacing/Multiplying is not supported, unless specified in
+the param's name.
+
+For Equipment, use <EquipmentModifier />
+	- if 'target' is not specified,
+		- it will apply modifiers once, on the human directly. Used for stuff like
+"suppressionRecoveryAdd", melee bonuses and the global modifiers below
+	- if 'target' is specified, it can point to various things:
+		- every piece of equipment if set to 'all'
+		- the equipment name to which we're gonna apply the modifiers
+		- an entire category of firearms: pistol / rifle / shotgun / rpg (defined in the firearm as
+category="name")
+		- an entire category of equipment, specified by the equipment type: Firearm / Armor / Shield /
+Grenade / SpyCamera / ExplosiveCharge / Lockpick / LockpickMachine / Crowbar / DynamicHammer /
+SuicideBomb / Ammo / Scope / TECTorch / Disguise / Helmet / HelmetNVG / FeetOfSteel
+	There are also a few extra parameters you can add only in <EquipmentModifier /> elements with no
+'target':
+	- conditioning - percent increase in move and turn times. So conditioning="50" will make them move
+50% faster, but still capped by their max move speed
+	- coverPercentAdd - percent increase to default cover protection chance of 50%
+	- efficiencyPercent - percent increase to speed of field skills, like defusing and sabotaging
+	- flinchResistance - less chance to flinch by reducing damage taken by this amount ( so 10
+resistance means a 30dmg hit is considered a 20dmg hit for flinch chance)
+	- beingSpottedRate - percent change to speed at which enemies see through your disguise when being
+suspicious
+	- extraCoverage90 - gives a bonus to 'coveragePercent' on equipped body armor hits in the front 90
+degree arc. Does not affect helmets
+	- extraProtection90 - same, for protectionLevel
+	See !help_equipment.txt for more equipment details, like melee bonuses
+
+For attack types, use <AttackTypeModifier />
+	<AttackTypeModifier target="rifle" minRange="3" maxRange="10" onlyFromCover="true"
+	/>
+	- minRange/maxRange interval needs to be defined and will only apply for attacktypes that cross
+into that interval
+	- if 'target' is not specified, the modifier will get applied to all attack types for all weapons
+	- if 'target' is specified, it can be either of:
+		- the name of a specific firearm
+		- the category of the firearm: pistol / rifle / shotgun / rpg / etc.
+		- the name of a specific scope
+		- the category of the scope (defined in the Scope as category="name")
+		- the name of a specific attack type (in which case the minRange/maxRange interval doesn't need to
+be specified)
+	- if onlyFromCover="true" it will only apply the bonuses while shooter is in cover
+	- if onlyOnSuppressed="true" it will only apply the bonuses when the TARGET is suppressed
+
+	So min/maxRange needs to be specified in all cases except when targeting a specific attack type
+
+************
+You can enable attack types, which will now take precedence over other attack types with the same
+range using:
+	<Enable name="Rangers_SAShotAimedFire_two"/>
+
+	Where in the base weapon you'd have:
+		<AttackTypes>
+			<AttackType name="Rangers_SAShotAimedFire" rangeMeters="7"/>
+			<AttackType name="Rangers_SAShotAimedFire_two" rangeMeters="7" disabled="true"/>
+			...
+		</AttackTypes>
+	You can now consider 'Rangers_SAShotAimedFire' as *disabled*
+
+
+Or you can also enable an attack type with a different range:
+	<Enable name="Rangers_SAShotAimedFire_two"/>
+
+	Where in the base weapon you'd have:
+		<AttackTypes>
+			<AttackType name="Rangers_SAShotAimedFire" rangeMeters="7"/>
+			<AttackType name="Rangers_SAShotAimedFire_two" rangeMeters="9" disabled="true"/>
+			<AttackType name="Rangers_SAShotAimedFireLong" rangeMeters="14"/>
+			...
+		</AttackTypes>
+	The firearm will now use:
+		Rangers_SAShotAimedFire within [0, 7]
+		Rangers_SAShotAimedFire_two within [7, 9]
+		Rangers_SAShotAimedFireLong within[9, 14]
+	Whereas before, it would have used:
+		Rangers_SAShotAimedFire within [0, 7]
+		Rangers_SAShotAimedFireLong within[7, 14]
+
+
+************
+There are also hardcoded skills, which you can set by using:
+	<Enable name="skillName"/>
+
+	Some of them might require a configurable number (we can only do one):
+	<Enable name="extraStuff" value="5"/>
+
+
+CURRENTLY IMPLEMENTED SKILLS:
+	SurvivalRate - campaign only: doubles chance to become incapacitated instead of dying (doubles if 2
+points, increases by 1.5 if one point)
+	PistolTransition - auto-switches to pistol when empty on main
+	SelfFirstAid - campaign only: heals at end of mission instead of next day
+	AdvancedLanguage - enables order to send Civilians to nearest exit / out of the room
+	Backstabbing - melee deals more stun / damage when hitting from behind
+	PriorityBombers - prioritize suicide bombers and will have a 2x crit chance on them
+	SpeedyRifles - increases move/turn speed when a rifle is equipped and is not firing (in READY
+state)
+	AdvanceIntel - make visible 1 objective/hostage/bomb, per level. Number of objectives per level is
+set in 'val'. Duration of visibility is 10 seconds
+	HumintNetwork - reveal some of the enemies at mission start, in range of spawning. Number of
+enemies per level is set in 'val'
+	Persuasion - adds new order: persuade for Civilians and Surrendered Enemies, to reveal nearby
+enemies as red ghosts. Number of revealed enemies is set in 'val'. Radius is hardcoded to 10m.
+	Ambush - keeps the shooting from stealth UNAWARE bonus for 100ms per-point
+	Concealment - gives extra concealment equal to skill value
+	ConcealPistols - reduces pistol concealment penalty by skill amount
+	BasicLanguage - scares nearby civilians away. use skill amount as scare radius
+
+	Note: these can also be applied to default on the humans, by specifying/creating a doctrine that
+enables the skill
+			eg having the human from human_goodguys.xml specify <Doctrine name="CIA_Persuasion" />
+
+************
+Buffs and debuffs - Apply doctrine effects to other humans, permanent or temporary, using a few
+simple rules
+
+	Use the <GiveBuff> node with the following attributes
+		target			- who to apply the buff to.Values are "friends_in_radius", "enemies_in_radius",
+"friends_behind_me" or "self"(default)
+		targetClass		- only targets with this class get the buff ( Use with "self" to make Doctrines that
+only apply to specific classes, see MilitiaTraining )
+		targetHasEquipped - only targets with this equipment get the buff ( it can be 1. a specific
+equipment name 2. a category of firearm 3. a category of equipment, like Grenade )
+		when			- "kill" or "always"(default). "kill" means the effect is applied when the buff GIVER makes a
+kill
+		radius			- radius in meters (for non-self targets, including "friends_behind_me")
+		durationMs		- buff duration in milliseconds (defaults to -1 for permanent effects)
+		nodeName		- Doctrine node to apply to the target. This is how you choose the buff effect, by making
+a new Doctrine <Node> and using its name here
+	Temporary buffs show a text line in the human tooltip, using the buff <Node>'s "description"
+attribute (so NOT the <GiveBuff> doctrine, but the "nodeName" doctrine)
+
+	Multiple buffs on the same target with the same name will extend the duration, using the latest
+expiration time.
+
+	See "Elite_ViolenceOfAction" doctrine for a more complex buff behavior example:
+		The "Elite_ViolenceOfAction" doctrine gives "self" a temporary buff called "Violent" whenever you
+make a kill
+			"Violent" is a buff which gives enemies in radius a temporary debuff called "ScaredShitless" which
+lowers their suppression resistance
+		Since "Violent" doesn't have a "description" it will not show up on the Trooper tooltip while
+active
+
+	IMPORTANT LIMITATION: Temporary buffs can't change targeted EquipmentModifier settings, like
+"reloadSpeed" or "changeOutTime"
+		But AttackTypes, Skills and global EquipmentModifier settings like "conditioning" or
+"suppressionRecoveryAdd" will work on temporary buffs
+		This is a concession we've made for the sake of performance
+-->
+
+
+<!--	########### DOCTRINE GUI NOTES ###########
+
+#### Y POS's ####
+-160
+-340
+-520
+-700
+-880
+-1060
+
+-->
+
+<!--
+The alcohol is finished, the expensive
+drugs are done split between your friends,
+it's you and the home owner, you roll your
+shitty 50th cigarette for the journey home,
+the shops are all closed at 5am. Theres no
+booze to buy of your last tenner remaining
+in your over draft, you're listening to some
+music trying to string your dopamine a
+litle longer before you get there and then
+you do, it's quiet, lonely and sweet merciful
+sleep won't come as you sit there your
+eyes pressing against your skull numbly as
+they just don't want to shut but you can't
+focus on anything worth while, smoking
+again feels too sickly, you can't possibly
+eat right now as food is too dry and
+strange. You're an alien in your bed and
+the only thing there is your flacid nob with
+only the thought of cumming getting you
+excited again but no matter how much you
+toil with the cadaver of a penis in your
+hand. That next dopamine hit just doesn't come.
+-->
+
+<DoctrineNodes>
+
+	<!-- Rangers -->
+
+	<Node name="usf_reg_platoon_leadership"
+		nameUI="@usf_platoon_leadership_name" description="@usf_platoon_leadership_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_reg_advanced_controllers" nameUI="@usf_advanced_controllers_name"
+		description="@usf_advanced_controllers_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+		<EquipmentModifier target="Mortar Strike AresRangers"
+			minVelocity="+20.0"
+			maxVelocity="+20.0"
+		/>
+	</Node>
+
+	<Node name="usf_reg_barricade_shooting"
+		nameUI="@usf_barricade_shooting_name" description="@usf_barricade_shooting_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_baricade">
+	</Node>
+
+	<Node name="usf_reg_obscured_targets" nameUI="@usf_obscured_targets_name"
+		description="@usf_obscured_targets_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_obscured_targets">
+	</Node>
+
+	<Node name="usf_reg_shock_and_awe" nameUI="@usf_shock_and_awe_name"
+		description="@usf_shock_and_awe_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_reg_assault_planning" nameUI="@usf_assault_planning_name"
+		description="@usf_assault_planning_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_assault_planning">
+	</Node>
+
+	<Node name="usf_reg_short_range_drills" nameUI="@usf_short_range_drills_name"
+		description="@usf_short_range_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_short_range_drills">
+	</Node>
+
+	<Node name="usf_reg_reload_drills" nameUI="@usf_reload_drills_name"
+		description="@usf_reload_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_reload_rifles">
+	</Node>
+
+	<Node name="usf_reg_medium_range_drills" nameUI="@usf_medium_range_drills_name"
+		description="@usf_medium_range_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_medium_range_drills">
+	</Node>
+
+	<Node name="usf_reg_improved_suppression" nameUI="@usf_improved_suppression_name"
+		description="@usf_improved_suppression_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_reg_VoA" nameUI="@usf_VoA_name" description="@usf_reg_VoA_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_violence_of_action">
+	</Node>
+
+	<Node name="usf_reg_improved_suppression_lmg"
+		nameUI="@usf_improved_suppression_lmg_name" description="@usf_improved_suppression_lmg_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_reg_long_range_drills" nameUI="@usf_long_range_drills_name"
+		description="@usf_long_range_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_long_range_drills">
+		<!--copied from base game Rifles_LongRangeDrills -->
+		<AttackTypeModifier target="rifle" minRange="15" maxRange="40" minAimTime="-200" maxAimTime="-100" accuracyAdd="20"/>
+		<AttackTypeModifier target="rifle" minRange="40" maxRange="100" minAimTime="-100" maxAimTime="-20" accuracyAdd="20"/>
+	</Node>
+
+	<Node name="usf_reg_surgical_shooting" nameUI="@usf_surgical_shooting_name"
+		description="@usf_reg_surgical_shooting_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_surgical_shooting">
+	</Node>
+
+	<Node name="usf_reg_breaching_tools_handing" nameUI="@usf_tools_handing_name"
+		description="@usf_tools_handing_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_reg_throwable_training" nameUI="@usf_throwable_training_name"
+		description="@usf_throwable_training_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_throwables_training">
+	</Node>
+
+	<Node name="usf_reg_improved_medevac" nameUI="@usf_improved_medevac_name"
+		description="@usf_improved_medevac_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_reg_ubgl_drills" nameUI="@usf_ubgl_drills_name"
+		description="@usf_ubgl_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_reg_melee_pratice" nameUI="@usf_melee_name"
+		description="@usf_reg_melee_desc" texturePrefix="data/textures/gui/doctrines/doctrine_melee">
+	</Node>
+
+	<Node name="usf_reg_launchers_drills" nameUI="@usf_launchers_drills_name"
+		description="@usf_launchers_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_reg_room_clearing_drills" nameUI="@usf_room_clearing_drills_name"
+		description="@usf_room_clearing_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_room_clearing_drills">
+	</Node>
+
+	<Node name="usf_reg_explosive_breaching" nameUI="@usf_explosive_breaching_name"
+		description="@usf_explosive_breaching_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_explosive_breaching">
+	</Node>
+
+	<Node name="usf_reg_pistol_drills" nameUI="@usf_pistol_drills_name"
+		description="@usf_reg_pistol_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<!--SF
+	CAG -->
+
+	<Node name="usf_cag_local_customs" nameUI="@usf_local_customs_name"
+		description="@usf_local_customs_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_grey_profile">
+		<EquipmentModifier
+			beingSpottedRate="-85"
+		/>
+	</Node>
+
+	<Node name="usf_cag_humit_network"
+		nameUI="@usf_humit_network_name" description="@usf_humit_network_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_humint_network">
+		<Enable name="HumintNetwork" value="50" targetClass="cag1" /> <!-- Reveal some of the enemies
+		at mission start, in range of spawning. Number of enemies per level is set in 'val' -->
+	</Node>
+
+	<!-- draw from concealment doesn't work at all and will be replaced by something that does | Rake5000 -->
+	<!-- <Node -->
+		<!-- name="usf_cag_draw" nameUI="@usf_draw_name" description="@usf_draw_desc" -->
+		<!-- texturePrefix="data/textures/gui/doctrines/doctrine_draw_from_concealment"> -->
+		<!-- <EquipmentModifier target="pistol" -->
+			<!-- beingSpottedRate="-90" -->
+		<!-- /> -->
+	<!-- </Node> -->
+
+	<!-- shooting from retention is a candidate to replace draw from concealment.  -->
+	<Node name="usf_cag_shoot_pistol_retention" nameUI="@usf_cag_shoot_pistol_retention_name" description="@usf_cag_shoot_pistol_retention_desc" texturePrefix="data/textures/gui/doctrines/usf_doctrine_pistol_cqb_flow">
+		<EquipmentModifier target="pistol"
+			readyTimeAddBlocked="-50"
+			guardTimeAddBlocked="-25"
+		/>
+	</Node>
+
+	<Node name="usf_cag_advance_intel"
+		nameUI="@usf_advance_intel_name" description="@usf_advance_intel_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_adv_intel">
+		<Enable name="AdvanceIntel" value="1" targetClass="cag1" /> <!-- Make visible 1
+		objective/hostage/bomb, per level. Duration of visibility is 10 seconds. -->
+	</Node>
+
+	<Node
+		name="usf_cag_improved_disguises" nameUI="@usf_improved_disguises_name"
+		description="@usf_improved_disguises_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_disguise">
+		<Enable name="Concealment" value="2.0" />
+	</Node>
+
+	<Node name="usf_cag_close_quarters_speed" nameUI="@usf_close_quarters_speed_name"
+		description="@usf_close_quarters_speed_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_long_range_aim_speed">
+		<!-- copied from CIA_RiflesShortRangeAimSpeed, minus opforrifles -->
+		<!-- 2 steps -->
+		<AttackTypeModifier target="rifle" minRange="1" maxRange="7"
+			minAimTime="-80"
+			maxAimTime="-160"
+			resetTime="-100"
+			accuracyAdd="0"
+			roundsPerSecondAdd="+0.2"
+		/>
+		<AttackTypeModifier target="dmr" minRange="1" maxRange="7"
+			minAimTime="-60"
+			maxAimTime="-100"
+			resetTime="-60"
+			accuracyAdd="0"
+			roundsPerSecondAdd="+0.2"
+		/>
+	</Node>
+
+
+	<!-- Combat Geometry -->
+	<Node
+		name="usf_cag_close_quarters_precision" nameUI="@usf_close_quarters_precision_name"
+		description="@usf_close_quarters_precision_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_centerline_control">
+		<AttackTypeModifier target="rifle" minRange="1" maxRange="7"
+			critChanceAdd="30"
+		/>
+		<AttackTypeModifier target="rifle" minRange="7" maxRange="15"
+			critChanceAdd="15"
+		/>
+		<EquipmentModifier
+			extraCoverage90="20"
+		/>
+	</Node>
+
+	<Node name="usf_cag_tactical_reloads" nameUI="@usf_tactical_reloads_name"
+		description="@usf_tactical_reloads_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_reload_rifles">
+
+		<EquipmentModifier target="rifle"
+			suppressionRecoveryAdd="-30"
+			reloadTime="-210"
+			reloadEmptyTime="-250"
+		/>
+		<EquipmentModifier target="dmr"
+			reloadTime="-100"
+			reloadEmptyTime="-130"
+		/>
+	</Node>
+
+	<Node name="usf_cag_CQB_drills"
+		nameUI="@usf_room_clearing_drills_name" description="@usf_cag_room_clearing_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_room_clearing_drills">
+		<AttackTypeModifier target="rifle" minRange="0" maxRange="7"
+			nearbyTargetBonusCloseness="50"
+			resetTime="-100"
+		/>
+	</Node>
+
+	<Node name="usf_cag_long_range_drills"
+		nameUI="@usf_long_range_drills_name" description="@usf_long_range_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_long_range_drills">
+		<!--copied from base game Rifles_LongRangeDrills -->
+		<AttackTypeModifier target="rifle" minRange="15" maxRange="40" minAimTime="-200" maxAimTime="-100" accuracyAdd="20"/>
+		<AttackTypeModifier target="rifle" minRange="40" maxRange="100" minAimTime="-100" maxAimTime="-20" accuracyAdd="20"/>
+	</Node>
+
+	<Node name="usf_cag_suppessor_drills" nameUI="@usf_suppessor_drills_name"
+		description="@usf_suppessor_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_suppressor_rifle">
+		<!-- The idea is to mitigate all disadvantages of supporessors. IRL, supporessors actually enhance shooting performance for highly trained personnel. -->
+		<EquipmentModifier target="CAG_M4_MRE_Sup"
+			turnSpeedModifierPercent="+1"
+			reloadTime="-100"
+			reloadEmptyTime="-100"
+			readyTime="-50"
+			guardTime="-19"
+		/>
+		<EquipmentModifier target="JSOC_MP5K_Sup"
+			moveSpeedModifierPercent="+1"
+			turnSpeedModifierPercent="+1"
+			reloadTime="-100"
+			reloadEmptyTime="-200"
+			readyTime="-10"
+			guardTime="-10"
+			accuracyStart="+40"
+			accuracyStartDist="-6"
+			accuracyEndDist="+30"
+		/>
+		<EquipmentModifier target="jsoc_isa_MP7sup"
+			moveSpeedModifierPercent="+1"
+			turnSpeedModifierPercent="+1"
+			reloadTime="-100"
+			reloadEmptyTime="-100"
+			readyTime="-50"
+			guardTime="-20"
+			accuracyStart="+50"
+			accuracyEnd="+20"
+			accuracyStartDist="-5"
+		/>
+		<EquipmentModifier target="CAG_SR25K_Sup"
+			turnSpeedModifierPercent="+2"
+			reloadTime="-200"
+			reloadEmptyTime="-200"
+			readyTime="-50"
+			guardTime="-30"
+			accuracyStart="+38"
+			accuracyEnd="+27"
+		/>
+		<EquipmentModifier target="JSOC_ISA_Mk18Sup"
+			turnSpeedModifierPercent="+1"
+			reloadTime="-100"
+			reloadEmptyTime="-100"
+			readyTime="-45"
+			guardTime="-30"
+			accuracyStart="+10"
+		/>
+		<EquipmentModifier target="CAG_416D10_Sup"
+			turnSpeedModifierPercent="+1"
+			reloadTime="-100"
+			reloadEmptyTime="-100"
+			readyTime="-50"
+			guardTime="-30"
+		/>
+		<EquipmentModifier target="CAG_416D10_SMR_Sup"
+			turnSpeedModifierPercent="+1"
+			reloadTime="-100"
+			reloadEmptyTime="-100"
+			readyTime="-40"
+			guardTime="-30"
+		/>
+		<EquipmentModifier target="CAG_M27_IAR_Sup"
+			turnSpeedModifierPercent="+1"
+			reloadTime="-150"
+			reloadEmptyTime="-150"
+			readyTime="-60"
+			guardTime="-30"
+		/>
+	</Node>
+
+	<Node name="usf_cag_obscured_targets" nameUI="@usf_obscured_targets_name"
+		description="@usf_obscured_targets_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_obscured_targets">
+		<!--2 steps -->
+		<AttackTypeModifier target="rifle" minRange="0" maxRange="7"
+			coverReductionMin="25" coverReductionMax="20"
+		/>
+		<AttackTypeModifier target="rifle" minRange="7" maxRange="15"
+			coverReductionMin="20" coverReductionMax="15"
+		/>
+		<AttackTypeModifier target="rifle" minRange="15" maxRange="25"
+			coverReductionMin="15" coverReductionMax="10"
+		/>
+
+		<AttackTypeModifier target="dmr" minRange="0" maxRange="7"
+			coverReductionMin="25" coverReductionMax="20"
+		/>
+		<AttackTypeModifier target="dmr" minRange="7" maxRange="15"
+			coverReductionMin="20" coverReductionMax="15"
+		/>
+		<AttackTypeModifier target="dmr" minRange="15" maxRange="25"
+			coverReductionMin="15" coverReductionMax="10"
+		/>
+	</Node>
+
+	<Node
+		name="usf_cag_barricade_shooting" nameUI="@usf_barricade_shooting_name"
+		description="@usf_barricade_shooting_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_baricade">
+		<EquipmentModifier
+			coverPercentAdd="30"
+		/>
+	</Node>
+
+	<Node name="usf_cag_pistol_drills"
+		nameUI="@usf_pistol_drills_name" description="@usf_pistol_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_retention">
+		<AttackTypeModifier target="pistol" minRange="0" maxRange="7"
+			followupShotAccuracyAdd="+20"
+		/>
+		<EquipmentModifier target="pistol"
+			reloadTime="-250"
+			reloadEmptyTime="-450"
+		/>
+	</Node>
+
+	<Node name="usf_cag_surgical_shooting"
+		nameUI="@usf_surgical_shooting_name" description="@usf_surgical_shooting_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_surgical_shooting">
+		<!--2
+		steps -->
+		<AttackTypeModifier target="rifle" minRange="1" maxRange="15" accuracyAdd="25"
+			critChanceAdd="20" />
+		<AttackTypeModifier target="rifle" minRange="15" maxRange="25" accuracyAdd="20"
+			critChanceAdd="10" />
+		<AttackTypeModifier target="rifle" minRange="25" maxRange="50" accuracyAdd="10"
+			critChanceAdd="4" />
+		<AttackTypeModifier target="dmr" minRange="1" maxRange="15" accuracyAdd="25"
+			critChanceAdd="20" />
+		<AttackTypeModifier target="dmr" minRange="15" maxRange="25" accuracyAdd="20"
+			critChanceAdd="10" />
+		<AttackTypeModifier target="dmr" minRange="25" maxRange="50" accuracyAdd="10"
+			critChanceAdd="4" />
+	</Node>
+
+	<Node name="usf_cag_short_stocking"
+		nameUI="@usf_short_stocking_name" description="@usf_short_stocking_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_short_stocking">
+		<Enable name="ShortStoking" /> <!-- reduces readytime/guardtime by 200/100 when encountering
+		a muzzle obstacle (values are hardcoded) -->
+		<EquipmentModifier target="rifle"
+			readyTimeAddBlocked="-200"
+			guardTimeAddBlocked="-100"
+		/>
+		<EquipmentModifier target="dmr"
+			readyTimeAddBlocked="-200"
+			guardTimeAddBlocked="-100"
+		/>
+		<EquipmentModifier target="lmg"
+			readyTimeAddBlocked="-200"
+			guardTimeAddBlocked="-100"
+		/>
+	</Node>
+
+  <!-- Tests show significant performance increase at 10 already (25% higher test score). The effect of Conditioning on turn speed and therefore lethality seems more pronounced than on movement. - Rake -->
+	<Node name="usf_cag_conditioning"
+		nameUI="@usf_cag_legday_name" description="@usf_cag_legday_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_extra_conditioning">
+		<EquipmentModifier
+			conditioning="10"
+		/>
+	</Node>
+
+	<Node name="usf_cag_melee" nameUI="@usf_melee_name"
+		description="@usf_melee_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_buttstroke">
+		<EquipmentModifier
+			meleeStunBonus="100"
+		/>
+	</Node>
+
+	<Node name="usf_cag_medic" nameUI="@usf_medic_name"
+		description="@usf_medic_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_faster_care">
+
+		<EquipmentModifier
+			suppressionRecoveryAdd="-30"
+		/>
+
+		<EquipmentModifier target="usf_category_large_medkit"
+			throwTime="-2500"
+			throwTimeCorner="-2500"
+		/>
+
+		<EquipmentModifier target="usf_category_small_medkit"
+			throwTime="-2500"
+			throwTimeCorner="-2500"
+		/>
+	</Node>
+
+	<Node name="usf_cag_equipment_disposal"
+		nameUI="@usf_equipment_disposal_name" description="@usf_equipment_disposal_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_disposal">
+		<EquipmentModifier target="ExplosiveCharge"
+			changeInTime="-70"
+			changeOutTime="-45"
+			efficiencyPercent="+35"
+		/>
+	</Node>
+
+	<Node name="usf_cag_self_first_aid"
+		nameUI="@usf_self_first_aid_name" description="@usf_self_first_aid_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_casualty_stabilization">
+		<Enable name="SelfFirstAid" />
+		<Enable name="SurvivalRate" value="2.5" />
+		<!-- values 1 / 1.5 / 2 yield the same results. seems <=2 is hard-coded to double survivability chance. at values 2 / 2.5 / 3 / 9999 it scales as expected
+		so as a baseline (no doctrine) you have a 50% chance for incapacitation (vs KIA).
+		Baseline 50%
+		1 / 1.5 / 2  => 75%
+		2.5 => ~80%
+		3 => ~90%
+		9999 => ~100%
+		-->
+	</Node>
+
+	<Node name="usf_cag_nvg_comfortabilty"
+		nameUI="@usf_nvg_comfortabilty_name" description="@usf_nvg_comfortabilty_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_nightops">
+		<EquipmentModifier target="JSOC_PVS23"
+			turnSpeedModifierPercent="1"
+		/>
+		<EquipmentModifier target="JSOC_AVS10"
+			 turnSpeedModifierPercent="1"
+		/>
+	</Node>
+
+	<Node name="usf_cag_celltactics"
+		nameUI="@usf_cag_celltactics_name" description="@usf_cag_celltactics_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_pointman_stacking">
+		<GiveBuff nodeName="usf_cag_bodyindexing" target="friends_in_radius" radius="0.5" durationMs="250" />
+	</Node>
+
+	<Node name="usf_cag_bodyindexing" description="@usf_cag_bodyindexing_desc">
+		<EquipmentModifier
+			conditioning="5"
+			flinchResistance="10"
+			suppressionRecoveryAdd="50"
+			extraCoverage90="10"
+			extraProtection90="10"
+		/>
+	</Node>
+
+	<Node name="usf_cag_basic_lang"
+		nameUI="@usf_basic_lang_name" description="@usf_basic_lang_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_language_basics">
+		<Enable name="BasicLanguage" value="5.0" />
+	</Node>
+
+	<Node name="usf_cag_basic_lang"
+		nameUI="@usf_basic_lang_name" description="@usf_basic_lang_desc"
+		texturePrefix="data/textures/gui/doctrines/doctrine_language_basics">
+		<Enable name="BasicLanguage" value="5.0" />
+	</Node>
+
+	<Node name="usf_cag_VoA" nameUI="@usf_VoA_name" description="@usf_VoA_desc"
+			texturePrefix="data/textures/gui/doctrines/doctrine_violence_of_action">
+			<GiveBuff nodeName="usf_cag_Violent" when="kill" durationMs="6000" />
+	</Node>
+
+	<Node name="usf_cag_Violent" description="">
+		<EquipmentModifier
+			extraCoverage90="10"
+			extraProtection90="10"
+			flinchResistance="50"
+		/>
+		<GiveBuff
+			nodeName="usf_cag_ScaredShitless"
+			target="enemies_in_radius"
+			radius="15.0"
+			durationMs="5000"
+		/>
+	</Node>
+
+	<Node name="usf_cag_ScaredShitless" nameUI="" description="">
+		<EquipmentModifier
+		suppressionRecoveryAdd="-50"
+		flinchResistance="-50"
+		/>
+	</Node>
+
+	<Node
+		name="usf_cag_tools_handing" nameUI="@usf_tools_handing_name"
+		description="@usf_tools_handing_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_tools_handing">
+
+		<EquipmentModifier target="usf_Bolt Cutter"
+			changeInTime="-0"
+			changeOutTime="-0"
+			efficiencyPercent="+30"
+		/>
+
+		<EquipmentModifier target="Dynamic Hammer"
+			changeInTime="-0"
+			changeOutTime="-0"
+			efficiencyPercent="+35"
+			hitTime="+0"
+		/>
+
+		<!-- All of these get treated the same value anyways beacuse the item name/item class issue, so there is nothing we can really do for separate values -->
+
+		<EquipmentModifier target="Crowbar"
+			changeInTime="-0"
+			changeOutTime="-0"
+			efficiencyPercent="+35"
+		/>
+
+		<EquipmentModifier target="ram_usf"
+			changeInTime="-0"
+			changeOutTime="-0"
+			efficiencyPercent="+35"
+		/>
+
+		<EquipmentModifier target="usf_power_saw"
+			changeInTime="-0"
+			changeOutTime="-0"
+			efficiencyPercent="+35"
+		/>
+
+	</Node>
+
+
+	<!--SFG-->
+	<!--Cross-unit-->
+	<Node name="usf_sfg_small_unit_tactics"
+		nameUI="@usf_sfg_small_unit_tactics_name" description="@usf_sfg_small_unit_tactics_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_teach">
+	</Node>
+
+	<Node name="usf_sfg_brothers_in_arms"
+		nameUI="@usf_sfg_brothers_in_arms_name" description="@usf_sfg_brothers_in_arms_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_bia">
+	</Node>
+
+	<Node name="usf_sfg_persuasion"
+		nameUI="@usf_sfg_persuasion_name" description="@usf_sfg_persuasion_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_field_craft"
+		nameUI="@usf_sfg_field_craft_name" description="@usf_sfg_field_craft_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_weapons_reload_training"
+		nameUI="@usf_sfg_weapons_reload_training_name"
+		description="@usf_sfg_weapons_reload_training_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_conflict_resolution"
+		nameUI="@usf_sfg_conflict_resolution_name" description="@usf_sfg_conflict_resolution_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_conflict">
+	</Node>
+
+	<!--Advisors-->
+	<Node name="usf_sfg_assault_saws"
+		nameUI="@usf_sfg_assault_saws_name" description="@usf_sfg_assault_saws_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_m320_mastery"
+		nameUI="@usf_sfg_m320_mastery_name" description="@usf_sfg_m320_mastery_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_assault_marksmens"
+		nameUI="@usf_sfg_assault_marksmens_name" description="@usf_sfg_assault_marksmens_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_improved_suppression"
+		nameUI="@usf_sfg_improved_suppression_name" description="@usf_sfg_improved_suppression_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_huminit_network"
+		nameUI="@usf_sfg_huminit_network_name" description="@usf_sfg_huminit_network_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_sniper_course"
+		nameUI="@usf_sfg_sniper_course_name" description="@usf_sfg_sniper_course_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<!--Commandos-->
+	<Node name="usf_sfg_handguns_training"
+		nameUI="@usf_sfg_handguns_training_name" description="@usf_sfg_handguns_training_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_combat_stance"
+		nameUI="@usf_sfg_combat_stance_name" description="@usf_sfg_combat_stance_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_inspired_leadership"
+		nameUI="@usf_sfg_inspired_leadership_name" description="@usf_sfg_inspired_leadership_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_double_tap"
+		nameUI="@usf_sfg_double_tap_name" description="@usf_sfg_double_tap_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_failure_to_stop"
+		nameUI="@usf_sfg_failure_to_stop_name" description="@usf_sfg_failure_to_stop_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_western_family"
+		nameUI="@usf_sfg_western_family_name" description="@usf_sfg_western_family_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_eastern_weapons"
+		nameUI="@usf_sfg_eastern_weapons_name" description="@usf_sfg_eastern_weapons_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_shoulder_munitions_training"
+		nameUI="@usf_sfg_shoulder_munitions_training_name"
+		description="@usf_sfg_shoulder_munitions_training_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_close_quarters_precision"
+		nameUI="@usf_sfg_close_quarters_precision_name"
+		description="@usf_sfg_close_quarters_precision_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_controlled_shooting"
+		nameUI="@usf_sfg_controlled_shooting_name" description="@usf_sfg_controlled_shooting_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_rpg_precision"
+		nameUI="@usf_sfg_rpg_precision_name" description="@usf_sfg_rpg_precision_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_close_quarters_speed"
+		nameUI="@usf_sfg_close_quarters_speed_name" description="@usf_sfg_close_quarters_speed_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_our_land_their_blood"
+		nameUI="@usf_sfg_our_land_their_blood_name" description="@usf_sfg_our_land_their_blood_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_grenadier_training"
+		nameUI="@usf_sfg_grenadier_training_name" description="@usf_sfg_grenadier_training_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_medium_shooting_drills"
+		nameUI="@usf_sfg_medium_shooting_drills_name"
+		description="@usf_sfg_medium_shooting_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+	<Node name="usf_sfg_long_distance_shooting_drills"
+		nameUI="@usf_sfg_long_distance_shooting_drills_name"
+		description="@usf_sfg_long_distance_shooting_drills_desc"
+		texturePrefix="data/textures/gui/doctrines/usf_doctrine_placeholder">
+	</Node>
+
+</DoctrineNodes>

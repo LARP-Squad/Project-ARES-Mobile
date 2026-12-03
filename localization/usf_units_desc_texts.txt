@@ -1,0 +1,94 @@
+#
+# Rangers
+#
+
+@usf_reg_name=US ARMY RANGERS
+@usf_reg_desc=USASOCs premiere light infantry unit. Don't let them fool you, these guys hold the record for most HVT kill/capture missions during the GWOT.
+
+@usf_reg_HQ_section_name=HEADQUARTERS
+@usf_reg_HQ_section=Headquarters are the platoon command\nThey have the capability to provide devastating attacks from above\n\nUse them to level buildings and obliterate enemy positions before sending troops in for clean-up.
+@usf_reg_rifle_section_name=RIFLE SQUAD
+@usf_reg_rifle_section=Rifle squads are the main assault elements of the platoon\n They have access to a variety of rifles, light machine guns, pistols, and launchers\n\nThese Rangers excel at infantry combat and are proficient in Close Quarters Battle.
+@usf_reg_weapons_section_name=WEAPONS SQUAD
+@usf_reg_weapons_section=The weapons squad can support the rifle squads with suppressive fire\n by using higher caliber machineguns such as the M240\nand destroy enemy positions with their Carl-Gustaf recoilless rifles\n\nUseful for providing battlefield security.
+
+@usf_reg_pl_class_name=Platoon Leader
+@usf_reg_pl_class=Commands the platoon and can call in devastating mortar fire on enemy positions.
+@usf_reg_ps_class_name=Platoon Sergeant
+@usf_reg_ps_class=Second in command and can call in devastating mortar fire on enemy positions.
+@usf_reg_jtac_class_name=Joint Terminal Attack Controller
+@usf_reg_jtac_class=Obliterate the battlefield with Close Air Support.
+
+@usf_reg_tl_class_name=Team Leader
+@usf_reg_tl_class=CQB expert with access to short barrel rifles and powerful breaching tools\nCan also deploy M136 launchers.
+@usf_reg_ar_class_name=Automatic Rifleman
+@usf_reg_ar_class=Provides suppressive fire on the battlefield using light machine guns\nEspecially effective when placed behind cover.
+@usf_reg_gr_class_name=Grenadier
+@usf_reg_gr_class=Access to 40mm grenade launchers and powerful breaching tools.
+@usf_reg_rm_class_name=Rifleman
+@usf_reg_rm_class=Can use marksman rifles to engage enemies at greater distances and deploy single-use launchers.
+
+@usf_reg_pg_class_name=Platoon Gunner
+@usf_reg_pg_class=Provide heavier suppressive fire with medium machine guns chambered in 7.62x51mm NATO.
+@usf_reg_gg_class_name=Goose Gunner
+@usf_reg_gg_class=The goose is loose\nMake new entry points in walls or destroy enemy positions with the re-useable M3 Carl Gustaf/MAAWS.
+
+#
+# SFG
+#
+
+@usf_sfg_name=US SPECIAL FORCES
+@usf_sfg_desc=A small team of Green Berets mentoring a brand new platoon of Nowheraki Army Commandos. With their help, these fresh recruits are legends in the making.
+
+@usf_sfg_gb_section_name=US SPECIAL FORCES ADVISORS
+@usf_sfg_gb_section=A smaller six man US Army Special Forces advisory team, attached to an \nNowheraki Army Commando battalion to advise, train and support them in all aspects of special ops and counter insurgency tactics.\n\nWhilst capable shooters in their own right, the Green Berets are mostly an support element, lacking breaching tools, so augment the Commandos with SF’s superior machine guns to provide heavy suppression, or utilize powerful sniper rifles to deliver precise, accurate fire.
+@usf_sfg_com_section_name=NOWHERAKI COMMANDOS
+@usf_sfg_com_section=The newly formed Nowheraki Army Commando Brigade.\nCobbled together from commando units of the old regime, the Commandos are being trained up to serve as the Nowheraki Army’s premier commando force. The primary direct action element, use their unique set of weaponry and tactics to gain the upper hand against the Insurgency.
+
+@usf_sfg_gb_dc_class_name=Commander
+@usf_sfg_gb_dc_class=The head honcho himself.\nLeads the ODA, and can deploy standalone grenade launchers to maximize the force multiplier.\nHas access to 7.62 battle rifles for extra firepower.
+@usf_sfg_gb_os_class_name=Sniper
+@usf_sfg_gb_os_class=Can deploy powerful sniper rifles and anti material rifles to devastate targets and open up new avenues.\n\nCan also utilize language skills to gather valuable information in the area of operations.
+@usf_sfg_gb_ws_class_name=Machinegunner
+@usf_sfg_gb_ws_class=Can deploy machine guns if necessary for pinning down enemies or providing battlefield security.
+@usf_sfg_gb_ac_class_name=Operations Sergeant
+@usf_sfg_gb_ac_class=Has access to standalone launchers and battle rifles.\nCan also carry a hammer to open up a breach if necessary.
+
+@usf_sfg_com_tl_class_name=Team Leader
+@usf_sfg_com_tl_class=The entire Commando element’s leader-Trained to execute operations with an highly flexible mindset.\n\nHas access to underslung grenade launchers, breaching tools and light shoulder mount launchers to maximize versatility.
+@usf_sfg_com_el_class_name=Element Leader
+@usf_sfg_com_el_class=The Fireteam leader-Leads the fire team to its max potential.\n\nHas access to underslung grenade launchers,\nbreaching equipment and light shoulder mount launchers to maximize versatility.
+@usf_sfg_com_ar_class_name=Automatic Rifleman
+@usf_sfg_com_ar_class=The machine gunner of the squad, with access to LMGs and the PKM to provide \nsuppressive fire and control the battle space.\nEspecially effective when placed behind cover.
+@usf_sfg_com_gr_class_name=Grenadier
+@usf_sfg_com_gr_class=The Commandos' explosive force multiplier, capable of deploying grenade launchers,\nlight rocket launchers and can carry an RPG as a primary weaponry system.\nAlso doubles as a breacher, equipped with powerful breaching tools.
+@usf_sfg_com_as_class_name=Assaulter
+@usf_sfg_com_as_class=The core workhorse of any squad, whilst not especially unique,can handle most rifles,\nfrom AKs to the venerable M4A1, and utilize them effectively in close quarters and firefights.\n\nUse them to maneuver and hold ground, and attack targets head on.
+
+#
+# Delta
+#
+
+@usf_cag_name=1st SFOD-D
+@usf_cag_desc=Also known as CAG, Delta Force, or simply "The Unit," this elite team of soldiers represents the best of the best.
+
+@usf_cag_operators_section_name=OPERATORS
+@usf_cag_operators_section=A small Delta Force strike team from an assault troop.\nNear-mythical experts at CQB and hostage rescue.\n\nUse their quick reflexes and training to strike targets decisively with pinpoint accuracy.
+@usf_cag_enablers_section_name=ENABLERS
+@usf_cag_enablers_section=Support personal attached to the strike team.\n\nUtilize their skills to provide critical first aid and close air support such as an AC130 gunship, or send in infiltration experts to gather quick intelligence on the ground.
+
+@usf_cag_tl_class_name=Team leader
+@usf_cag_tl_class=The team leader, responsible for handling the team. Similarly equipped as the rest of the guys.
+@usf_cag_pm_class_name=Pointman
+@usf_cag_pm_class=The first man to enter the breach and skilled with CQB weapons.\n\nUse them as the tip of your spear, and strike with deadly precision.
+@usf_cag_as_class_name=Assaulter
+@usf_cag_as_class=The jack of all trades, handling anything from carbines, SMGs to full length rifles. Has access to battle rifles to even the odds, and is a capable shooter all around.\n\nUtilize their extended range abilities to gain the upper hand on targets.
+@usf_cag_br_class_name=Breacher
+@usf_cag_br_class=The heavy breacher of the team, equipped with all manners of tools to gain entry into buildings and rooms.\n\nCan lug around machine guns to provide suppressive fire when needed.
+
+@usf_cag_pj_class_name=Pararescuemen
+@usf_cag_pj_class=Personnel recovery and combat search & rescue specialists assigned from the 24th Special Tactics Squadron.\n\nUse them to reduce combat casualties and support QRF rescue operations.
+@usf_cag_isa_class_name=Intel Specialist
+@usf_cag_isa_class=HUMINT and SIGINT specialists from Intelligence Support Activity aka Grayfox, Field Observations Group, Task Force Orange.\n\nCapable of going covert and remain unseen in enemy territory.
+@usf_cag_jtac_class_name=Joint Terminal Attack Controller
+@usf_cag_jtac_class=JTAC from the 24th Special Tactics Squadron, specializing in TACP.\nCan call in devastating Close Air Support.

@@ -1,0 +1,990 @@
+<FirearmAttackTypes>
+
+<!--75th USFoperator-->
+	<AttackType name="75rangers_PistolBillDrill">
+		<ModifiableParams
+			minAimTime="200"
+			maxAimTime="200"
+			roundsPerSecondOverride="5.5"
+			minShots="2"
+			maxShots="6"
+			resetTime="175"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="3"
+			critChanceAdd="5"
+		/>
+	</AttackType>
+
+	<AttackType name="75rangers_PistolDoubleTap">
+		<ModifiableParams
+			minAimTime="200"
+			maxAimTime="200"
+			roundsPerSecondOverride="2.5"
+			minShots="2"
+			maxShots="2"
+			resetTime="175"
+			accuracyAdd="20"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="10"
+		/>
+	</AttackType>
+	
+	<AttackType name="75rangers_PistolAimedFire">
+		<ModifiableParams
+			minAimTime="400"
+			maxAimTime="800"
+			roundsPerSecondOverride="2.5"
+			minShots="1"
+			maxShots="1"
+			resetTime="100"
+			accuracyAdd="15"
+			followupShotAccuracyAdd="0"
+			critChanceAdd="20"
+		/>
+	</AttackType>
+
+	<AttackType name="75rangers_PistolAimedFireLong">
+		<ModifiableParams
+			minAimTime="800"
+			maxAimTime="1050"
+			roundsPerSecondOverride="1.75"
+			minShots="1"
+			maxShots="1"
+			resetTime="175"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="5"
+		/>
+	</AttackType>
+	
+		<AttackType name="75rangers_PistolAimedFireLongXX">
+		<ModifiableParams
+			minAimTime="900"
+			maxAimTime="1200"
+			roundsPerSecondOverride="1.5"
+			minShots="1"
+			maxShots="1"
+			resetTime="225"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="1"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<!-- Ranger 556 SBR -->
+	<AttackType name="75Rangers_SBRRapidFireClose">
+		<ModifiableParams
+			minAimTime="310"
+			maxAimTime="330"
+			roundsPerSecondOverride="7.5"
+			minShots="2"
+			maxShots="5"
+			resetTime="190"
+			accuracyAdd="-70"
+			followupShotAccuracyAdd="10"
+			critChanceAdd="8"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_SBRClose">
+		<ModifiableParams
+			minAimTime="305"
+			maxAimTime="355"
+			roundsPerSecondOverride="6.5"
+			minShots="2"
+			maxShots="5"
+			resetTime="220"
+			accuracyAdd="-40"
+			followupShotAccuracyAdd="13"
+			critChanceAdd="5"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_SBRMid">
+		<ModifiableParams
+			minAimTime="520"
+			maxAimTime="650"
+			roundsPerSecondOverride="4.75"
+			minShots="1"
+			maxShots="4"
+			resetTime="420"
+			accuracyAdd="-70"
+			followupShotAccuracyAdd="+15"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_SBRMidMounted">
+		<ModifiableParams
+			minAimTime="600"
+			maxAimTime="700"
+			roundsPerSecondOverride="4.25"
+			minShots="1"
+			maxShots="10"
+			resetTime="400"
+			accuracyAdd="-25"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_SBRLong">
+		<ModifiableParams
+			minAimTime="650"
+			maxAimTime="722"
+			roundsPerSecondOverride="2.5"
+			minShots="1"
+			maxShots="3"
+			resetTime="520"
+			accuracyAdd="-70"
+			followupShotAccuracyAdd="4"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_SBRLongMounted">
+		<ModifiableParams
+			minAimTime="750"
+			maxAimTime="810"
+			roundsPerSecondOverride="2"
+			minShots="1"
+			maxShots="12"
+			resetTime="521"
+			accuracyAdd="-25"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_SBRLongXX">
+		<ModifiableParams
+			minAimTime="760"
+			maxAimTime="1010"
+			roundsPerSecondOverride="1.5"
+			minShots="1"
+			maxShots="2"
+			resetTime="522"
+			accuracyAdd="-23"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+
+	<!-- Ranger 556 carbine -->
+	<AttackType name="75Rangers_CarbineRapidFireClose">
+		<ModifiableParams
+			minAimTime="390"
+			maxAimTime="460"
+			roundsPerSecondOverride="7"
+			minShots="3"
+			maxShots="5"
+			resetTime="310"
+			accuracyAdd="-20"
+			followupShotAccuracyAdd="10"
+			critChanceAdd="8"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_CarbineClose">
+		<ModifiableParams
+			minAimTime="325"
+			maxAimTime="405"
+			roundsPerSecondOverride="6"
+			minShots="2"
+			maxShots="5"
+			resetTime="330"
+			accuracyAdd="-35"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_CarbineMid">
+		<ModifiableParams
+			minAimTime="525"
+			maxAimTime="630"
+			roundsPerSecondOverride="5"
+			minShots="2"
+			maxShots="4"
+			resetTime="420"
+			accuracyAdd="-40"
+			followupShotAccuracyAdd="10"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+	
+	<AttackType name="75Rangers_CarbineMidMounted">
+		<ModifiableParams
+			minAimTime="590"
+			maxAimTime="700"
+			roundsPerSecondOverride="4.5"
+			minShots="2"
+			maxShots="12"
+			resetTime="420"
+			accuracyAdd="-10"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_CarbineLong">
+		<ModifiableParams
+			minAimTime="630"
+			maxAimTime="680"
+			roundsPerSecondOverride="2.75"
+			minShots="1"
+			maxShots="3"
+			resetTime="520"
+			accuracyAdd="-40"
+			followupShotAccuracyAdd="10"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_CarbineLongMounted">
+		<ModifiableParams
+			minAimTime="710"
+			maxAimTime="760"
+			roundsPerSecondOverride="2.25"
+			minShots="1"
+			maxShots="12"
+			resetTime="520"
+			accuracyAdd="-10"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_CarbineLongXX">
+		<ModifiableParams
+			minAimTime="800"
+			maxAimTime="980"
+			roundsPerSecondOverride="1.75"
+			minShots="1"
+			maxShots="2"
+			resetTime="530"
+			accuracyAdd="-10"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+	
+	<!-- Ranger GL carbine -->
+	<AttackType name="75Rangers_CarbineGLRapidFireClose">
+		<ModifiableParams
+			minAimTime="410"
+			maxAimTime="480"
+			roundsPerSecondOverride="7"
+			minShots="3"
+			maxShots="5"
+			resetTime="350"
+			accuracyAdd="-50"
+			followupShotAccuracyAdd="10"
+			critChanceAdd="5"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_CarbineGLClose">
+		<ModifiableParams
+			minAimTime="455"
+			maxAimTime="555"
+			roundsPerSecondOverride="5.5"
+			minShots="2"
+			maxShots="5"
+			resetTime="265"
+			accuracyAdd="-50"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_CarbineGLMid">
+		<ModifiableParams
+			minAimTime="535"
+			maxAimTime="675"
+			roundsPerSecondOverride="4.25"
+			minShots="2"
+			maxShots="7"
+			resetTime="180"
+			accuracyAdd="-80"
+			followupShotAccuracyAdd="10"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_CarbineGLMidMounted">
+		<ModifiableParams
+			minAimTime="620"
+			maxAimTime="720"
+			roundsPerSecondOverride="3.75"
+			minShots="2"
+			maxShots="6"
+			resetTime="450"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_CarbineGLLong">
+		<ModifiableParams
+			minAimTime="680"
+			maxAimTime="740"
+			roundsPerSecondOverride="2.5"
+			minShots="1"
+			maxShots="3"
+			resetTime="550"
+			accuracyAdd="-80"
+			followupShotAccuracyAdd="4"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_CarbineGLLongMounted">
+		<ModifiableParams
+			minAimTime="780"
+			maxAimTime="830"
+			roundsPerSecondOverride="2"
+			minShots="1"
+			maxShots="10"
+			resetTime="530"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+	
+	<!-- Rangers SCAR -->
+
+	<AttackType name="75Rangers_Autorifle_Short">
+		<ModifiableParams
+			minAimTime="360"
+			maxAimTime="400"
+			minShots="4"
+			maxShots="12"
+			resetTime="300"
+			accuracyAdd="-45"
+			followupShotAccuracyAdd="-2"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_Autorifle">
+		<ModifiableParams
+			roundsPerSecondOverride="5.6"
+			minAimTime="400"
+			maxAimTime="480"
+			minShots="3"
+			maxShots="10"
+			resetTime="300"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="-2.5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_Autorifle_Med">
+		<ModifiableParams
+			roundsPerSecondOverride="4.3"
+			minAimTime="480"
+			maxAimTime="620"
+			minShots="2"
+			maxShots="4"
+			resetTime="500"
+			accuracyAdd="-10"
+			followupShotAccuracyAdd="1"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_AutorifleLong">
+		<ModifiableParams
+			roundsPerSecondOverride="3.5"
+			minAimTime="620"
+			maxAimTime="1000"
+			minShots="1"
+			maxShots="4"
+			resetTime="500"
+			accuracyAdd="-15"
+			followupShotAccuracyAdd="2"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_AutorifleLongXX">
+		<ModifiableParams
+			roundsPerSecondOverride="2.2"
+			minAimTime="1000"
+			maxAimTime="1200"
+			minShots="1"
+			maxShots="3"
+			resetTime="500"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="-2"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+
+	<AttackType name="75Rangers_AutorifleShortMounted">
+		<ModifiableParams
+			minAimTime="370"
+			maxAimTime="390"
+			minShots="6"
+			maxShots="25"
+			resetTime="100"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="-0.5"
+			critChanceAdd="1"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_AutorifleMounted">
+		<ModifiableParams
+			minAimTime="390"
+			maxAimTime="450"
+			minShots="5"
+			maxShots="25"
+			resetTime="120"
+			accuracyAdd="-15"
+			followupShotAccuracyAdd="-0.5"
+			critChanceAdd="3"
+		/>
+	</AttackType>
+
+
+	<AttackType name="75Rangers_AutorifleMedMounted">
+		<ModifiableParams
+			minAimTime="450"
+			maxAimTime="650"
+			minShots="4"
+			maxShots="14"
+			resetTime="120"
+			accuracyAdd="-7"
+			followupShotAccuracyAdd="1"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_AutrifleLongMounted">
+		<ModifiableParams
+			minAimTime="650"
+			maxAimTime="1000"
+			minShots="4"
+			maxShots="8"
+			resetTime="150"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="2"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_AutorifleXXMounted">
+		<ModifiableParams
+			minAimTime="1000"
+			maxAimTime="1200"
+			minShots="1"
+			maxShots="3"
+			resetTime="250"
+			accuracyAdd="-20"
+			followupShotAccuracyAdd="0"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+
+
+
+
+	<AttackType name="75Rangers_HeavyRapidFireClose">
+		<ModifiableParams
+			minAimTime="335"
+			maxAimTime="385"
+			roundsPerSecondOverride="6.25"
+			minShots="-1"
+			maxShots="5"
+			resetTime="300"
+			accuracyAdd="-28"
+			followupShotAccuracyAdd="-9"
+			critChanceAdd="8"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_HeavyClose">
+		<ModifiableParams
+			minAimTime="385"
+			maxAimTime="470"
+			roundsPerSecondOverride="5.5"
+			minShots="-1"
+			maxShots="-1"
+			resetTime="240"
+			accuracyAdd="-25"
+			followupShotAccuracyAdd="9"
+			critChanceAdd="6"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_HeavyMid">
+		<ModifiableParams
+			minAimTime="470"
+			maxAimTime="565"
+			roundsPerSecondOverride="5"
+			minShots="-1"
+			maxShots="4"
+			resetTime="400"
+			accuracyAdd="-20"
+			followupShotAccuracyAdd="13.5"
+			critChanceAdd="13"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_HeavyMidMounted">
+		<ModifiableParams
+			minAimTime="555"
+			maxAimTime="595"
+			roundsPerSecondOverride="3.75"
+			minShots="2"
+			maxShots="3"
+			resetTime="405"
+			accuracyAdd="+12"
+			followupShotAccuracyAdd="18"
+			critChanceAdd="20"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_HeavyLong">
+		<ModifiableParams
+			minAimTime="565"
+			maxAimTime="675"
+			roundsPerSecondOverride="2.25"
+			minShots="1"
+			maxShots="2"
+			resetTime="430"
+			accuracyAdd="+15"
+			followupShotAccuracyAdd="18"
+			critChanceAdd="16"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_HeavyLongMounted">
+		<ModifiableParams
+			minAimTime="595"
+			maxAimTime="655"
+			roundsPerSecondOverride="2"
+			minShots="1"
+			maxShots="1"
+			resetTime="410"
+			accuracyAdd="+20"
+			followupShotAccuracyAdd="27"
+			critChanceAdd="22"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_HeavyLongXX">
+		<ModifiableParams
+			minAimTime="675"
+			maxAimTime="850"
+			roundsPerSecondOverride="1.5"
+			minShots="1"
+			maxShots="1"
+			resetTime="560"
+			accuracyAdd="+10"
+			followupShotAccuracyAdd="25"
+			critChanceAdd="19"
+		/>
+	</AttackType>
+
+	<!-- Rangers DMR-->
+	<AttackType name="75Rangers_DMRClose">
+		<ModifiableParams
+			minAimTime="400"
+			maxAimTime="450"
+			roundsPerSecondOverride="2.5"
+			minShots="2"
+			maxShots="2"
+			resetTime="200"
+			accuracyAdd="-15"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="6"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_DMRMid">
+		<ModifiableParams
+			minAimTime="450"
+			maxAimTime="650"
+			roundsPerSecondOverride="2.25"
+			minShots="1"
+			maxShots="1"
+			resetTime="200"
+			accuracyAdd="+10"
+			followupShotAccuracyAdd="10"
+			critChanceAdd="10"
+		/>
+	</AttackType>
+	
+	<AttackType name="75Rangers_DMRLong">
+		<ModifiableParams
+			minAimTime="650"
+			maxAimTime="750"
+			roundsPerSecondOverride="1.25"
+			minShots="1"
+			maxShots="1"
+			resetTime="200"
+			accuracyAdd="+20"
+			followupShotAccuracyAdd="25"
+			critChanceAdd="30"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_DMRLongMounted">
+		<ModifiableParams
+			minAimTime="400"
+			maxAimTime="550"
+			roundsPerSecondOverride="1.25"
+			minShots="1"
+			maxShots="1"
+			resetTime="50"
+			accuracyAdd="+25"
+			followupShotAccuracyAdd="30"
+			critChanceAdd="35"
+		/>
+	</AttackType>
+
+	<AttackType name="75Rangers_DMRlongXX">
+		<ModifiableParams
+			minAimTime="500"
+			maxAimTime="650"
+			roundsPerSecondOverride="1"
+			minShots="1"
+			maxShots="1"
+			resetTime="0"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="40"
+			critChanceAdd="35"
+		/>
+	</AttackType>
+	<!--Pistol-->
+	
+	<AttackType name="_PistolAimedFireLong9mil">
+		<ModifiableParams
+			minAimTime="800"
+			maxAimTime="1050"
+			roundsPerSecondOverride="1.875"
+			minShots="1"
+			maxShots="1"
+			resetTime="175"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="-10"
+		/>
+	</AttackType>	
+	
+	<AttackType name="USFoperator_PistolAimedFireLongM9Sup">
+		<ModifiableParams
+			minAimTime="1000"
+			maxAimTime="1050"
+			roundsPerSecondOverride="1.5"
+			minShots="1"
+			maxShots="1"
+			resetTime="155"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="2"
+			critChanceAdd="-20"
+		/>
+	</AttackType>
+	
+	<AttackType name="USFoperator_PistolAimedFireLong45">
+		<ModifiableParams
+			minAimTime="800"
+			maxAimTime="1100"
+			roundsPerSecondOverride="1.25"
+			minShots="1"
+			maxShots="1"
+			resetTime="200"
+			accuracyAdd="-40"
+			followupShotAccuracyAdd="3"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+	
+	
+	
+	<!--SMG-->
+	
+	<AttackType name="USFoperator_SMGBurstFire">
+		<ModifiableParams
+			minAimTime="332.5"
+			maxAimTime="332.5"
+			minShots="3"
+			maxShots="3"
+			resetTime="200"
+			accuracyAdd="-100"
+			followupShotAccuracyAdd="-2"
+			critChanceAdd="5"
+		/>
+	</AttackType>
+
+	
+
+	<!--Carbine-->
+	
+	<AttackType name="USFoperator_RapidFireMedHeavy">
+		<ModifiableParams
+			minAimTime="332.5"
+			maxAimTime="570"
+			roundsPerSecondOverride="5"
+			minShots="1"
+			maxShots="4"
+			resetTime="150"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="20"
+			critChanceAdd="30"
+		/>
+	</AttackType>
+
+	<AttackType name="USFoperator_RapidFireMed">
+		<ModifiableParams
+			minAimTime="332.5"
+			maxAimTime="570"
+			roundsPerSecondOverride="6"
+			minShots="2"
+			maxShots="4"
+			resetTime="150"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="20"
+			critChanceAdd="30"
+		/>
+	</AttackType>
+	
+	<AttackType name="USFoperator_CarbineAimedFire">
+		<ModifiableParams
+			minAimTime="540"
+			maxAimTime="810"
+			roundsPerSecondOverride="2.5"
+			minShots="1"
+			maxShots="2"
+			resetTime="200"
+			accuracyAdd="-120"
+			followupShotAccuracyAdd="10"
+			critChanceAdd="15"
+		/>
+	</AttackType>
+	
+
+	
+	<!--Machine Gun-->
+
+	<AttackType name="USFoperator_LMGStrafe">
+		<ModifiableParams
+			minAimTime="427.5"
+			maxAimTime="665"
+			minShots="3"
+			maxShots="10"
+			resetTime="300"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="-2.5"
+			critChanceAdd="10"
+		/>
+	</AttackType>
+
+	<AttackType name="USFoperator_LMGStrafeMed">
+		<ModifiableParams
+			minAimTime="647.5"
+			maxAimTime="925"
+			minShots="3"
+			maxShots="7"
+			resetTime="500"
+			accuracyAdd="-10"
+			followupShotAccuracyAdd="1"
+			critChanceAdd="7.5"
+		/>
+	</AttackType>
+
+	<AttackType name="USFoperator_LMGStrafeLong">
+		<ModifiableParams
+			minAimTime="900"
+			maxAimTime="900"
+			minShots="2"
+			maxShots="4"
+			resetTime="500"
+			accuracyAdd="-15"
+			followupShotAccuracyAdd="2"
+			critChanceAdd="5"
+		/>
+	</AttackType>
+
+	<AttackType name="USFoperator_LMGStrafeMounted">
+		<ModifiableParams
+			minAimTime="380"
+			maxAimTime="570"
+			minShots="5"
+			maxShots="25"
+			resetTime="120"
+			accuracyAdd="-15"
+			followupShotAccuracyAdd="-0.5"
+			critChanceAdd="13"
+		/>
+	</AttackType>
+
+	<AttackType name="USFoperator_LMGStrafeMedMounted">
+		<ModifiableParams
+			minAimTime="555"
+			maxAimTime="740"
+			minShots="4"
+			maxShots="14"
+			resetTime="120"
+			accuracyAdd="-7"
+			followupShotAccuracyAdd="1"
+			critChanceAdd="7.5"
+		/>
+	</AttackType>
+
+	<AttackType name="USFoperator_LMGStrafeLongMounted">
+		<ModifiableParams
+			minAimTime="720"
+			maxAimTime="925"
+			minShots="4"
+			maxShots="8"
+			resetTime="150"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="2"
+			critChanceAdd="5"
+		/>
+	</AttackType>
+
+
+
+	<!--GPMG-->
+	
+	<AttackType name="USFoperator_GPMGStrafe">
+		<ModifiableParams
+			minAimTime="522.5"
+			maxAimTime="760"
+			minShots="2"
+			maxShots="4"
+			resetTime="300"
+			accuracyAdd="-20"
+			followupShotAccuracyAdd="-3"
+			critChanceAdd="10"
+		/>
+	</AttackType>
+
+	<AttackType name="USFoperator_GPMGStrafeMed">
+		<ModifiableParams
+			minAimTime="720"
+			maxAimTime="1080"
+			minShots="1"
+			maxShots="4"
+			resetTime="500"
+			followupShotAccuracyAdd="0"
+			accuracyAdd="-20"
+			critChanceAdd="10"
+		/>
+	</AttackType>
+
+	<AttackType name="USFoperator_GPMGStrafeMounted">
+		<ModifiableParams
+			minAimTime="400"
+			maxAimTime="600"
+			minShots="5"
+			maxShots="25"
+			resetTime="120"
+			accuracyAdd="-15"
+			followupShotAccuracyAdd="-0.5"
+			critChanceAdd="3"
+		/>
+	</AttackType>
+
+	<AttackType name="USFoperator_GPMGStrafeMedMounted">
+		<ModifiableParams
+			minAimTime="555"
+			maxAimTime="740"
+			minShots="4"
+			maxShots="14"
+			resetTime="120"
+			accuracyAdd="-7"
+			followupShotAccuracyAdd="1"
+			critChanceAdd="7.5"
+		/>
+	</AttackType>
+
+	<AttackType name="USFoperator_GPMGStrafeLongMounted">
+		<ModifiableParams
+			minAimTime="800"
+			maxAimTime="1000"
+			minShots="4"
+			maxShots="8"
+			resetTime="150"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="2"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+
+	
+	<!--DMR-->
+	
+	<AttackType name="USFoperator_DMRRapidFireMed">
+		<ModifiableParams
+			minAimTime="475"
+			maxAimTime="617.5"
+			roundsPerSecondOverride="5"
+			minShots="1"
+			maxShots="4"
+			resetTime="400"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="20"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+	
+	<AttackType name="USFoperator_DMRAimedFire">
+		<ModifiableParams
+			minAimTime="585"
+			maxAimTime="675"
+			roundsPerSecondOverride="1.25"
+			minShots="1"
+			maxShots="1"
+			resetTime="200"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="25"
+			critChanceAdd="30"
+		/>
+	</AttackType>
+
+
+
+	<!--DMR Mounted-->
+	
+	<AttackType name="USFoperator_DMRRapidFireMedMounted">
+		<ModifiableParams
+			minAimTime="475"
+			maxAimTime="380"
+			roundsPerSecondOverride="5"
+			minShots="1"
+			maxShots="4"
+			resetTime="100"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="10"
+			critChanceAdd="10"
+		/>
+	</AttackType>
+
+	<AttackType name="USFoperator_DMRAimedFireMounted">
+		<ModifiableParams
+			minAimTime="360"
+			maxAimTime="495"
+			roundsPerSecondOverride="1.25"
+			minShots="1"
+			maxShots="1"
+			resetTime="0"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="20"
+			critChanceAdd="40"
+		/>
+	</AttackType>
+
+</FirearmAttackTypes>

@@ -1,0 +1,87 @@
+<Entities>
+
+<Bind eqp="JSOC_Satchel_Charge" to="Wall"/>
+<Bind eqp="JSOC_Satchel_Charge" to="Wall White"/>
+<Bind eqp="JSOC_Satchel_Charge" to="Wall Brick"/>
+<Bind eqp="JSOC_Satchel_Charge" to="Wall Stone Slabs"/>
+<Bind eqp="JSOC_Satchel_Charge" to="fence_stone_01"/>
+<Bind eqp="JSOC_Satchel_Charge" to="fence_stone_02"/>
+<Bind eqp="JSOC_Satchel_Charge" to="gate_metal_large"/>
+<Bind eqp="JSOC_Satchel_Charge" to="garage_door"/>
+<Bind eqp="JSOC_Satchel_Charge" to="fence_metal_01"/>
+<Bind eqp="JSOC_Satchel_Charge" to="fence_metal_02"/>
+<Bind eqp="JSOC_Satchel_Charge" to="fence_metal_02_02"/>
+<Bind eqp="JMSOC_Satchel_Charge" to="fence_metal_02_03"/>
+<Bind eqp="JSOC_Satchel_Charge" to="fence_metal_corner_01"/>
+
+<Bind eqp="JSOC_C4 Kit" to="Wall"/>
+<Bind eqp="JSOC_C4 Kit" to="Wall White"/>
+<Bind eqp="JSOC_C4 Kit" to="Wall Brick"/>
+<Bind eqp="JSOC_C4 Kit" to="Wall Stone Slabs"/>
+<Bind eqp="JSOC_C4 Kit" to="fence_stone_01"/>
+<Bind eqp="JSOC_C4 Kit" to="fence_stone_02"/>
+<Bind eqp="JSOC_C4 Kit" to="gate_metal_large"/>
+<Bind eqp="JSOC_C4 Kit" to="garage_door"/>
+<Bind eqp="JSOC_C4 Kit" to="fence_metal_01"/>
+<Bind eqp="JSOC_C4 Kit" to="fence_metal_02"/>
+<Bind eqp="JSOC_C4 Kit" to="fence_metal_02_02"/>
+<Bind eqp="JSOC_C4 Kit" to="fence_metal_02_03"/>
+<Bind eqp="JSOC_C4 Kit" to="fence_metal_corner_01"/>
+
+<Bind eqp="JSOC_Breacher_Shotgun" to="door_wood_01_locked"/>
+<Bind eqp="JSOC_Breacher_Shotgun" to="door_wood_old_locked"/>
+<Bind eqp="JSOC_Breacher_Shotgun" to="door_flat_01_locked"/>
+<Bind eqp="JSOC_Breacher_Shotgun" to="gate_poor_01_locked"/>
+<Bind eqp="JSOC_Breacher_Shotgun" to="door_metal_sheet_locked"/>
+<Bind eqp="JSOC_Breacher_Shotgun" to="gate_metal_sheet_locked"/>
+
+<Bind eqp="JSOC_Slap2x" to="door_wood_01_locked"/>
+<Bind eqp="JSOC_Slap2x" to="door_wood_old_locked"/>
+<Bind eqp="JSOC_Slap2x" to="door_flat_01_locked"/>
+<Bind eqp="JSOC_Slap2x" to="gate_poor_01_locked"/>
+<Bind eqp="JSOC_Slap2x" to="door_metal_sheet_locked"/>
+<Bind eqp="JSOC_Slap2x" to="door_metal_sheet"/>
+<Bind eqp="JSOC_Slap2x" to="gate_metal_sheet_locked"/>
+<Bind eqp="JSOC_Slap2x" to="gate_metal_sheet"/>
+<Bind eqp="JSOC_Slap2x" to="door_grate_01_locked"/>
+<Bind eqp="JSOC_Slap2x" to="door_grate_02_locked"/>
+<Bind eqp="JSOC_Slap2x" to="door_glass_sliding_01"/>
+<Bind eqp="JSOC_Slap2x" to="gate_large_double_sliding"/>
+<Bind eqp="JSOC_Slap2x" to="wall_glass"/>
+<Bind eqp="JSOC_Slap2x" to="wall_glass_wood"/>
+<Bind eqp="JSOC_Slap2x" to="window_frame"/>
+<Bind eqp="JSOC_Slap2x" to="window_frame_double"/>
+<Bind eqp="JSOC_Slap2x" to="window_frame_white"/>
+<Bind eqp="JSOC_Slap2x" to="window_frame_double_white"/>
+<Bind eqp="JSOC_Slap2x" to="window_frame_brick"/>
+<Bind eqp="JSOC_Slap2x" to="window_frame_double_brick"/>
+<Bind eqp="JSOC_Slap2x" to="window_frame_slabs"/>
+<Bind eqp="JSOC_Slap2x" to="window_frame_double_slab"/>
+<Bind eqp="JSOC_Slap2x" to="window_frame_narrow"/>
+<Bind eqp="JSOC_Slap2x" to="window_single_stone_wall"/>
+<Bind eqp="JSOC_Slap2x" to="window_single_stone_slab"/>
+
+<Bind eqp="JSOC_Strip_Charge" to="door_wood_01_locked"/>
+<Bind eqp="JSOC_Strip_Charge" to="door_wood_old_locked"/>
+<Bind eqp="JSOC_Strip_Charge" to="door_flat_01_locked"/>
+<Bind eqp="JSOC_Strip_Charge" to="door_glass_sliding_01"/>
+<Bind eqp="JSOC_Strip_Charge" to="gate_large_double_sliding"/>
+<Bind eqp="JSOC_Strip_Charge" to="wall_glass"/>
+<Bind eqp="JSOC_Strip_Charge" to="wall_glass_wood"/>
+<Bind eqp="JSOC_Strip_Charge" to="window_frame"/>
+<Bind eqp="JSOC_Strip_Charge" to="window_frame_double"/>
+<Bind eqp="JSOC_Strip_Charge" to="window_frame_white"/>
+<Bind eqp="JSOC_Strip_Charge" to="window_frame_double_white"/>
+<Bind eqp="JSOC_Strip_Charge" to="window_frame_brick"/>
+<Bind eqp="JSOC_Strip_Charge" to="window_frame_double_brick"/>
+<Bind eqp="JSOC_Strip_Charge" to="window_frame_slabs"/>
+<Bind eqp="JSOC_Strip_Charge" to="window_frame_double_slab"/>
+<Bind eqp="JSOC_Strip_Charge" to="window_frame_narrow"/>
+<Bind eqp="JSOC_Strip_Charge" to="window_single_stone_wall"/>
+<Bind eqp="JSOC_Strip_Charge" to="window_single_stone_slab"/>
+
+
+
+
+
+</Entities>

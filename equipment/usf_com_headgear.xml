@@ -1,0 +1,112 @@
+<Equipment>
+
+
+	<!--PASGT-->
+
+	<Helmet name="com_pasgt_black" inventoryBinding="Helmet" unlockCost="0"
+			   tooltip="@pasgt_name"
+			   description="@pasgt_desc"
+			   img="data/models/humans/attachments/usf_helmet_pasgt_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-6" turnSpeedModifierPercent="-2"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_pasgt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_pasgt.dds" attachSlot="Bip001 Head">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_black.dds" attachSlot="Bip001 Head"/>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="20" piercingProtectionLevel="4"/>
+		</Params>
+	</Helmet>
+
+	<Helmet name="com_pasgt_tan" inventoryBinding="Helmet" unlockCost="0"
+				 tooltip="@pasgt_name"
+				 description="@usf_pasgt_tan_desc"
+				 img="data/models/humans/attachments/usf_helmet_pasgt_ui.dds"
+				>
+		<MobilityModifiers moveSpeedModifierPercent="-6" turnSpeedModifierPercent="-2"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_pasgt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_pasgt_tan.dds" attachSlot="Bip001 Head">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_black.dds" attachSlot="Bip001 Head"/>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="20" piercingProtectionLevel="4"/>
+		</Params>
+	</Helmet>
+
+<!--
+	<Helmet name="com_pasgt_tan" inventoryBinding="Helmet" unlockCost="0"
+				 tooltip="@pasgt_name"
+				 description="@usf_pasgt_tan_desc"
+				 img="data/models/humans/attachments/usf_helmet_pasgt_ui.dds"
+				>
+		<MobilityModifiers moveSpeedModifierPercent="-6" turnSpeedModifierPercent="-2"/>
+			<RenderObject3D model="data/models/humans/attachments/helpers/usf_helper_HeadToUniform.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_black.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_pasgt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_pasgt_tan.dds" attachSlot="customHead">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_black.dds" attachSlot="Bip001 Head"/>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="20" piercingProtectionLevel="4"/>
+		</Params>
+	</Helmet>
+-->
+	<!--MICH 2000-->
+
+	<Helmet name="com_2000_green" inventoryBinding="Helmet" unlockCost="3"
+			   tooltip="@mich2000_tan_name"
+			   description="@com2000_forest_desc"
+			   img="data/models/humans/attachments/usf_helmet_mich_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mich.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mich_painted.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_black.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_1hole.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_1hole.dds" attachSlot="nvg"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="15" piercingProtectionLevel="4"/>
+		</Params>
+	</Helmet>
+
+	<!--MICH 2000 HC-->
+
+	<Helmet name="com_2000_cut" inventoryBinding="Helmet" unlockCost="5"
+			   tooltip="@mich2000_cut_name"
+			   description="@mich2000_cut2_desc"
+			   img="data/models/humans/attachments/usf_helmet_2000cut_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_2001.khm" diffuseTex="data/models/humans/attachments/usf_helmet_2001_3.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_2001_rails.khm" diffuseTex="data/models/humans/attachments/usf_helmet_2001_3.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_black.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_1hole.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_1hole.dds" attachSlot="nvg"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="10" piercingProtectionLevel="4"/>
+		</Params>
+	</Helmet>
+<Helmet name="com_2000_cut_atu" inventoryBinding="Helmet" unlockCostBH="3"
+			   tooltip="@mich2000_cut_name_atu"
+			   description="@mich2000_cut2_atu_desc"
+			   img="data/models/humans/attachments/usf_helmet_2000cut_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_2001.khm" diffuseTex="data/models/humans/attachments/usf_helmet_2001_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_2001_rails.khm" diffuseTex="data/models/humans/attachments/usf_helmet_2001_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_black.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_1hole.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_1hole.dds" attachSlot="nvg"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="10" piercingProtectionLevel="4"/>
+		</Params>
+	</Helmet>
+
+</Equipment>

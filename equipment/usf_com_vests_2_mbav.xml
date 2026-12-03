@@ -1,0 +1,168 @@
+<Equipment>
+
+<!--Black-->
+
+	<!--Leader-->
+	<Armor name="usf_mbav_lead_blk" inventoryBinding="Armor" unlockCost="0"
+			tooltip="@vest_mbav_blk_name"
+		    description="@vest_mbav_com2_desc"
+			img="data/models/equipment/vest_mbav_blk_ui_usf.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-8" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_mbav.khm" diffuseTex="data/models/humans/attachments/usf_vest_mbav_blk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_battle.khm" diffuseTex="data/models/humans/attachments/usf_belt_battle_blk.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="20" piercingProtectionLevel="40"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+	<!--Rifleman/Assaulter-->
+	<Armor name="usf_mbav_assault_blk" inventoryBinding="Armor" unlockCost="0"
+			tooltip="@vest_mbav_blk_name"
+		    description="@vest_mbav_com2_desc"
+			img="data/models/equipment/vest_mbav_blk_ui_usf.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-8" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_mbav.khm" diffuseTex="data/models/humans/attachments/usf_vest_mbav_blk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_assault.khm" diffuseTex="data/models/humans/attachments/usf_belt_shooter_blk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouches_rear.khm" diffuseTex="data/models/humans/attachments/usf_vest_pouches_rear_blk.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="20" piercingProtectionLevel="40"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+	<!--Grenadier-->
+	<Armor name="usf_mbav_gl_blk" inventoryBinding="Armor" unlockCost="0"
+			tooltip="@vest_mbav_blk_name"
+			description="@vest_mbav_com2_desc"
+			img="data/models/equipment/vest_mbav_blk_ui_usf.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-8" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_mbav.khm" diffuseTex="data/models/humans/attachments/usf_vest_mbav_blk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_assault.khm" diffuseTex="data/models/humans/attachments/usf_belt_shooter_blk.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="20" piercingProtectionLevel="40"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+	<!--Automatic Rifleman/Machinegunner-->
+	<Armor name="usf_mbav_mg_blk" inventoryBinding="Armor" unlockCost="0"
+			tooltip="@vest_mbav_blk_name"
+		    description="@vest_mbav_com2_desc"
+			img="data/models/equipment/vest_mbav_blk_ui_usf.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-8" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_mbav.khm" diffuseTex="data/models/humans/attachments/usf_vest_mbav_blk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_mbav_pack.khm" diffuseTex="data/models/humans/attachments/usf_vest_mbav_blk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_assault.khm" diffuseTex="data/models/humans/attachments/usf_belt_shooter_blk.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="20" piercingProtectionLevel="40"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+<!--Coyote Brown-->
+
+	<!--Leader-->
+	<Armor name="usf_mbav_lead_com" inventoryBinding="Armor" unlockCost="4"
+			tooltip="@vest_mbav_cb_name"
+		    description="@vest_mbav_com_desc"
+			img="data/models/equipment/usf_mbav_4_cb_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+			discountedBy="usf_mbav_assault_com, usf_mbav_gl_com, usf_mbav_mg_com"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-12" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_mbav.khm" diffuseTex="data/models/humans/attachments/usf_vest_mbav_com.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_battle.khm" diffuseTex="data/models/humans/attachments/usf_belt_battle_cb.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="20" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Rifleman/Assaulter-->
+	<Armor name="usf_mbav_assault_com" inventoryBinding="Armor" unlockCost="4"
+			tooltip="@vest_mbav_cb_name"
+		    description="@vest_mbav_com_desc"
+			img="data/models/equipment/usf_mbav_4_cb_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+			discountedBy="usf_mbav_lead_com, usf_mbav_gl_com, usf_mbav_mg_com"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-12" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_mbav.khm" diffuseTex="data/models/humans/attachments/usf_vest_mbav_com.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_assault.khm" diffuseTex="data/models/humans/attachments/usf_belt_shooter_cb.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouches_rear.khm" diffuseTex="data/models/humans/attachments/usf_vest_pouches_rear_cb.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="20" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Grenadier-->
+	<Armor name="usf_mbav_gl_com" inventoryBinding="Armor" unlockCost="4"
+			tooltip="@vest_mbav_cb_name"
+			description="@vest_mbav_com_desc"
+			img="data/models/equipment/usf_mbav_4_cb_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+			discountedBy="usf_mbav_lead_com, usf_mbav_assault_com, usf_mbav_mg_com"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-12" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_mbav.khm" diffuseTex="data/models/humans/attachments/usf_vest_mbav_com.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_assault.khm" diffuseTex="data/models/humans/attachments/usf_belt_shooter_cb.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="20" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Automatic Rifleman/Machinegunner-->
+	<Armor name="usf_mbav_mg_com" inventoryBinding="Armor" unlockCost="4"
+			tooltip="@vest_mbav_cb_name"
+		    description="@vest_mbav_com_desc"
+			img="data/models/equipment/usf_mbav_4_cb_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+			discountedBy="usf_mbav_lead_com, usf_mbav_assault_com, usf_mbav_gl_com"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-12" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_mbav.khm" diffuseTex="data/models/humans/attachments/usf_vest_mbav_com.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_mbav_pack.khm" diffuseTex="data/models/humans/attachments/usf_vest_mbav_cb.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_assault.khm" diffuseTex="data/models/humans/attachments/usf_belt_shooter_cb.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="20" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+
+</Equipment>

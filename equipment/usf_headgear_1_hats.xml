@@ -1,0 +1,862 @@
+<Equipment>
+
+	<!--HATs-->
+
+	<Bind eqp="usf_beanie_blk">
+	</Bind>
+	<Helmet name="usf_beanie_blk" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="@usf_beanie_name"
+			description="@usf_beanie_desc"
+			img="data/models/humans/attachments/usf_beanie_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_beanie.khm" diffuseTex="data/models/humans/attachments/usf_beanie_blk.dds" attachSlot="Bip001 Head"/>
+
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+	<Bind eqp="usf_beanie_gr">
+	</Bind>
+	<Helmet name="usf_beanie_gr" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="@usf_beanie_name"
+			description="@usf_beanie_desc"
+			img="data/models/humans/attachments/usf_beanie_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_beanie_headset_helper.khm" diffuseTex="data/models/humans/attachments/usf_beanie_gr.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_helper_ver.khm" diffuseTex="data/models/humans/attachments/usf_sordin_1.dds" attachSlot="headset">
+					<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+	<Helmet name="Beret_com_nso" inventoryBinding="Helmet" unlockCost="0"
+				 tooltip="@beret_com_nso_name"
+				 description="@beret_com_nso_desc"
+				 img="data/models/humans/attachments/usf_beret_ui.dds"
+				 sortId="0"
+				>
+				<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+				<RenderObject3D model="data/models/humans/attachments/swat_beret.khm" diffuseTex="data/models/humans/attachments/usf_beret_black.dds" attachSlot="Bip001 Head">
+					<Specular shininess="8" intensity="1.3"/>
+		        </RenderObject3D>
+
+				<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+					<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+				</Params>
+	</Helmet>
+
+	<Helmet name="Beret_com" inventoryBinding="Helmet" unlockCost="0"
+				 tooltip="@beret_name"
+				 description="@beret_com_desc"
+				 img="data/models/humans/attachments/usf_beret_ui.dds"
+				 sortId="1"
+				>
+				<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+				<RenderObject3D model="data/models/humans/attachments/swat_beret.khm" diffuseTex="data/models/humans/attachments/usf_beret_green.dds" attachSlot="Bip001 Head">
+					<Specular shininess="8" intensity="1.3"/>
+		        </RenderObject3D>
+
+				<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+					<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+				</Params>
+	</Helmet>
+
+	<Helmet name="Beret_sf" inventoryBinding="Helmet" unlockCost="0"
+				 tooltip="@beret_name"
+				 description="@beret_sf_desc"
+				 img="data/models/humans/attachments/usf_beret_ui.dds"
+				 sortId="0"
+				>
+				<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+				<RenderObject3D model="data/models/humans/attachments/swat_beret.khm" diffuseTex="data/models/humans/attachments/usf_beret_7sfg.dds" attachSlot="Bip001 Head">
+					<Specular shininess="8" intensity="1.3"/>
+		        </RenderObject3D>
+
+				<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+					<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+				</Params>
+	</Helmet>
+
+	<!--Pakols-->
+
+	<Helmet name="Pakol Tan" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="@usf_pakol_tan_name"
+			description="@usf_pakol_tan_desc"
+			img="data/models/humans/attachments/cia_beret_ui.dds"
+			sortId="2"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<RenderObject3D model="data/models/humans/attachments/cia_beret.khm" diffuseTex="data/models/humans/attachments/usf_scarf_tan.dds" attachSlot="Bip001 Head">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+
+	<Helmet name="Pakol Black" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="@usf_pakol_blk_name"
+			description="@usf_pakol_blk_desc"
+			img="data/models/humans/attachments/cia_beret_ui.dds"
+			sortId="3"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<RenderObject3D model="data/models/humans/attachments/cia_beret.khm" diffuseTex="data/models/humans/attachments/usf_scarf_black.dds" attachSlot="Bip001 Head">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+
+
+
+	<!--Boonies-->
+
+	<Helmet name="Boonie_mc" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="@usf_boonie_mc_name"
+			description="@usf_boonie_mc_desc"
+			img="data/models/humans/attachments/usf_boonie.dds"
+			sortId="4"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_boonie.khm" diffuseTex="data/models/humans/attachments/usf_boonie_mc.dds" attachSlot="Bip001 Head">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+	<Helmet name="Boonie_m81" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="@usf_boonie_m81_name"
+			description="@usf_boonie_m81_desc"
+			img="data/models/humans/attachments/usf_boonie.dds"
+			sortId="5"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_boonie.khm" diffuseTex="data/models/humans/attachments/usf_boonie_m81.dds" attachSlot="Bip001 Head">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+	<Helmet name="Boonie_aor2" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="@boonie_aor2_name"
+			description="@boonie_aor2_desc"
+			img="data/models/humans/attachments/usf_boonie.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_boonie.khm" diffuseTex="data/models/humans/attachments/usf_boonie_aor2.dds" attachSlot="Bip001 Head">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+	<!--Baseball Caps-->
+
+
+	<Helmet name="SFG Cap Tan" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="Cap Tan"
+			description="@usf_ballcap_desc"
+			img="data/models/humans/attachments/cia_cap_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/usf_cap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+	<Helmet name="SFG Cap Multicam" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="Cap Multicam"
+			description="@usf_ballcap_desc"
+			img="data/models/humans/attachments/cia_cap_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/usf_cap_mc.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_1.dds" attachSlot="Bip001 Head">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+	<!-- JSOC Caps-->
+
+  <Bind eqp="JSOC_Cap BRCC">
+    <to name="cag1"/>
+  </Bind>
+
+  <Helmet name="JSOC_Cap BRCC" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+			sortId="0"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_brcc.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="JSOC_Cap CP">
+    <to name="cag2"/>
+  </Bind>
+
+  <Helmet name="JSOC_Cap CP" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+			sortId="0"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_cp.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="JSOC_Cap KHG">
+    <to name="cag3"/>
+  </Bind>
+
+  <Helmet name="JSOC_Cap KHG" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+			sortId="0"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_khg.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="JSOC_Cap KS">
+    <to name="cag4"/>
+  </Bind>
+
+  <Helmet name="JSOC_Cap KS" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+			sortId="0"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_ks.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="JSOC_Cap God Bless Our Troops US Flag">
+    <to name="cag5"/>
+		<to name="pj1"/>
+  </Bind>
+
+  <Helmet name="JSOC_Cap God Bless Our Troops US Flag" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+			sortId="0"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/usf_cap_mc.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="JSOC_Cap BW">
+    <to name="cag6"/>
+  </Bind>
+
+  <Helmet name="JSOC_Cap BW" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+			sortId="0"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_bw.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+
+  <Bind eqp="JSOC_Cap 551">
+    <to name="sts1"/>
+  </Bind>
+
+  <Helmet name="JSOC_Cap 551" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+			sortId="0"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_551.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+	<Bind eqp="JSOC_Cap Tan">
+  </Bind>
+	<Helmet name="JSOC_Cap Tan" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="@usf_ballcap_name"
+			description="@usf_ballcap_desc"
+			img="data/models/humans/attachments/cia_cap_ui.dds"
+			sortId="0"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/usf_cap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+
+  <!--Reverse Baseball Caps-->
+
+  <Bind eqp="JSOC_R Cap BRCC">
+    <to name="cag1"/>
+  </Bind>
+
+  <Helmet name="JSOC_R Cap BRCC" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+			sortId="1"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_brcc.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_1.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="JSOC_R Cap CP">
+    <to name="cag2"/>
+  </Bind>
+
+  <Helmet name="JSOC_R Cap CP" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+			sortId="1"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_cp.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="JSOC_R Cap KHG">
+    <to name="cag3"/>
+  </Bind>
+
+  <Helmet name="JSOC_R Cap KHG" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+			sortId="1"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_khg.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="JSOC_R Cap KS">
+    <to name="cag4"/>
+  </Bind>
+
+  <Helmet name="JSOC_R Cap KS" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+			sortId="1"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_ks.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="JSOC_R Cap US Flag">
+    <to name="cag5"/>
+		<to name="pj1"/>
+  </Bind>
+
+  <Helmet name="JSOC_R Cap US Flag" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+			sortId="1"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/usf_cap_mc.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="JSOC_R Cap BW">
+    <to name="cag6"/>
+  </Bind>
+
+  <Helmet name="JSOC_R Cap BW" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+			sortId="1"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_bw.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="JSOC_R Cap 551">
+    <to name="sts1"/>
+  </Bind>
+
+  <Helmet name="JSOC_R Cap 551" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+			sortId="1"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_551.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+	<Bind eqp="JSOC_R_Cap Tan">
+	</Bind>
+	<Helmet name="JSOC_R_Cap Tan" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="@usf_ballcap_reverse_name"
+			description="@usf_ballcap_reverse_desc"
+			img="data/models/humans/attachments/usf_rev_cap.dds"
+			sortId="1"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/usf_cap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+
+	<!-- SF Caps-->
+
+  <Bind eqp="SF_Cap BRCC">
+    <to name="sfg1"/>
+  </Bind>
+
+  <Helmet name="SF_Cap BRCC" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_brcc.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="SF_Cap NYFD">
+    <to name="sfg2"/>
+  </Bind>
+
+  <Helmet name="SF_Cap NYFD" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/usf_cap_nyfd.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="SF_Cap CP">
+    <to name="sfg3"/>
+  </Bind>
+
+  <Helmet name="SF_Cap CP" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_cp.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="SF_Cap US Flag">
+    <to name="sfg4"/>
+  </Bind>
+
+  <Helmet name="SF_Cap US Flag" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/usf_cap_mc.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="SF_Cap B And T">>
+  </Bind>
+
+  <Helmet name="SF_Cap B And T" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/usf_cap_B&T.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+	<Bind eqp="usf_ballcap_mcb">
+    <to name="sfg5"/>
+  </Bind>
+
+  <Helmet name="usf_ballcap_mcb" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/usf_cap_mcb.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="SF_Cap OG Green">
+    <to name="sfg6"/>
+  </Bind>
+
+  <Helmet name="SF_Cap OG Green" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_name"
+      description="@usf_ballcap_desc"
+      img="data/models/humans/attachments/cia_cap_ui.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/usf_cap_og green.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <!-- SF Reverse Caps-->
+
+  <Bind eqp="SF_R Cap BRCC">
+    <to name="sfg1"/>
+  </Bind>
+
+  <Helmet name="SF_R Cap BRCC" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_brcc.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="SF_R Cap NYFD">
+    <to name="sfg2"/>
+  </Bind>
+
+  <Helmet name="SF_R Cap NYFD" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/usf_cap_nyfd.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="SF_R Cap CP">
+    <to name="sfg3"/>
+  </Bind>
+
+  <Helmet name="SF_R Cap CP" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/jsoc_ballcap_cp.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="SF_R Cap US Flag">
+    <to name="sfg4"/>
+  </Bind>
+
+  <Helmet name="SF_R Cap US Flag" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/usf_cap_mc.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+  <Bind eqp="SF_R Cap B And T">
+  </Bind>
+
+  <Helmet name="SF_R Cap B And T" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/usf_cap_B&T.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+	<Bind eqp="usf_r_ballcap_mcb">
+		<to name="sfg5"/>
+	</Bind>
+
+	<Helmet name="usf_r_ballcap_mcb" inventoryBinding="Helmet" unlockCost="0"
+			tooltip="@usf_ballcap_reverse_name"
+			description="@usf_ballcap_reverse_desc"
+			img="data/models/humans/attachments/usf_rev_cap.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="1"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_ballcap.khm" diffuseTex="data/models/humans/attachments/usf_cap_mcb.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<Params protectionInfoText="@equipment_protect2" allowNVG="false">
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Helmet>
+
+  <Bind eqp="SF_R Cap OG Green">
+    <to name="sfg6"/>
+  </Bind>
+
+  <Helmet name="SF_R Cap OG Green" inventoryBinding="Helmet" unlockCost="0"
+      tooltip="@usf_ballcap_reverse_name"
+      description="@usf_ballcap_reverse_desc"
+      img="data/models/humans/attachments/usf_rev_cap.dds"
+    >
+    <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+    <ConcealmentModifier add="1"/>
+
+    <RenderObject3D model="data/models/humans/attachments/usf_ballcap_backwards.khm" diffuseTex="data/models/humans/attachments/usf_cap_og green.dds" attachSlot="Bip001 Head"/>
+    <RenderObject3D model="data/models/humans/attachments/usf_headset.khm" diffuseTex="data/models/humans/attachments/usf_sordin_2.dds" attachSlot="Bip001 Head">
+      <Specular shininess="8" intensity="1.3"/>
+    </RenderObject3D>
+
+    <Params protectionInfoText="@equipment_protect2" allowNVG="false">
+      <ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+    </Params>
+  </Helmet>
+
+
+</Equipment>

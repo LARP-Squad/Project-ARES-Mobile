@@ -1,0 +1,1004 @@
+<FirearmAttackTypes>
+
+	<AttackType name="jsoc_proximity_dummy_chad">
+		<ModifiableParams
+			minAimTime="10000"
+			maxAimTime="10000"
+			minShots="1"
+			maxShots="1"
+			resetTime="1000"
+			accuracyAdd="-1000"
+			followupShotAccuracyAdd="-100"
+			critChanceAdd="-100"
+		/>
+	</AttackType>
+
+
+
+<!---- HK416 Shorty Carbines ---->
+
+<!-- Changed the shoots from 2-2 to -1-3, this way they'll shoot whatever is needed until reaching the 3 rounds, then, the reset time will apply.
+	WARNING!
+	Needs to be properly tested outside of the range, if possible, in a heavy-enemy CQB map
+	
+	-Levan 
+-->
+
+	<AttackType name="JSOC_SBR_PointBlankTriples">
+		<ModifiableParams
+			minAimTime="300"
+			maxAimTime="325"
+			roundsPerSecondOverride="8.55"
+			minShots="3"
+			maxShots="4"
+			resetTime="187"
+			accuracyAdd="-60"
+			followupShotAccuracyAdd="33"
+			critChanceAdd="12"
+		/>
+	</AttackType>
+	
+<!-- I've slightly adjusted the reset time so there's a small delay between shots, instead of looking like they're 4 consecutive shots - Levan -->
+
+	<AttackType name="JSOC_SBR_Controlled_Pairs">
+		<ModifiableParams
+			minAimTime="325"
+			maxAimTime="412"
+			roundsPerSecondOverride="7.42"
+			minShots="2"
+			maxShots="2"
+			resetTime="212"
+			accuracyAdd="-35"
+			followupShotAccuracyAdd="28"
+			critChanceAdd="8"
+		/>
+	</AttackType>
+
+
+	<AttackType name="JSOC_SBR_Rythm_Drill">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="6.6"
+			minAimTime="412"
+			maxAimTime="512"
+			minShots="1"
+			maxShots="2"
+			resetTime="263"
+			accuracyAdd="-43"
+			followupShotAccuracyAdd="+18"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+	
+	<AttackType name="JSOC_SBR_Mid_Range">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="5.6"
+			minAimTime="512"
+			maxAimTime="630"
+			minShots="1"
+			maxShots="2"
+			resetTime="390"
+			accuracyAdd="-55"
+			followupShotAccuracyAdd="+25"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_SBR_Mid_Range_Mounted">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="4.87"
+			minAimTime="585"
+			maxAimTime="680"
+			minShots="1"
+			maxShots="10"
+			resetTime="390"
+			accuracyAdd="-20"
+			followupShotAccuracyAdd="+6"
+			critChanceAdd="0"
+		/>
+	</AttackType>	
+	
+
+	<AttackType name="JSOC_SBR_Long_Range">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="5"
+			minAimTime="630"
+			maxAimTime="718"
+			minShots="1"
+			maxShots="2"
+			resetTime="512"
+			accuracyAdd="-60"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_SBR_Long_Mounted">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="3.75"
+			minAimTime="720"
+			maxAimTime="800"
+			minShots="1"
+			maxShots="10"
+			resetTime="512"
+			accuracyAdd="-20"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+	
+	<AttackType name="JSOC_SBR_Plinking">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="2.4"
+			minAimTime="718"
+			maxAimTime="805"
+			minShots="1"
+			maxShots="10"
+			resetTime="610"
+			accuracyAdd="-90"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_SBR_Plinking_Mounted">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="2"
+			minAimTime="850"
+			maxAimTime="850"
+			minShots="1"
+			maxShots="10"
+			resetTime="610"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>	
+
+
+
+	<!---- HK416 Recce Rifles ---->
+
+<!-- Building directly off of the SBR attack types these are meant to be a little slower up close but sustain well into medium range, surpassing the SBR attacks at about 15m. 
+-->
+
+	<AttackType name="JSOC_Recce_PointBlankTriples">
+		<ModifiableParams
+			minAimTime="355"
+			maxAimTime="380"
+			roundsPerSecondOverride="7.7"
+			minShots="3"
+			maxShots="5"
+			resetTime="250"
+			accuracyAdd="-70"
+			followupShotAccuracyAdd="33"
+			critChanceAdd="10"
+		/>
+	</AttackType>
+	
+<!-- I've slightly adjusted the reset time so there's a small delay between shots, instead of looking like they're 4 consecutive shots - Levan -->
+
+	<AttackType name="JSOC_Recce_Controlled_Pairs">
+		<ModifiableParams
+			minAimTime="380"
+			maxAimTime="445"
+			roundsPerSecondOverride="7.1"
+			minShots="2"
+			maxShots="2"
+			resetTime="290"
+			accuracyAdd="-15"
+			followupShotAccuracyAdd="20"
+			critChanceAdd="8"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_Recce_Rythm_Drill">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="6.6"
+			minAimTime="445"
+			maxAimTime="515"
+			minShots="1"
+			maxShots="2"
+			resetTime="263"
+			accuracyAdd="-25"
+			followupShotAccuracyAdd="+14"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+	
+	<AttackType name="JSOC_Recce_Mid_Range">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="4.8"
+			minAimTime="515"
+			maxAimTime="615"
+			minShots="1"
+			maxShots="2"
+			resetTime="390"
+			accuracyAdd="-35"
+			followupShotAccuracyAdd="+25"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_Recce_Mid_Range_Mounted">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="3.6"
+			minAimTime="575"
+			maxAimTime="660"
+			minShots="1"
+			maxShots="10"
+			resetTime="390"
+			accuracyAdd="-5"
+			followupShotAccuracyAdd="+6"
+			critChanceAdd="0"
+		/>
+	</AttackType>	
+	
+
+	<AttackType name="JSOC_Recce_Long_Range">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="3.9"
+			minAimTime="615"
+			maxAimTime="670"
+			minShots="1"
+			maxShots="2"
+			resetTime="512"
+			accuracyAdd="-30"
+			followupShotAccuracyAdd="10"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_Recce_Long_Mounted">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="3.2"
+			minAimTime="690"
+			maxAimTime="740"
+			minShots="1"
+			maxShots="10"
+			resetTime="512"
+			accuracyAdd="-5"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+	
+	<AttackType name="JSOC_Recce_Plinking">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="2.8"
+			minAimTime="670"
+			maxAimTime="750"
+			minShots="1"
+			maxShots="10"
+			resetTime="610"
+			accuracyAdd="-45"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_Recce_Plinking_Mounted">
+		<ModifiableParams
+			
+			roundsPerSecondOverride="2.4"
+			minAimTime="670"
+			maxAimTime="750"
+			minShots="1"
+			maxShots="10"
+			resetTime="610"
+			accuracyAdd="-25"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="0"
+		/>
+	</AttackType>	
+
+
+
+<!----Note: all other HK416 attack types are linked to Ares Ranger attack types in Project ARES Core--->
+
+<!-- Note2: all other HK416 experimental attack types are inside delta_attacktypes_levanExperiments.xml -->
+
+
+
+
+<!------HK417 12.5" Heavy Assault Rifle------->
+<!------These attack types are copies of the Ares SF SCAR-H rifle----->
+
+<!-- 
+	@Briz
+	
+	I've heavily modified the attack types, making them in general, a little slower, and most importantly, focusing on the ammo expense, reducing the wasted bullets on targets, increasing, in general, the overall effectivity.
+		-Levan
+-->
+
+<!-- SF Heavy Carbine -->
+	<AttackType name="JSOC_HeavyRapidFireClose">
+		<ModifiableParams
+			minAimTime="335"
+			maxAimTime="385"
+			roundsPerSecondOverride="6.25"
+			minShots="-1"
+			maxShots="5"
+			resetTime="300"
+			accuracyAdd="-28"
+			followupShotAccuracyAdd="-9"
+			critChanceAdd="8"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_HeavyClose">
+		<ModifiableParams
+			minAimTime="385"
+			maxAimTime="470"
+			roundsPerSecondOverride="5.5"
+			minShots="-1"
+			maxShots="-1"
+			resetTime="240"
+			accuracyAdd="-25"
+			followupShotAccuracyAdd="9"
+			critChanceAdd="6"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_HeavyMid">
+		<ModifiableParams
+			minAimTime="470"
+			maxAimTime="565"
+			roundsPerSecondOverride="5"
+			minShots="-1"
+			maxShots="4"
+			resetTime="400"
+			accuracyAdd="-20"
+			followupShotAccuracyAdd="13.5"
+			critChanceAdd="13"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_HeavyMidMounted">
+		<ModifiableParams
+			minAimTime="555"
+			maxAimTime="595"
+			roundsPerSecondOverride="3.75"
+			minShots="2"
+			maxShots="3"
+			resetTime="405"
+			accuracyAdd="+12"
+			followupShotAccuracyAdd="18"
+			critChanceAdd="20"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_HeavyLong">
+		<ModifiableParams
+			minAimTime="565"
+			maxAimTime="675"
+			roundsPerSecondOverride="2.25"
+			minShots="1"
+			maxShots="2"
+			resetTime="430"
+			accuracyAdd="+15"
+			followupShotAccuracyAdd="18"
+			critChanceAdd="16"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_HeavyLongMounted">
+		<ModifiableParams
+			minAimTime="595"
+			maxAimTime="655"
+			roundsPerSecondOverride="2"
+			minShots="1"
+			maxShots="1"
+			resetTime="410"
+			accuracyAdd="+20"
+			followupShotAccuracyAdd="27"
+			critChanceAdd="22"
+		/>
+	</AttackType>
+
+	<AttackType name="JSOC_HeavyLongXX">
+		<ModifiableParams
+			minAimTime="675"
+			maxAimTime="850"
+			roundsPerSecondOverride="1.5"
+			minShots="1"
+			maxShots="1"
+			resetTime="560"
+			accuracyAdd="+10"
+			followupShotAccuracyAdd="25"
+			critChanceAdd="19"
+		/>
+	</AttackType>
+
+
+
+<!---- ISA AK-47 -------->
+<!------These attack types are copies of the Commando Leader AKM from Ares SF/Commando----->
+
+<!--
+	@Briz
+	
+	I've modified the attack types here too, now they have smaller accuracy drop, but the follow-up shoots also reduce the accuracy.
+	
+	My idea behind this is that they "are" Americans, so, no matter how much they do train, the AK isn't their predilected gun, so, their performance would fall behind from, say, the Commandos, who have been using the AK as their 
+	platform for years.
+-->
+
+	<AttackType name="ISA_AK_RapidFire">
+		<ModifiableParams
+			minAimTime="350"
+			maxAimTime="400"
+			roundsPerSecondOverride="7"
+			minShots="1"
+			maxShots="4"
+			resetTime="300"
+			accuracyAdd="-35"
+			followupShotAccuracyAdd="-6"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+
+
+
+	<AttackType name="ISA_AK_AutoFire">
+		<ModifiableParams
+			minAimTime="340"
+			maxAimTime="420"
+			minShots="2"
+			maxShots="6"
+			resetTime="300"
+			accuracyAdd="-45"
+			followupShotAccuracyAdd="+2"
+			critChanceAdd="-5"
+		/>
+	</AttackType>
+
+
+	<AttackType name="ISA_AK_RapidFireMed">
+		<ModifiableParams
+			minAimTime="400"
+			maxAimTime="650"
+			roundsPerSecondOverride="5.4"
+			minShots="2"
+			maxShots="3"
+			resetTime="250"
+			accuracyAdd="-50"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="10"
+		/>
+	</AttackType>
+
+	<AttackType name="ISA_AKAimedFire">
+		<ModifiableParams
+			minAimTime="650"
+			maxAimTime="700"
+			roundsPerSecondOverride="1.5"
+			minShots="1"
+			maxShots="2"
+			resetTime="450"
+			accuracyAdd="6"
+			followupShotAccuracyAdd="6"
+			critChanceAdd="8"
+		/>
+	</AttackType>
+
+	<AttackType name="ISA_AKAimedFireXX">
+		<ModifiableParams
+			minAimTime="700"
+			maxAimTime="800"
+			roundsPerSecondOverride="1.5"
+			minShots="1"
+			maxShots="1"
+			resetTime="600"
+			accuracyAdd="5"
+			followupShotAccuracyAdd="5"
+			critChanceAdd="7"
+		/>
+	</AttackType>
+
+
+<!-----------------------------------------------------------	Pistols	------------------------------------------------------------------------>
+
+<!-----------------------------------------------------------	9mm	------------------------------------------------------------------------>
+<!--
+	Double tap
+	
+	Instead of the 2-2 usual bullets, it uses 1-2 to simulate the Mozambique.
+	
+	Very low aim time
+	Little penalty
+	Moderate critic increase
+-->
+
+	<AttackType name="jsoc_9mm_doubleTap_pistol">
+		<ModifiableParams
+			minAimTime="245"
+			maxAimTime="275"
+			minShots="1"
+			maxShots="2"
+			resetTime="325"
+			accuracyAdd="20"
+			followupShotAccuracyAdd="-5"
+			critChanceAdd="27"
+		/>
+	</AttackType>
+	
+<!--
+	Fast fire
+	
+	Round stream at high speed
+-->
+
+	<AttackType name="jsoc_9mm_fastFire_g17">
+		<ModifiableParams
+			minAimTime="275"
+			maxAimTime="310"
+			minShots="-1"
+			maxShots="-1"
+			resetTime="350"
+			accuracyAdd="12"
+			followupShotAccuracyAdd="-7"
+			critChanceAdd="7"
+			roundsPerSecondOverride="6.5"
+		/>
+	</AttackType>
+
+
+	<AttackType name="jsoc_9mm_fastFire_pistol">
+		<ModifiableParams
+			minAimTime="275"
+			maxAimTime="310"
+			minShots="-1"
+			maxShots="-1"
+			resetTime="350"
+			accuracyAdd="9"
+			followupShotAccuracyAdd="-9"
+			critChanceAdd="9"
+		/>
+	</AttackType>
+	
+	
+<!--
+	
+	Controlled Pairs
+	
+	Always 2 shots
+	Highly accurate
+	Slower fire rate
+	
+-->
+
+	<AttackType name="jsoc_9mm_controlledPairs_pistol">
+		<ModifiableParams
+			minAimTime="310"
+			maxAimTime="350"
+			minShots="2"
+			maxShots="2"
+			resetTime="510"
+			accuracyAdd="16"
+			followupShotAccuracyAdd="+9"
+			critChanceAdd="+13"
+			roundsPerSecondOverride="4.2"
+		/>
+	</AttackType>
+	
+<!--
+	
+	Aimed fire
+	
+	Always 2 shots
+	Highly accurate (for a pistol)
+	Slow fire and recover
+	
+-->
+
+	<AttackType name="jsoc_9mm_aimedFire_pistol">
+		<ModifiableParams
+			minAimTime="350"
+			maxAimTime="380"
+			minShots="1"
+			maxShots="2"
+			resetTime="530"
+			accuracyAdd="+13"
+			followupShotAccuracyAdd="+20"
+			critChanceAdd="+9"
+			roundsPerSecondOverride="2.6"
+		/>
+	</AttackType>
+
+	<AttackType name="jsoc_9mm_aimedFireXX_pistol">
+		<ModifiableParams
+			minAimTime="380"
+			maxAimTime="405"
+			minShots="1"
+			maxShots="-1"
+			resetTime="545"
+			accuracyAdd="+8"
+			followupShotAccuracyAdd="+14"
+			critChanceAdd="+6"
+			roundsPerSecondOverride="2.1"
+		/>
+	</AttackType>
+	
+	<AttackType name="jsoc_9mm_aimedFireXXX_pistol">
+		<ModifiableParams
+			minAimTime="405"
+			maxAimTime="610"
+			minShots="1"
+			maxShots="-1"
+			resetTime="605"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="0"
+			critChanceAdd="0"
+			roundsPerSecondOverride="1.7"
+		/>
+	</AttackType>
+
+
+
+
+	<!--
+	HI LEVAN I don't know what I'm doing and this is just me messing around with the attack types for the G17 VIP. It is supposed to be very fast shooting and accurate, kinda slow aim time though because its heavier.
+	
+	Average Aim Time
+	High ROF
+	High Accuracy
+	Moderate critic increase
+-->
+
+	<AttackType name="jsoc_g17_go_nuts">
+		<ModifiableParams
+			minAimTime="295"
+			maxAimTime="325"
+			minShots="2"
+			maxShots="5"
+			resetTime="200"
+			accuracyAdd="-10"
+			followupShotAccuracyAdd="+5"
+			critChanceAdd="22"
+			roundsPerSecondOverride="8.0"
+		/>
+	</AttackType>
+	
+
+	<AttackType name="jsoc_g17_fastFire">
+		<ModifiableParams
+			minAimTime="325"
+			maxAimTime="360"
+			minShots="2"
+			maxShots="10"
+			resetTime="250"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="0"
+			critChanceAdd="7"
+			roundsPerSecondOverride="7.3"
+		/>
+	</AttackType>
+
+
+	<AttackType name="jsoc_g17_marksmanship">
+		<ModifiableParams
+			minAimTime="360"
+			maxAimTime="405"
+			minShots="1"
+			maxShots="1"
+			resetTime="275"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="-9"
+			critChanceAdd="9"
+		/>
+	</AttackType>
+	
+	
+
+	<AttackType name="jsoc_g17_aimedFire">
+		<ModifiableParams
+			minAimTime="405"
+			maxAimTime="445"
+			minShots="1"
+			maxShots="1"
+			resetTime="333"
+			accuracyAdd="0"
+			followupShotAccuracyAdd="0"
+			critChanceAdd="+2"
+		/>
+	</AttackType>
+
+	
+	<AttackType name="jsoc_g17_winging_shots">
+		<ModifiableParams
+			minAimTime="445"
+			maxAimTime="610"
+			minShots="1"
+			maxShots="17"
+			resetTime="3"
+			accuracyAdd="-12"
+			followupShotAccuracyAdd="+5"
+			critChanceAdd="0"
+			roundsPerSecondOverride="2.3"
+		/>
+	</AttackType>
+
+
+
+<!-----------------------------------------------------------	S&W .40	------------------------------------------------------------------------>
+
+	<!--
+		Double tap
+		
+		Instead of the 2-2 usual bullets, it uses 1-2 to simulate the Mozambique.
+		
+		Very low aim time
+		Little penalty
+		Moderate critic increase
+	-->
+
+		<AttackType name="jsoc_40_doubleTap_pistol">
+			<ModifiableParams
+				minAimTime="275"
+				maxAimTime="310"
+				minShots="-1"
+				maxShots="2"
+				resetTime="435"
+				accuracyAdd="20"
+				followupShotAccuracyAdd="-18"
+				critChanceAdd="30"
+			/>
+		</AttackType>
+	
+		<AttackType name="jsoc_40_tripleTap_pistol">
+			<ModifiableParams
+				minAimTime="310"
+				maxAimTime="310"
+				minShots="-1"
+				maxShots="3"
+				resetTime="503"
+				accuracyAdd="20"
+				followupShotAccuracyAdd="-21"
+				critChanceAdd="24"
+			/>
+		</AttackType>
+		
+	<!--
+		
+		Controlled Pairs
+		
+		Always 2 shots
+		Highly accurate
+		Slower fire rate
+		
+	-->
+
+		<AttackType name="jsoc_40_controlledPairs_pistol">
+			<ModifiableParams
+				minAimTime="310"
+				maxAimTime="370"
+				minShots="2"
+				maxShots="2"
+				resetTime="510"
+				accuracyAdd="16"
+				followupShotAccuracyAdd="+9"
+				critChanceAdd="+13"
+				roundsPerSecondOverride="3.6"
+			/>
+		</AttackType>
+		
+
+	
+	<!--
+		
+		Aimed fire
+		
+		Always 2 shots
+		Highly accurate (for a pistol)
+		Slow fire and recover
+		
+	-->
+
+		<AttackType name="jsoc_40_aimedFire_pistol">
+			<ModifiableParams
+				minAimTime="370"
+				maxAimTime="440"
+				minShots="1"
+				maxShots="2"
+				resetTime="475"
+				accuracyAdd="+13"
+				followupShotAccuracyAdd="-17"
+				critChanceAdd="+13"
+				roundsPerSecondOverride="2"
+			/>
+		</AttackType>
+
+		<AttackType name="jsoc_40_aimedFireXX_pistol">
+			<ModifiableParams
+				minAimTime="440"
+				maxAimTime="510"
+				minShots="-1"
+				maxShots="6"
+				resetTime="486"
+				accuracyAdd="+8"
+				followupShotAccuracyAdd="-20"
+				critChanceAdd="+9"
+				roundsPerSecondOverride="1.5"
+			/>
+		</AttackType>
+		
+		<AttackType name="jsoc_40_aimedFireXXX_pistol">
+			<ModifiableParams
+				minAimTime="510"
+				maxAimTime="700"
+				minShots="-1"
+				maxShots="6"
+				resetTime="560"
+				accuracyAdd="0"
+				followupShotAccuracyAdd="-24"
+				critChanceAdd="0"
+				roundsPerSecondOverride="1"
+			/>
+		</AttackType>
+		
+		
+		
+		
+
+<!-----------------------------------------------------------	SMG & PDW	--------------------------------------------------------------------->
+
+
+<!--
+	Automatic fire
+	Very little recoil
+	Long bursts
+	
+	The important part is to stream as many bullets as possible to enemies at room distance rather than hitting vitals
+	
+	For UMP9 and 45, overwrite the ROF to 10.
+-->
+
+	<AttackType name="jsoc_9mm_autoFire_mp5k">
+		<ModifiableParams
+			minAimTime="325"
+			maxAimTime="325"
+			minShots="2"
+			maxShots="-1"
+			resetTime="200"
+			accuracyAdd="-8"
+			followupShotAccuracyAdd="-8"
+			critChanceAdd="-8"
+		/>
+	</AttackType>
+
+<!--
+	3 rounds burst 
+	Very little recoil
+	High critic
+		
+-->
+
+	<AttackType name="jsoc_9mm_burstFire_mp5k">
+		<ModifiableParams
+			minAimTime="325"
+			maxAimTime="350"
+			minShots="3"
+			maxShots="3"
+			resetTime="300"
+			accuracyAdd="-16"
+			followupShotAccuracyAdd="-8"
+			critChanceAdd="6"
+		/>
+	</AttackType>
+
+<!--
+	Fast Fire
+	Very fast single shots
+-->
+	<AttackType name="jsoc_9mm_fastFire_mp5k">
+		<ModifiableParams
+			
+			minAimTime="350"
+			maxAimTime="350"
+			roundsPerSecondOverride="7.2"
+			minShots="1"
+			maxShots="-1"
+			resetTime="105"
+			accuracyAdd="-24"
+			followupShotAccuracyAdd="11"
+			critChanceAdd="-4"
+		/>
+	</AttackType>	
+	
+	<AttackType name="jsoc_9mm_fastFireXX_mp5k">
+		<ModifiableParams
+			
+			minAimTime="350"
+			maxAimTime="475"
+			roundsPerSecondOverride="6.7"
+			minShots="1"
+			maxShots="-1"
+			resetTime="205"
+			accuracyAdd="-24"
+			followupShotAccuracyAdd="11"
+			critChanceAdd="-4"
+		/>
+	</AttackType>	
+
+<!--
+	Aimed fire
+	Slowly aimed fire
+-->
+	<AttackType name="jsoc_9mm_aimedFire_mp5k">
+		<ModifiableParams
+			
+			minAimTime="475"
+			maxAimTime="510"
+			roundsPerSecondOverride="5.2"
+			minShots="1"
+			maxShots="3"
+			resetTime="415"
+			accuracyAdd="-20"
+			followupShotAccuracyAdd="8"
+			critChanceAdd="0"
+		/>
+	</AttackType>
+	
+	
+	<AttackType name="jsoc_9mm_aimedFireXX_mp5k">
+		<ModifiableParams
+			minAimTime="512"
+			maxAimTime="760"
+			roundsPerSecondOverride="4.3"
+			minShots="1"
+			maxShots="2"
+			resetTime="530"
+			accuracyAdd="-26"
+			followupShotAccuracyAdd="-6"
+			critChanceAdd="-11"
+		/>
+	</AttackType>
+	
+	<AttackType name="jsoc_9mm_aimedFireXXX_mp5k">
+		<ModifiableParams
+			minAimTime="765"
+			maxAimTime="1024"
+			roundsPerSecondOverride="3.5"
+			minShots="1"
+			maxShots="2"
+			resetTime="710"
+			accuracyAdd="-34"
+			followupShotAccuracyAdd="-9"
+			critChanceAdd="-16"
+		/>
+	</AttackType>			
+				
+		
+		
+<!-----------------------------------------------------------	JTAC & EXTERNAL SUPPORT	--------------------------------------------------------------------->
+
+
+	<AttackType name="jsoc_jtac_requestSlow">
+		<ModifiableParams
+			minAimTime="3900"
+			maxAimTime="4800"
+			roundsPerSecondOverride="1"
+			minShots="1"
+			maxShots="1"
+			resetTime="5000"
+			accuracyAdd="+100"
+		/>
+	</AttackType>			
+
+
+
+
+</FirearmAttackTypes>

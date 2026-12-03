@@ -1,0 +1,23 @@
+<Animations>
+
+
+	<Animation name="bullpup_reload_usf" >
+		<File name="data/animations/bullpup/i_bullpup_reload.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+	</Animation>
+	
+	<Animation name="bullpup_aim_usf">
+		<File name="data/animations/bullpup/i_bullpup_aim.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+		<IK type="gunTwoHanded" elbowHeightAdjust="-0.12" />
+	</Animation>
+
+
+	<Animation name="bullpup_idle_usf" speedSyncWithUnit="0.5" loop="false">
+		<File name="data/animations/bullpup/i_bullpup_aim.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+		<IK type="gunTwoHanded" elbowHeightAdjust="-0.12" />
+	</Animation>
+	
+
+</Animations>

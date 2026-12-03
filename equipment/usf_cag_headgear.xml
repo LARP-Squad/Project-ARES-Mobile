@@ -1,0 +1,575 @@
+<Equipment>
+
+
+	<!--MICH 2002-->
+
+	<Bind eqp="JSOC_Gunfighter_GRN">
+
+		<to name="cag2"/>
+		<to name="cag5"/>
+	</Bind>
+
+	<Helmet name="JSOC_Gunfighter_GRN" inventoryBinding="Helmet" unlockCost="0"
+			   tooltip="@cag_mich2002_name"
+			   description="@cag_mich2002_desc"
+			   img="data/models/humans/attachments/jsoc_helmet_gunfighter_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/jsoc_helmet_gunfighter.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_gunfighter.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_goggles_up.khm" diffuseTex="data/models/humans/attachments/jsoc_goggles.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac1.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_gunfighter.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_anvis_mount.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_pvs23.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_black.dds" attachSlot="Bip001 Head"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="15" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+	<Bind eqp="JSOC_Gunfighter_TAN">
+		<to name="cag1"/>
+		<to name="cag4"/>
+	</Bind>
+
+	<Helmet name="JSOC_Gunfighter_TAN" inventoryBinding="Helmet" unlockCost="0"
+			   tooltip="@cag_mich2002_name"
+			   description="@cag_mich2002_desc"
+			   img="data/models/humans/attachments/jsoc_helmet_gunfighter_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_helmet_gunfighter.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_gunfighter_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_goggles_down.khm" diffuseTex="data/models/humans/attachments/jsoc_goggles.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac1.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_gunfighter.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_anvis_mount.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_pvs23.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_black.dds" attachSlot="Bip001 Head"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="15" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+	<Bind eqp="JSOC_Gunfighter_BLK">
+		<to name="cag3"/>
+		<to name="cag6"/>
+	</Bind>
+
+	<Helmet name="JSOC_Gunfighter_BLK" inventoryBinding="Helmet" unlockCost="0"
+			   tooltip="@cag_mich2002_name"
+			   description="@cag_mich2002_desc"
+			   img="data/models/humans/attachments/jsoc_helmet_gunfighter_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_helmet_gunfighter.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_gunfighter_3.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac1.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_gunfighter.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_anvis_mount.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_pvs23.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_black.dds" attachSlot="Bip001 Head"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="15" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+
+	<Bind eqp="JSOC_STS_MICH2001">
+
+		<to name="sts1"/>
+		<to name="pj1"/>
+	</Bind>
+
+	<Helmet name="JSOC_STS_MICH2001" inventoryBinding="Helmet" unlockCost="0"
+			   tooltip="@cag_mich2001_name"
+			   description="@cag_mich2001_desc"
+			   img="data/models/humans/attachments/usf_helmet_2000cut_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+		<ConcealmentModifier add="-3"/>
+
+
+		<RenderObject3D model="data/models/humans/attachments/jsoc_helmet_2001.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_2001_isa.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac1.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_gunfighter.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_1hole.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_1hole.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_black.dds" attachSlot="Bip001 Head"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="10" piercingProtectionLevel="30"/>
+		</Params>
+	</Helmet>
+
+<Bind eqp="CAG_FAST_XP_0">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+	</Bind>
+
+	<Helmet name="CAG_FAST_XP_0" inventoryBinding="Helmet" unlockCost="2"
+               discountedBy="JSOC_Airframe, CAG_Airframe"
+			   tooltip="@cag_fastold_name"
+			   description="@cag_fastold_desc"
+			   img="data/models/humans/attachments/jsoc_helmet_xp_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/jsoc_helmet_xp_2.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_xp_old.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_headset_comtac1.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_gunfighter.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_anvis_back_xp.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_gpnvg.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_anvis_mount_xp.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_pvs23.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_anvis_batterycase_xp.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_gunfighter.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="15" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+	<Bind eqp="CAG_Airframe">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+	</Bind>
+
+
+	<Bind eqp="CAG_Airframe">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+	</Bind>
+
+	<Helmet name="CAG_Airframe" inventoryBinding="Helmet" unlockCost="2"
+			   discountedBy="JSOC_Airframe, CAG_FAST_XP_0"
+			   tooltip="@cag_cryeairframe_name"
+			   description="@cag_cryeairframe_desc"
+			   img="data/models/humans/attachments/usf_helmet_airframe_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-5"/>
+
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_airframe.khm" diffuseTex="data/models/humans/attachments/usf_helmet_airframe_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_airframe_cover.khm" diffuseTex="data/models/humans/attachments/usf_helmet_airframe_cover.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_comtac3.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_anvis_mount.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_pvs23.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_charge.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_charge.dds" attachSlot="LightMount_2"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="12" piercingProtectionLevel="30"/>
+		</Params>
+	</Helmet>
+
+	<Bind eqp="JSOC_Airframe">
+		<to name="sts1"/>
+		<to name="pj1"/>
+	</Bind>
+
+
+	<Helmet name="JSOC_Airframe" inventoryBinding="Helmet" unlockCost="2"
+			   discountedBy="CAG_Airframe, CAG_FAST_XP_0"
+			   tooltip="@cag_cryeairframe_name"
+			   description="@cag_cryeairframe_desc"
+			   img="data/models/humans/attachments/usf_helmet_airframe_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-5"/>
+
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_airframe.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_airframe_gray.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_comtac3.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_tw.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_tw.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_charge.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_charge.dds" attachSlot="LightMount_2"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="12" piercingProtectionLevel="30"/>
+		</Params>
+	</Helmet>
+
+
+
+<Bind eqp="CAG_FAST_XP_1">
+		<to name="cag1"/>
+		<to name="cag4"/>
+	</Bind>
+
+	<Helmet name="CAG_FAST_XP_1" inventoryBinding="Helmet" unlockCost="4"
+			   discountedBy="CAG_FAST_XP_2, CAG_FAST_XP_3, JSOC_STS_Maritime"
+			   tooltip="@cag_fastxp_name"
+			   description="@cag_fastxp_desc"
+			   img="data/models/humans/attachments/jsoc_helmet_xp_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/jsoc_helmet_xp.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_xp.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_comtac3.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_dpam_mount.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_gpnvg.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_1"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_mpls.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_mpls.dds" attachSlot="LightMount_2"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="15" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+
+	<Bind eqp="CAG_FAST_XP_2">
+		<to name="cag2"/>
+		<to name="cag5"/>
+	</Bind>
+
+	<Helmet name="CAG_FAST_XP_2" inventoryBinding="Helmet" unlockCost="4"
+			   discountedBy="CAG_FAST_XP_1, CAG_FAST_XP_3, JSOC_STS_Maritime"
+			   tooltip="@cag_fastxp_name"
+			   description="@cag_fastxp_desc"
+			   img="data/models/humans/attachments/jsoc_helmet_xp_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/jsoc_helmet_xp.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_xp.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_dpam_mount.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_gpnvg.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_mpls.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_mpls.dds" attachSlot="LightMount_1"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_charge.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_charge.dds" attachSlot="LightMount_2"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_goggles_frame.khm" diffuseTex="data/models/humans/attachments/jsoc_goggles_frame.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_goggles_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/jsoc_goggles_lens.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="15" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+
+
+	<Bind eqp="CAG_FAST_XP_3">
+		<to name="cag3"/>
+		<to name="cag6"/>
+	</Bind>
+
+	<Helmet name="CAG_FAST_XP_3" inventoryBinding="Helmet" unlockCost="4"
+			   discountedBy="CAG_FAST_XP_1, CAG_FAST_XP_2, JSOC_STS_Maritime"
+			   tooltip="@cag_fastxp_name"
+			   description="@cag_fastxp_desc"
+			   img="data/models/humans/attachments/jsoc_helmet_xp_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/jsoc_helmet_xp.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_xp_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_dpam_mount.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_gpnvg.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_1"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_mpls.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_mpls.dds" attachSlot="LightMount_2"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="15" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+
+	<Bind eqp="JSOC_STS_Maritime">
+		<to name="sts1"/>
+
+	</Bind>
+
+
+	<Helmet name="JSOC_STS_Maritime" inventoryBinding="Helmet" unlockCost="4"
+		  discountedBy="CAG_FAST_XP_2, CAG_FAST_XP, JSOC_PJ_Maritime"
+		  tooltip="@cag_fastmt_name"
+		  description="@cag_fastmt_desc"
+			   img="data/models/humans/attachments/usf_helmet_mt_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_mt_aor1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_rail_mt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_rail_mt_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_comtac3.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_3.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_batt_pouch.khm" diffuseTex="data/models/humans/attachments/usf_helmet_battery_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt_tape.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_manta.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_1"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_goggles_down.khm" diffuseTex="data/models/humans/attachments/jsoc_goggles.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_skel.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_skel.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_charge.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_charge.dds" attachSlot="LightMount_2"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="10" piercingProtectionLevel="30"/>
+		</Params>
+	</Helmet>
+
+
+	<Bind eqp="JSOC_PJ_Maritime">
+		<to name="pj1"/>
+	</Bind>
+
+	<Helmet name="JSOC_PJ_Maritime" inventoryBinding="Helmet" unlockCost="4"
+		  discountedBy="CAG_FAST_XP_2, CAG_FAST_XP"
+		  tooltip="@cag_fastmt_name"
+		  description="@cag_fastmt_desc"
+			   img="data/models/humans/attachments/usf_helmet_mt_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="0"/>
+
+				<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_tan.dds" attachSlot="Bip001 Head"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_helmet_rail_mt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_rail_mt_1.dds" attachSlot="Bip001 Head"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_headset_comtac3.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_1.dds" attachSlot="Bip001 Head"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_skel.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_skel.dds" attachSlot="nvg"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_helmet_batt_pouch.khm" diffuseTex="data/models/humans/attachments/usf_helmet_battery_blk.dds" attachSlot="Bip001 Head"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_1"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt_patch.khm" diffuseTex="data/models/humans/attachments/jsoc_pj_helmet_mt_fths_mc.dds" attachSlot="Bip001 Head"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="10" piercingProtectionLevel="30"/>
+		</Params>
+	</Helmet>
+
+
+
+	<Bind eqp="CAG_FTHS_1">
+		<to name="cag1"/>
+		<to name="cag4"/>
+	</Bind>
+
+	<Helmet name="CAG_FTHS_1" inventoryBinding="Helmet" unlockCostBH="3"
+			   discountedBy="CAG_FTHS_2, CAG_FTHS_3, JSOC_STS_FTHS, JSOC_PJ_FTHS"
+			   tooltip="@cag_fths_name"
+			   description="@cag_fths_desc"
+			   img="data/models/humans/attachments/usf_helmet_fths_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_fths_mc.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_rail_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_rail_fths.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_amps.khm" diffuseTex="data/models/humans/attachments/usf_headset_amps_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_dpam_mount.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_gpnvg.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_ferro.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_battery.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_manta2.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_camera.khm" diffuseTex="data/models/humans/attachments/usf_helmet_camera.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt_patch.khm" diffuseTex="data/models/humans/attachments/jsoc_helmet_mt_fths_mc.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_fths.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_4"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_mpls.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_mpls.dds" attachSlot="LightMount_3"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="15" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+
+	<Bind eqp="CAG_FTHS_2">
+		<to name="cag2"/>
+		<to name="cag5"/>
+	</Bind>
+
+	<Helmet name="CAG_FTHS_2" inventoryBinding="Helmet" unlockCostBH="3"
+			   discountedBy="CAG_FTHS_1, CAG_FTHS_3, JSOC_STS_FTHS, JSOC_PJ_FTHS"
+			   tooltip="@cag_fths_name"
+			   description="@cag_fths_desc"
+			   img="data/models/humans/attachments/usf_helmet_fths_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_fths_mc.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_rail_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_rail_fths.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_dpam_mount.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_gpnvg.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_batt_aglite.khm" diffuseTex="data/models/humans/attachments/usf_helmet_batt_aglite_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_battery.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_helstar.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_fths.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_1"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_charge.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_charge.dds" attachSlot="LightMount_4"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="15" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+
+	<Bind eqp="CAG_FTHS_3">
+		<to name="cag3"/>
+		<to name="cag6"/>
+	</Bind>
+
+	<Helmet name="CAG_FTHS_3" inventoryBinding="Helmet" unlockCostBH="3"
+			   discountedBy="CAG_FTHS_1, CAG_FTHS_2, JSOC_STS_FTHS, JSOC_PJ_FTHS"
+			   tooltip="@cag_fths_name"
+			   description="@cag_fths_desc"
+			   img="data/models/humans/attachments/usf_helmet_fths_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_fths_mc.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_rail_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_rail_fths.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_amps.khm" diffuseTex="data/models/humans/attachments/usf_headset_amps_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_dpam_mount.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_gpnvg.dds" attachSlot="CAG_Mount"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_batt_mohawk.khm" diffuseTex="data/models/humans/attachments/usf_helmet_battery_mc.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt_tape.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_helstar.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_led.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_3"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_fths.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_charge.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_charge.dds" attachSlot="LightMount_4"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="15" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+
+
+
+	<Bind eqp="JSOC_STS_FTHS">
+		<to name="sts1"/>
+	</Bind>
+
+	<Helmet name="JSOC_STS_FTHS" inventoryBinding="Helmet" unlockCostBH="3"
+			   discountedBy="CAG_FTHS_2, CAG_FTHS_3, CAG_FTHS_1, JSOC_PJ_FTHS"
+			   tooltip="@cag_fths_name"
+			   description="@cag_fths_desc"
+			   img="data/models/humans/attachments/usf_helmet_fths_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_fths_black.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_rail_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_rail_mt_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_fths.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_amps.khm" diffuseTex="data/models/humans/attachments/usf_headset_amps_3.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_batt_aglite.khm" diffuseTex="data/models/humans/attachments/usf_helmet_batt_aglite_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_battery.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_helstar.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_led.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_3"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_charge.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_charge.dds" attachSlot="LightMount_4"/>
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="11" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+	<Bind eqp="JSOC_PJ_FTHS">
+		<to name="pj1"/>
+	</Bind>
+
+	<Helmet name="JSOC_PJ_FTHS" inventoryBinding="Helmet" unlockCostBH="3"
+			   discountedBy="CAG_FTHS_2, CAG_FTHS_3, CAG_FTHS_1"
+			   tooltip="@cag_fths_name"
+			   description="@cag_fths_desc"
+			   img="data/models/humans/attachments/usf_helmet_fths_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_fths_mc.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_rail_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_rail_fths.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_comtac2.khm" diffuseTex="data/models/humans/attachments/usf_headset_comtac_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_fths.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_ferro.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_battery.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_manta2.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt_patch.khm" diffuseTex="data/models/humans/attachments/jsoc_pj_helmet_mt_fths_mc.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_fths.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_4"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_mpls.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_mpls.dds" attachSlot="LightMount_3"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="11" piercingProtectionLevel="40"/>
+		</Params>
+	</Helmet>
+
+
+<Bind eqp="JSOC_PVS23">
+
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+
+	</Bind>
+	<HelmetNVG name="JSOC_PVS23" inventoryBinding="HelmetNVG" unlockCost="0"
+			tooltip="@cag_pvs23_name"
+			description="@cag_pvs23_desc"
+			img="data/models/humans/attachments/usf_nvg_anavs6_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="-1"/>
+		<ConcealmentModifier add="0" />
+
+		<!-- fov params overwrite the base ones -->
+		<ModifiableParams
+			fovDegrees="70"
+			fovRadiusMeters="0.42"
+			fovRangeMeters="45"
+		/>
+
+		<!-- this is shown for daylight missions -->
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_pvs23.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_pvs23.dds" attachSlot="nvg_up">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<!-- this is shown in night missions -->
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_pvs23.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_pvs23.dds" attachSlot="nvg_down">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+		<RenderObject3D model="data/models/humans/attachments/ares_nvg_light.khm" diffuseTex="data/textures/fx/ares_light_flare_01.dds" diffuseColor="84ff47" blendMode="add" attachSlot="Bip001 Head">
+		</RenderObject3D>
+	</HelmetNVG>
+
+
+<Bind eqp="JSOC_AVS10">
+
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+
+	</Bind>
+	<HelmetNVG name="JSOC_AVS10" inventoryBinding="HelmetNVG" unlockCost="6"
+			tooltip="@cag_anvis10_name"
+			description="@cag_anvis10_desc"
+			img="data/models/humans/attachments/jsoc_anvis10_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="-1"/>
+		<ConcealmentModifier add="0" />
+
+		<!-- fov params overwrite the base ones -->
+		<ModifiableParams
+			fovDegrees="90"
+			fovRadiusMeters="0.42"
+			fovRangeMeters="45"
+		/>
+
+		<!-- this is shown for daylight missions -->
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_avs10.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_avs10.dds" attachSlot="nvg_up">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<!-- this is shown in night missions -->
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_avs10.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_avs10.dds" attachSlot="nvg_down">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+		<RenderObject3D model="data/models/humans/attachments/ares_nvg_light.khm" diffuseTex="data/textures/fx/ares_light_flare_01.dds" diffuseColor="84ff47" blendMode="add" attachSlot="Bip001 Head">
+		</RenderObject3D>
+	</HelmetNVG>
+
+</Equipment>

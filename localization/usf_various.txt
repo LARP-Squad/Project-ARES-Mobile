@@ -1,0 +1,34 @@
+@crowbar_usf=A very standard crowbar that you carry around to force open doors.\n\nVery loud and can be quite slow - especially on metal doors - so use it when stealth isn't of the essence.
+
+@lockpick_usf=There are moments when you don't want the whole neighborhood to know you are there.\n\nThis is the prefect tool for these rare situations. definitely not the fastest method out there, but it will grant you silent access
+
+@bolt_cutter_usf_desc=An old school, muscle-powered Bolt Cutter gets you through bars and chain without much commotion or collateral damage, and it never runs out of fuel!\n\nA good friend for stealthy adventures, particularly in the countryside.\n\nUse it to cut through chainlink fences, padlocked doors and even jail bars.
+
+@usf_utility_saw_name=Power Saw
+@usf_utility_saw_desc=A saw isn’t exactly what you had in mind when you think military, but this hefty bad boy can cut through metal like butter to rescue trapped helicopter crew after a bad crash.\n\nThe blade loses its edge pretty easily though, and we don't have the budget for a spare at hand, so use it wisely.\n\nCutting Time: 6s
+
+@usf_9bang_name=2x 9-Banger
+
+@usf_9bang_kit_name=3x 9-Banger
+
+@usf_9bang_desc=Tier-1 Special Mission Units make prodigious use of these distraction devices, which excel in high-stakes hostage rescue scenarios.\n\nAfter detonating, a long string of concussive blasts will continue to stun enemies inside the radius, giving you plenty of time to flood a room with gun barrels.\n\nFuse time: Instant\nEffective Range: 1m\nMax Range: 4.5m
+
+@usf_9bang_use_ttip=Throw 9-banger
+
+@usf_9bang_disabled_ttip=No Joy
+
+
+@usf_firearm_m72_name=M72 LAW
+@usf_firearm_m72_desc=A lightweight, disposable rocket launcher that is favored by US SOF.
+
+@usf_firearm_carlgustaf_name=M3 Carl Gustaf
+@usf_firearm_carlgustaf_desc=When the time comes to disregard collateral damage and obliterate enemy positions, we call on our Company 'Goose' Teams to join the platoon and bring their favorite toy with them.\n\nThe M3 RAWS, or Carl Gustaf as it's lovingly referred, is a shoulder-fired, reloadable recoilless rifle that adds an absurd amount of high-explosive capability to the team's loadout.
+
+@menu_game_tool_ram_ttip=Use Ram
+
+@usf_mirror_name=Mirror Wand
+@usf_mirror_desc=This inconspicuous mirror can be used around corners to have a peek into the unknown.\n\nYour guys will automatically turn to check "red ghosts" - the last known location of bad guys, so intel is a lot faster and safer, provided that you keep your head in, that is.
+@usf_menu_game_mirror_ttip=Use mirror wand
+
+@usf_man_dress_name=Man Dress
+@usf_man_dress_desc=This local Nowheraki garb for clandestine operations consists of a simple shawl, or poncho, to conceal equipment.\n\nAs a highly trained ISA Intel Specialist, you will be asked to infiltrate deep into enemy territory and integrate with target groups.

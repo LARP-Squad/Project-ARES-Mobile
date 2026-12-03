@@ -1,0 +1,25 @@
+<Equipment>
+
+<!--Multicam-->
+
+	<Armor name="usf_chestrig_mc" inventoryBinding="Armor" unlockCost="0"
+			tooltip="@vest_chestrig_mc_name"
+		  description="@vest_chestrig_mc_desc"
+			img="data/models/equipment/usf_vest_rig_ui.dds"
+			sortId="9999"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_chestrig.khm" diffuseTex="data/models/humans/attachments/usf_vest_chestrig_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_battle.khm" diffuseTex="data/models/humans/attachments/usf_belt_battle_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-148.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-148_mc.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="0" piercingProtectionLevel="0"/>
+		</Params>
+	</Armor>
+
+
+</Equipment>

@@ -1,0 +1,212 @@
+<Equipment>
+	<!-- FAST XP -->
+
+	<Bind eqp="MICH_2000_tan">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+	</Bind>
+
+	<Bind eqp="MICH_2000_cut">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+	</Bind>
+
+	<Bind eqp="com_2000_green">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+	<Bind eqp="com_2000_cut">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+	<Bind eqp="com_2000_cut_atu">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+	<!-- PASGT -->
+	<Bind eqp="com_pasgt_black">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com4"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com10"/>
+		<to name="com12"/>
+	</Bind>
+
+	<Bind eqp="com_pasgt_tan">
+		<to name="com3"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com9"/>
+		<to name="com11"/>
+	</Bind>
+
+
+	<!-- FAST MT -->
+	<Bind eqp="FASTMT_tan">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+	</Bind>
+
+
+	<!-- FAST FTHS -->
+	<Bind eqp="FTHS_tan">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+	</Bind>-->
+
+	<!--
+	<Bind eqp="FTHS_snakeskin">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+	</Bind>-->
+
+	<!-- Boonie MC -->
+	<Bind eqp="Boonie_mc">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+	</Bind>
+
+	<!-- Boonie M81 -->
+	<Bind eqp="Boonie_m81">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+	<!-- Beret -->
+	<Bind eqp="Beret_sf">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+	</Bind>
+
+	<Bind eqp="Beret_com_nso">
+		<to name="com1"/>
+		<to name="com5"/>
+		<to name="com9"/>
+	</Bind>
+
+	<Bind eqp="Beret_com">
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+
+	<!-- Pakol Tan -->
+	<Bind eqp="Pakol Tan">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+
+	<!-- Pakol Black -->
+	<Bind eqp="Pakol Black">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+</Equipment>

@@ -1,0 +1,136 @@
+
+Fuck this shit and fuck everything i am fully given up of trying to fucking standardize the new naming conventions
+for the uniform items, each time i try to do it i ended up breaking something and having to start again, at least the
+name tags are done now
+
+Sorry everyone who have to edit this or translate this, remember kids this is why we follow good modders practices and
+fucking stick to the naming conventions so we don't have deal with this shit afterwards- Anthony
+
+@Crye_G3_MC_name=G3 Multicam
+@Crye_G3_MC_desc=A slightly more modern option, the Crye Precision G3 combat uniform is a great do-all set, suitable for a wide range of environments.\n\nIn Service: 2013-Present
+@Softshell_G3_MC_name=Softshell Jacket MC
+@Softshell_G3_MC_desc=For chilly mountain ops, add a softshell jacket from Beyond clothing so that you won't freeze to death in your OP.\n\nIn the words of Garand Thumb:\n"Freezing to death sucks".\n\nIn Service: 2013-Present
+@Rugby_G3_MC_name=Rugby Shirt Multicam
+@Rugby_G3_MC_desc=For more hot and humid climates, the BOSS Rugby shirt from Velocity Systems provides better heat dissipation and breathability.\n\nIn Service: 2013-Present
+@Crye_AC_MC_name=AC Multicam
+@Crye_AC_MC_desc=Standard issue for Batt Boiis since 2009 and still seeing use even today.\n\nThe Crye Precision Army Custom Combat Uniform was designed for pure combat use, and is aggressively cut for maximum mobility.\n\nIn Service: 2009-Present
+@PCU_name=PCU Level 5
+@PCU_desc=For peak GWOT aesthetic, add a Level 5 PCU from Patagonia to stay warm in chilly environments.\n\nIn Service: 2001-2010's
+@DCU_name=Raid DCU
+@DCU_desc=Speaking of peak GWOT aesthetic, the Desert Combat Uniform as well and its Woodland sibling were commonly modified into so called Raid BDU/DCUs by SOF units.\n\nDon't worry too much about spilling coffee on it.\n\nIn Service:\n\n1991-2008 (Army)\n\n1991-Present (SOF)
+@ACU_UCP_Reg_name=ACU UCP
+@ACU_UCP_Reg_desc=Standard issue Army Combat Uniform in Universal Camouflage Pattern.\n\nAn infamously controversial pattern better named the Universal Couch Pattern for hiding in your granmas living room rather then the battlefield.\n\nIn Service:\n\n2005-2010 (Theater)\n\n2005-2015 (Garrison)
+@ACU_MC_Reg_name=ACU OEFCP
+@ACU_MC_Reg_desc=Due to the ineffectiveness of UCP "Couch Pattern", starting in 2010 the Army begun issuing ACUs in Multicam to soldiers deployed in Afghan.\n\nPhased out in favour of OCP beginning in 2015, but still remains in use by USASOC.\n\nIn Service: 2010-Present
+
+
+#SF
+
+@L9MC_name=L9 Multicam
+@L9MC_desc=From the makers of the legendary PCU, Patagonia. The L9 combat shirt and pants are designed with mobility in mind.\n\nApply Crye's Multicam pattern, and you will have a uniform suitable for more environments than you might think at first, for a more reasonable price.\n\nIn Service: 2013-Present
+@usf_TShirt_MC_name=BLK T-Shirt w/ L9 MC
+@usf_TShirt_MC_desc=When it gets damn hot out in the desert, rocking a t-shirt paired with Patagonia's L9 pants and some sunscreen might do the trick.\n\nIn Service: 2013-Present.
+@Crye_G3_MCA_name=G3 MC Arid
+@Crye_G3_MCA_desc=Crye Multicam in a palette swifted towards the tan and sand colors, much more suitable for pure desert environments than the greener Multicam.\n\nIn Service: 2013-Present
+@Crye_G3_MCT_name=G3 MC Tropic
+@Crye_G3_MCT_desc=A greener version of the Multicam, designed to blend in forests and jungles, used by operators deployed in Nowheraki to blend in the green belts of the country.\n\nIn Service: 2013-Present
+@M81_Woodland_SF_name=BDU M81
+@M81_Woodland_SF_desc=Old Rockers never die, and Woodland neither.\n\nBack from its apparent grave when the new "Sofa Camo" took the US Military by assault, your Green Berets will look just like one of their Nowheraki partners.\n\nIn Service: 1981-Present
+@usf_TShirt_BduM81_name=BLK T-Shirt w/ BDU M81
+@usf_TShirt_BduM81_desc=Pair this getup with a baseball cap for that guerilla look.\n\nIn Service: 1981-Present.
+@Softshell_l9_m81_name=Softshell M81
+@Softshell_l9_m81_desc=For chilly mountain ops, add a softshell jacket from Beyond clothing so that you won't freeze to death in your OP.\n\nIn the words of Garand Thumb:\n"Freezing to death sucks".\n\nIn Service: 2008-Present
+@M81_beyond_SF_name=A9 Special Mission Shirt
+@M81_beyond_SF_desc=Combat shirts are the new hotness, and SF companies used their unit funds to procure these fancy Beyond A9 Special Mission combat shirts in Woodland. More breathable and comfortable than BDUs, whilst maintaining cover with their Nowheraki partners.\n\nIn Service: 2009-2014
+@Crye_G3_MCB_Combat_name=G3 MC Black
+@Crye_G3_MCB_Combat_desc=Raise the Black. The G3 MC Black is used by SF to blend in with the Nowheraki Army Commando counter terror units.\n\nBut is distinct enough to differentiate from their partner force. And hey, it does look pretty cool even if it isn't very good camo.
+@Crye_G3_MCB_Rugby_name=Rugby Kill Cell MCB
+@Crye_G3_MCB_Rugby_desc=Velocity Systems BOSS Rugby shirt in Multicam Black, paired with matching G3 pants. Used by operators assigned to CTAC aka "Kill Cell".\n\nIn Service: 2020-Present
+@Crye_G3_WoodlandTiger_SF_name=G3 Woodland Tiger
+@Crye_G3_WoodlandTiger_SF_desc=An Vietnam classic, this pattern was brought back for training alongside the Commandos, and honors the legacy of the Green Berets during the 'Nam War.\n\nPlus, it works shockingly well in the greener pastures of Nowheraki!\n\nIn Service: 2019-Present
+#Commandos
+
+#Woodland
+@camo_nwa_m81_name=BDU M81
+@camo_nwa_m81_desc=The classic and well known US Woodland.\nIn service for more than half a century, in the practical totality of the world armies.\nAlthough completely replaced in both US and Nowheraki service, it gives a distinctive look to the Commando Brigade.\n\nIn Service: 1995-Present
+
+#Choco-chip
+@camo_nwa_choco_name=NDBDU Choc Chip
+@camo_nwa_choco_desc=A recolor of the US 6-Color Uniform, popularly known as "Choco-chip".\nIt sports several green and coffee patches instead of the original browns, more adapted to the local terrain.\n\nIn Service: 1995-Present
+@camo_nwa_chocoUp_name=NDBDU Rolled Up
+@camo_nwa_chocoUp_desc=When the Nowheraki Sun hits, there's not much you can do, but at least, rolling your sleeves up will help a little.\n\nJust be careful with the sun burns.\n\nIn Service: 1995-Present
+
+#Greek Lizard
+@camo_nwa_liz_name=BDU Desert Lizard
+@camo_nwa_liz_desc=A local take on the desert variant of the Greek Lizard design, this camo was standardized for the Nowheraki Army and the newly minted Nowheraki Commando Brigade for operating in arid terrain, replacing the old 6-color Nowheraki uniform for a fresher look.
+
+Blend in with our glorious nation of Nowheraki desert environment with your new "Gypsy Lizard" uniform we may or may not stole form the Greeks, just don't blame your higher ups if you don't like it.
+
+#Nowheraki Woodland
+@camo_nwa_woodland_name=NCU NWoodland
+@camo_nwa_woodland_desc=A digital design, features medium green, lime green and brown patches, delivered in an ACU-styled uniform.
+
+#Brush Strokes
+@camo_nwa_strokes_name=NCU Brushstrokes
+@camo_nwa_strokes_desc=Transitional camouflage made out of multiple "brushes" over a green base layer in the same color palette as Crye's Multicam.
+
+#Black
+@camo_nwa_black_name=Combat Shirt Black
+@camo_nwa_black_desc=Black on black. An intimidating black ACU-cut uniform with its jacket modified into a combat shirt for increased comfort.
+
+
+#JSOC
+@jsoc_camo_dcu_name=DCU
+@jsoc_camo_dcu_desc=The Desert Combat Uniform as well and its Woodland sibling were commonly modified into so called Raid BDU/DCUs by SOF units.\n\nDon't worry too much about spilling coffee on it.\n\nIn Service:\n\n1991-2008 (Army).\n\n1991-Present (SOF).
+@jsoc_camo_g2_sand_name=AC Khaki
+@jsoc_camo_g2_sand_desc=A unique version of the classic Crye G2 combat uniform, only a handful of units procured these prototypes for a brief time in the beginning of GWOT.\n\nIn Service: Mid 2000's.
+@jsoc_camo_dig3_name=AC DIG3
+@jsoc_camo_dig3_desc=Crye Army Custom G2 uniform with a dashing JSOC prototype DIG2 pattern. Nearly identical to AOR2, however laid out horizontally on the uniform.\n\nIn Service: Mid 2000's.
+@jsoc_camo_dig2_name=AC DIG2
+@jsoc_camo_dig2_desc=Nearly identical to the AOR1 Navy Customs worn by NSWDG, these Army Custom DIG2 pattern uniforms were exclusively worn by Delta Force and operators attached to their missions.\n\nFun fact: These uniforms (possibly replicas) were inaccurately used by the NSWDG SEALs in Zero Dark Thirty (2012)\n\nIn Service: Mid 2000's.
+@jsoc_camo_multiG1_name=G1.5 Multicam
+@jsoc_camo_multiG1_desc=A prototype G2 top, paired by with G1 combat pants dating all the way back to the Future Force Warrior program. Worn briefly by CAG in the 2000s.\n\nIn Service: Early-Mid 2000's.
+@jsoc_camo_multiG2_name=AC Multicam
+@jsoc_camo_multiG2_desc=Crye Army Custom G2 uniform with cut sleeves and G3 kneepads. An aging uniform long surpassed by the G3 and G4, it however still remains in use, especially by CAG.\n\nIn Service: Mid 2000's-Present.
+@jsoc_camo_mixed_name=AC DIG2/MC
+@jsoc_camo_mixed_desc=DIG2 combat top with cut sleeves paired with G2 pants in Multicam. Sometimes you just gotta slap something together.
+@jsoc_camo_mc_civ_desc=Crye Precision G3 combat top paired with civilian pants for a slightly more low-key appearance... atleast from the waist down.
+@jsoc_camo_civ_name=Plain Clothes
+@jsoc_camo_civ_desc=On some missions it might be a better idea to appear to the enemy and bystanders as a civilian...\n\nFrom a distance at the very least as you're probably rocking your Gucci Multicam plate carrier, and blaster.
+@Crye_G3_MCB_name=G3 MC Black
+@Crye_G3_MCB_desc=Crye Precision G3s in Multicam Black, a Law Enforcement version of the classic pattern. While not an effective pattern in nature, it does add some cool factor.\n\nIn Service: 2013-Present.
+@NGCU_name=Next-Gen Combat Uniform
+@NGCU_desc=The latest Patagonia shirt and the innovative Army IHWCU pants are like wearing indestructible pajamas.
+@G4_name=G4 Multicam
+@G4_desc=The latest iteration of the iconic Crye Precision combat uniform. It's a slimmer fit and perhaps a bit of a throwback to the G1 combat uniform design.
+
+@usf_unifrom_G3_aor2_name=G3 AOR2
+@usf_cag_unifrom_G3_aor2_desc=Various patterns have been selected for Tier 1 use simply due to its resemblance to that of host-nation forces.\n\nHowever make no mistake, we were never here.
+
+#ISA
+
+--Legacy--
+@usf_cag_isa_uniform_wip_name=Not In Use
+@usf_cag_isa_uniform_wip_desc=Due to technical difficulties, ISA is currently relying on Helmet options to handle clothing appearance. We will be working on this in the future, thank you for your patience.
+
+@usf_cag_isa_uniform_pakol_name=Pakol
+@usf_cag_isa_uniform_pakol_desc=Type: Covert\n\nA nice little hat. Sometimes you just wanna wear a nice little hat.
+
+@usf_cag_isa_uniform_shemagh_name=Shemagh
+@usf_cag_isa_uniform_shemagh_desc=Type: Covert\n\nAn appropriately themed head dress to the costume party.
+
+@usf_cag_isa_uniform_ballcap_name=Ballcap
+@usf_cag_isa_uniform_reverse_ballcap_name=Reverse Ballcap
+@usf_cag_isa_uniform_ballcap_desc=Type: Deniable\n\nStill no protection from anything besides prickly bushes, looks pretty out of place, but somehow makes you move a little faster.
+
+@usf_cag_isa_uniform_highcut_name=High-Cut Lvl II
+@usf_cag_isa_uniform_highcut_desc=Type: Tactical\n\nClassic High Cut helmet and tactical vest, we're going in fast and hard.
+
+@usf_cag_isa_uniform_midcut_name=Mid-Cut Lvl II
+@usf_cag_isa_uniform_midcut_desc=Type: Tactical\n\nWhen you finally get a chance to go kinetic on a target you've spent months prepping, you want the best gear available. Level II protection can only stop pistol threats but the added coverage of the mid-cut design helps.
+
+@usf_cag_isa_uniform_highcutLvl3_name=High-Cut Lvl III
+@usf_cag_isa_uniform_highcutLvl3_desc=Type: Tactical\n\nNo fooling anyone here, this get-up for for taking care of business and moving on target with the ground force. Level III protection has been reported to stop 7.62mm intermediate threats, but if it comes to that we've screwed up.
+
+--New--
+@usf_unifrom_isa_civ_desc=A crucial wear if you planning any type of low vis operation in the field.\n\nThe clothes are not anything special and a bit rugged but hey if you play your cards right they will do the job.\n\nKeep in mind make sure you have the appropriate gear to go covert, not even the airsoft game excuse will save you.

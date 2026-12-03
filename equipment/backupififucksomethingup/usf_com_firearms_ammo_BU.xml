@@ -1,0 +1,460 @@
+<Equipment>
+
+
+	<Ammo name="usf_M43SU_762x39_AKM"
+			tooltip="@ammo_762FMJM43_name"
+			description="@ammo_762FMJM43_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+>
+		<Params roundsPerSecond="10"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="24" end="21" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="20" end="17" startDist="0" endDist="40"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+
+<!--Norinco 7.62x39 Steel bullet (China) -->
+
+	<Ammo name="usf_Type56CH_762x39_AKM"
+			tooltip="@ammo_usf_type56_762_name"
+			description="@ammo_usf_type56_762_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+>
+		<Params roundsPerSecond="10"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="24" end="21" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="29" end="21" startDist="0" endDist="45"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+	
+	
+<!-- M67 Lead Core (Yugoslavia) -->	
+	<Ammo name="usf_M67YU_762x39_AKM"
+	tooltip="@ammo_usf_m67_762_name"
+	description="@ammo_usf_m67_762_desc"
+	img="data/models/weapons/attachments/m855_ammo_ui.dds"
+	unlockCost="1"	>
+
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="10"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="28" end="18" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="31" end="22" startDist="0" endDist="45"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>	
+	
+<!-- Sako M43 AP (Finland) -->
+
+	<Ammo name="usf_SakoM43FN_762x39_AKM"
+			tooltip="@ammo_usf_sakoAP_762_name"
+			description="@ammo_usf_sakoAP_762_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+>
+		<Params roundsPerSecond="10"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="22" end="18" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="21" startDist="0" endDist="50"/>
+			<ArmorPenetration start="65" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+	
+	
+	
+	
+	<!--Zastava M70-->
+	
+	<Ammo name="usf_M43SU_762x39_M70"
+			tooltip="@ammo_762FMJM43_name"
+			description="@ammo_762FMJM43_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+>
+		<Params roundsPerSecond="10"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="24" end="21" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="18" end="17" startDist="0" endDist="40"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+
+<!--Norinco 7.62x39 Steel bullet (China) -->
+
+	<Ammo name="usf_Type56CH_762x39_M70"
+			tooltip="@ammo_usf_type56_762_name"
+			description="@ammo_usf_type56_762_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+>
+		<Params roundsPerSecond="10"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="24" end="21" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="26" end="21" startDist="0" endDist="45"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+	
+	
+<!-- M67 Lead Core (Yugoslavia) -->	
+	<Ammo name="usf_M67YU_762x39_M70"
+	tooltip="@ammo_usf_m67_762_name"
+	description="@ammo_usf_m67_762_desc"
+	img="data/models/weapons/attachments/m855_ammo_ui.dds"
+	unlockCost="1"	>
+
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="10"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="28" end="18" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="29" end="22" startDist="0" endDist="45"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>	
+	
+<!-- Sako M43 AP (Finland) -->
+
+	<Ammo name="usf_SakoM43FN_762x39_M70"
+			tooltip="@ammo_usf_sakoAP_762_name"
+			description="@ammo_usf_sakoAP_762_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+>
+		<Params roundsPerSecond="10"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="22" end="18" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="23" end="21" startDist="0" endDist="50"/>
+			<ArmorPenetration start="65" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+	
+	
+
+<!--AMD 65-->
+	
+	
+	<Ammo name="usf_M43SU_762x39_AMD"
+			tooltip="@ammo_762FMJM43_name"
+			description="@ammo_762FMJM43_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+>
+		<Params roundsPerSecond="12.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="21" end="19" startDist="0" endDist="75"/>
+			<CriticalChancePercent start="18" end="15" startDist="0" endDist="35"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+
+<!--Norinco 7.62x39 Steel bullet (China) -->
+
+	<Ammo name="usf_Type56CH_762x39_AMD"
+			tooltip="@ammo_usf_type56_762_name"
+			description="@ammo_usf_type56_762_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+>
+		<Params roundsPerSecond="12.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="24" end="21" startDist="0" endDist="75"/>
+			<CriticalChancePercent start="27" end="19" startDist="0" endDist="35"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+	
+	
+<!-- M67 Lead Core (Yugoslavia) -->	
+	<Ammo name="usf_M67YU_762x39_AMD"
+	tooltip="@ammo_usf_m67_762_name"
+	description="@ammo_usf_m67_762_desc"
+	img="data/models/weapons/attachments/m855_ammo_ui.dds"
+	unlockCost="1"	>
+
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="12.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="26" end="17" startDist="0" endDist="75"/>
+			<CriticalChancePercent start="29" end="20" startDist="0" endDist="35"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>	
+	
+<!-- Sako M43 AP (Finland) -->
+
+	<Ammo name="usf_SakoM43FN_762x39_AMD"
+			tooltip="@ammo_usf_sakoAP_762_name"
+			description="@ammo_usf_sakoAP_762_amd_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+>
+		<Params roundsPerSecond="12.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="21" end="16" startDist="0" endDist="75"/>
+			<CriticalChancePercent start="25" end="16" startDist="0" endDist="35"/>
+			<ArmorPenetration start="60" end="50" startDist="0" endDist="75"/>
+		</Params>
+	</Ammo>
+	
+	
+	
+	
+<!--		RPK			-->	
+
+	<Ammo name="usf_M43SU_762x39_RPK"
+			tooltip="@ammo_762FMJM43_name"
+			description="@ammo_762FMJM43_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+>
+		<Params roundsPerSecond="10"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="24" end="21" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="20" end="17" startDist="0" endDist="55"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+	
+	<Ammo name="usf_Type56CH_762x39_RPK"
+			tooltip="@ammo_usf_type56_762_name"
+			description="@ammo_usf_type56_762_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+>
+		<Params roundsPerSecond="10"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="28" end="23" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="33" end="24" startDist="0" endDist="60"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="usf_M67YU_762x39_RPK"
+	tooltip="@ammo_usf_m67_762_name"
+	description="@ammo_usf_m67_762_desc"
+	img="data/models/weapons/attachments/m855_ammo_ui.dds"
+	unlockCost="1"	>
+
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="10"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="28" end="22" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="31" end="22" startDist="0" endDist="75"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>	
+	
+	
+
+
+
+
+
+
+<!--	Skorpion		-->
+
+
+	<Ammo name="usf_765x17FMJ_vz61"
+			tooltip="@ammo_765x17FMJ_name"
+			description="@ammo_765x17FMJ_desc"
+			img="data/models/weapons/attachments/m882_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="14.2"
+				audibleSoundRadius="50"
+				physicsImpactForce="1.5"
+				damageType="0"
+				silenced="0">
+			<Damage start="19" end="18" startDist="0" endDist="20"/>
+			<CriticalChancePercent start="30" end="10" startDist="0" endDist="20"/>
+			<ArmorPenetration start="30" end="25" startDist="0" endDist="50"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="usf_765x17JHP_vz61"
+			tooltip="@ammo_765x17JHP_name"
+			description="@ammo_765x17JHP_desc"
+			img="data/models/weapons/attachments/m1153_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="14.2"
+				audibleSoundRadius="50"
+				physicsImpactForce="1.5"
+				damageType="0"
+				silenced="0">
+			<Damage start="24" end="18" startDist="0" endDist="15"/>
+			<CriticalChancePercent start="39" end="17" startDist="0" endDist="10"/>
+			<ArmorPenetration start="2" end="2" startDist="0" endDist="50"/>
+		</Params>
+	</Ammo>
+	
+	
+
+
+
+
+<!--7.62x54R-->
+
+	<Ammo name="usf_762RAP7N13_PKM" 
+			tooltip="@ammo_762RAP7N13_name"
+			description="@ammo_762RAP7N13_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+	>
+
+		<Params roundsPerSecond="10.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="8.0"
+				damageType="0"
+				silenced="0"				
+				overpenetrates="1">
+
+			<Damage start="29" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="18" end="13" startDist="15" endDist="40"/>
+			<ArmorPenetration start="65" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+	<Ammo name="usf_762RT7T2M_PKM" 
+			tooltip="@ammo_usf_762RT7T2M_name"
+			description="@ammo_usf_762RT7T2M_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+	>
+
+		<Params roundsPerSecond="10.5"
+				audibleSoundRadius="150"
+				physicsImpactForce="8.0"
+				damageType="0"
+				silenced="0"				
+				overpenetrates="0"
+				accuracyMultiplier="125"
+				suppressionScale="4.5">
+
+			<Damage start="28" end="10" startDist="0" endDist="200"/>
+			<CriticalChancePercent start="15" end="35" startDist="8" endDist="75"/>
+			<ArmorPenetration start="55" end="45" startDist="10" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+
+
+
+
+
+	<!--7.62x25mm Tokarev-->
+
+	<Ammo name="usf_762x25_TT_AKBS"
+		  	tooltip="@ammo_usf_762x25_TT_AKBS_name"
+			description="@ammo_usf_762x25_TT_AKBS_desc"
+		img="data/models/weapons/attachments/m882_ammo_ui.dds"
+		  >
+
+		<Params roundsPerSecond="4.3"
+				audibleSoundRadius="20"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="25" end="0" startDist="0" endDist="60"/>
+			<CriticalChancePercent start="6" end="0" startDist="0" endDist="15"/>
+			<ArmorPenetration start="20" end="10" startDist="0" endDist="30"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="usf_762x25_TT_FMJ"
+		  	tooltip="@ammo_usf_762x25_TT_FMJ_name"
+			description="@ammo_usf_762x25_TT_FMJ_desc"
+			img="data/models/weapons/attachments/m882_ammo_ui.dds"
+		  >
+
+		<Params roundsPerSecond="4.6"
+				audibleSoundRadius="20"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="19" end="5" startDist="0" endDist="60"/>
+			<CriticalChancePercent start="3" end="0" startDist="0" endDist="15"/>
+			<ArmorPenetration start="30" end="25" startDist="0" endDist="30"/>
+		</Params>
+	</Ammo>
+
+
+
+
+
+
+
+
+
+<!--			RPG-7					-->
+
+	<Ammo name="usf_pgl7"
+			tooltip="@ammo_usf_pgl7_name"
+			description="@ammo_usf_pgl7_desc"
+			img="data/models/weapons/attachments/usf_ammo_rpg_ui.dds"
+		>
+
+		<Params	roundsPerSecond="4"
+				audibleSoundRadius="999"
+				physicsImpactForce="5.0"
+				damageType="0"
+				silenced="0"
+				overpenetrates="1">
+			<Damage start="100" end="100" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="100" end="100" startDist="0" endDist="100"/>
+			<ArmorPenetration start="65" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+</Equipment>

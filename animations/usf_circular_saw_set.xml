@@ -1,0 +1,7 @@
+<AnimationSets>
+	<AnimationSet name="usf_saw" inherit="default">
+		<Animation handle="change_in" name="tec_torch_change_in" />
+		<Animation handle="change_out" name="tec_torch_change_out" />
+		<Animation handle="operate_equipment" name="usf_saw_anim" />
+	</AnimationSet>
+</AnimationSets>

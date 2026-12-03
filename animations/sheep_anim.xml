@@ -1,0 +1,14 @@
+<Animations>
+
+	<Animation name="ram_use_usf" >
+		<File name="data/animations/sheep/ram_use_usf.khm"/>
+		<Event frame="30"/>
+	</Animation>
+	
+	<Animation name="ram_idle_usf" >
+		<File name="data/animations/sheep/ram_idle_usf.khm"/>
+	</Animation>
+
+
+
+</Animations>

@@ -1,0 +1,166 @@
+<HumanIdentities>
+
+	<Portrait tex="data/textures/portraits/usfman1.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman2.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman3.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman4.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman5.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman6.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman7.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman8.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman9.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman10.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman11.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman12.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman13.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman14.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman15.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman16.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman17.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman18.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman19.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman20.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman21.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman22.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman23.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman24.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman25.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman26.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman27.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman28.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman29.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman30.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman31.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman32.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman33.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman34.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman35.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman36.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman37.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman38.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman39.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman40.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman41.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman42.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman43.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman44.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman45.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman46.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman47.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman48.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman49.dds" unit="SFOD-D" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman50.dds" unit="SFOD-D" gender="0"/>
+
+	<UnitNames unit0="SFOD-D">
+		<Gender value="0">
+			<Name n="Shrek"/>
+			<Name n="Duece"/>
+			<Name n="Caveman"/>
+			<Name n="Rabbit"/>
+			<Name n="Romeo"/>
+			<Name n="Vudu"/>
+			<Name n="Herc"/>
+			<Name n="Hulk"/>
+			<Name n="Barbados"/>
+			<Name n="T-Bone"/>
+			<Name n="Wilcox"/>
+			<Name n="Grizzly"/>
+			<Name n="Topgun"/>
+			<Name n="Skipper"/>
+			<Name n="Chief"/>
+			<Name n="Maggot"/>
+			<Name n="Togo"/>
+			<Name n="Paco"/>
+			<Name n="Uzi"/>
+			<Name n="Skidmark"/>
+			<Name n="Drifter"/>
+			<Name n="Tater"/>
+			<Name n="Sandman"/>
+			<Name n="Truck"/>
+			<Name n="Frost"/>
+			<Name n="McCann"/>
+			<Name n="Hoff"/>
+			<Name n="Joker"/>
+			<Name n="Ringo"/>
+			<Name n="Woodstock"/>
+			<Name n="Jefe"/>
+			<Name n="Cheddar"/>
+			<Name n="Dexter"/>
+			<Name n="Preacher"/>
+			<Name n="Scud"/>
+			<Name n="Buck"/>
+			<Name n="Two-by-Four"/>
+			<Name n="Hoagie"/>
+			<Name n="Farmer"/>
+			<Name n="Hambone"/>
+			<Name n="Church"/>
+			<Name n="Buzzkill"/>
+			<Name n="Johny"/>
+			<Name n="Zues"/>
+			<Name n="Milky"/>
+			<Name n="Butters"/>
+			<Name n="Price"/>
+			<Name n="Cobbler"/>
+			<Name n="Keto"/>
+			<Name n="Merc"/>
+			<Name n="Wingnut"/>
+			<Name n="Toast"/>
+			<Name n="Angus"/>
+			<Name n="Scooter"/>
+			<Name n="Vegas"/>
+			<Name n="Django"/>
+			<Name n="Reno"/>
+			<Name n="Powder"/>
+			<Name n="Curveball"/>
+			<Name n="Turtle"/>
+			<Name n="Dusty"/>
+			<Name n="Grizzly"/>
+			<Name n="Neo"/>
+			<Name n="X-Ray"/>
+			<Name n="Alfalfa"/>
+			<Name n="Pancake"/>
+			<Name n="Roadkill"/>
+			<Name n="Bunker"/>
+			<Name n="Foreskin"/>
+			<Name n="Skittles"/>
+			<Name n="Cowboy"/>
+			<Name n="Blackout"/>
+			<Name n="Pitbull"/>
+			<Name n="Nomad"/>
+			<Name n="Houston"/>
+			<Name n="Roadrash"/>
+			<Name n="Twinkie"/>
+			<Name n="Squash"/>
+			<Name n="Zombie"/>
+			<Name n="Solo"/>
+			<Name n="Ghengis"/>
+			<Name n="Chad"/>
+			<Name n="Spider"/>
+			<Name n="Yucon"/>
+			<Name n="Rocky"/>
+			<Name n="Railroad"/>
+			<Name n="Skeeter"/>
+			<Name n="Fender"/>
+			<Name n="Donut"/>
+			<Name n="Percy"/>
+			<Name n="Turk"/>
+			<Name n="Diesel"/>
+			<Name n="Frito"/>
+			<Name n="Percy"/>
+			<Name n="Walker"/>
+			<Name n="Adams"/>
+			<Name n="Fugo"/>
+			<Name n="Lemon"/>
+
+			<Name n="Pintea"/>
+
+			<Name n="Rake"/>
+			<Name n="Ganji"/>
+
+			<Name n="Levan"/>
+			<Name n="Briz"/>
+			<Name n="Olem"/>
+
+		</Gender>
+	</UnitNames>
+</HumanIdentities>

@@ -1,0 +1,6 @@
+<Animations>
+	<Animation name="usf_saw_anim" startFrame="0" endFrame="100" loop="false" dont_blend="true"
+		speed="0.4">
+		<File name="data/animations/saw/usf_saw.khm" />
+	</Animation>
+</Animations>

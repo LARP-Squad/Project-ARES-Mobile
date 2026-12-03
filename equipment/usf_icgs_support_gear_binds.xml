@@ -1,0 +1,57 @@
+<Equipment>
+
+  <!--This is here to bind the crowbar to the IGCS extra slots area incase the player loses it or something and have to re-equip it for any reason,
+      the reason we are using the IGCS one is beacuse you cant just bind "Crowbar" or it will bind evey crowbar ever because the tool and the equipment
+      type has the same name
+
+      We could use a custom crowbar to solve this issue but last time I did that I fucked everthing up haha
+
+      Anthony-->
+
+
+  <!--Disabled for now beacuse it could cruse a issue when the player removes the IGCS mod and it will remove the crowbar without any easy way for the player
+      To re-equip it-->
+
+<!--
+  <Bind eqp="IGCS_Crowbar_selector">
+    <to name="reg1"/>
+   <to name="reg2"/>
+   <to name="reg3"/>
+   <to name="reg4"/>
+   <to name="reg5"/>
+   <to name="reg6"/>
+   <to name="reg7"/>
+   <to name="reg8"/>
+   <to name="reg9"/>
+   <to name="reg10"/>
+   <to name="reg11"/>
+   <to name="reg12"/>
+   <to name="reg13"/>
+   <to name="reg14"/>
+   <to name="reg15"/>
+   <to name="reg16"/>
+   <to name="reg17"/>
+   <to name="reg18"/>
+   <to name="reg19"/>
+   <to name="reg20"/>
+   <to name="reg21"/>
+   <to name="reg22"/>
+   <to name="jtac1"/>
+   <to name="jtac2"/>
+
+    <to name="sfg1"/>
+    <to name="sfg2"/>
+    <to name="sfg3"/>
+    <to name="sfg4"/>
+    <to name="sfg5"/>
+    <to name="sfg6"/>
+
+    <to name="cag1"/>
+    <to name="cag2"/>
+    <to name="cag3"/>
+    <to name="cag4"/>
+    <to name="cag5"/>
+    <to name="cag6"/>
+	</Bind>
+  -->
+</Equipment>

@@ -1,0 +1,149 @@
+<Equipment>
+
+	<Bind eqp="MICH_2000_black">
+		<to name="reg1"/>
+		<to name="reg2"/>
+		<to name="reg3"/>
+		<to name="reg4"/>
+		<to name="reg5"/>
+		<to name="reg6"/>
+		<to name="reg7"/>
+		<to name="reg8"/>
+		<to name="reg9"/>
+		<to name="reg10"/>
+		<to name="reg11"/>
+		<to name="reg12"/>
+		<to name="reg13"/>
+		<to name="reg14"/>
+		<to name="reg15"/>
+		<to name="reg16"/>
+		<to name="reg17"/>
+		<to name="reg18"/>
+		<to name="reg19"/>
+		<to name="reg20"/>
+		<to name="reg21"/>
+		<to name="reg22"/>
+	</Bind>
+
+	<Bind eqp="MICH_2000_cov">
+		<to name="reg1"/>
+		<to name="reg2"/>
+		<to name="reg3"/>
+		<to name="reg4"/>
+		<to name="reg5"/>
+		<to name="reg6"/>
+		<to name="reg7"/>
+		<to name="reg8"/>
+		<to name="reg9"/>
+		<to name="reg10"/>
+		<to name="reg11"/>
+		<to name="reg12"/>
+		<to name="reg13"/>
+		<to name="reg14"/>
+		<to name="reg15"/>
+		<to name="reg16"/>
+		<to name="reg17"/>
+		<to name="reg18"/>
+		<to name="reg19"/>
+		<to name="reg20"/>
+		<to name="reg21"/>
+		<to name="reg22"/>
+	</Bind>
+
+	<Bind eqp="MICH_2000_forestpaint">
+		<to name="jtac1"/>
+		<to name="jtac2"/>
+	</Bind>
+
+	<Bind eqp="FASTMT_cover">
+		<to name="reg1"/>
+		<to name="reg2"/>
+		<to name="reg3"/>
+		<to name="reg4"/>
+		<to name="reg5"/>
+		<to name="reg6"/>
+		<to name="reg7"/>
+		<to name="reg8"/>
+		<to name="reg9"/>
+		<to name="reg10"/>
+		<to name="reg11"/>
+		<to name="reg12"/>
+		<to name="reg13"/>
+		<to name="reg14"/>
+		<to name="reg15"/>
+		<to name="reg16"/>
+		<to name="reg17"/>
+		<to name="reg18"/>
+		<to name="reg19"/>
+		<to name="reg20"/>
+		<to name="reg21"/>
+		<to name="reg22"/>
+	</Bind>
+
+	<Bind eqp="FASTMT_SCRIM">
+		<to name="reg1"/>
+		<to name="reg2"/>
+		<to name="reg3"/>
+		<to name="reg4"/>
+		<to name="reg5"/>
+		<to name="reg6"/>
+		<to name="reg7"/>
+		<to name="reg8"/>
+		<to name="reg9"/>
+		<to name="reg10"/>
+		<to name="reg11"/>
+		<to name="reg12"/>
+		<to name="reg13"/>
+		<to name="reg14"/>
+		<to name="reg15"/>
+		<to name="reg16"/>
+		<to name="reg17"/>
+		<to name="reg18"/>
+		<to name="reg19"/>
+		<to name="reg20"/>
+		<to name="reg21"/>
+		<to name="reg22"/>
+	</Bind>
+
+	<Bind eqp="FASTMT_tan">
+		<to name="jtac1"/>
+		<to name="jtac2"/>
+	</Bind>
+
+	<!-- FAST FTHS -->
+	<Bind eqp="FTHS_tancov">
+		<to name="reg1"/>
+		<to name="reg2"/>
+		<to name="reg3"/>
+		<to name="reg4"/>
+		<to name="reg5"/>
+		<to name="reg6"/>
+		<to name="reg7"/>
+		<to name="reg8"/>
+		<to name="reg9"/>
+		<to name="reg10"/>
+		<to name="reg11"/>
+		<to name="reg12"/>
+		<to name="reg13"/>
+		<to name="reg14"/>
+		<to name="reg15"/>
+		<to name="reg16"/>
+		<to name="reg17"/>
+		<to name="reg18"/>
+		<to name="reg19"/>
+		<to name="reg20"/>
+		<to name="reg21"/>
+		<to name="reg22"/>
+	</Bind>
+	
+	<Bind eqp="FTHS_tan">
+		<to name="jtac1"/>
+		<to name="jtac2"/>
+	</Bind>	
+
+	<!-- Airframe -->
+	<Bind eqp="Airframe_tan">
+		<to name="jtac1"/>
+		<to name="jtac2"/>
+	</Bind>
+</Equipment>

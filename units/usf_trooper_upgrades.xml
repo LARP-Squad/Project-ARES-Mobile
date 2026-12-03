@@ -1,0 +1,70 @@
+<!--
+Upgradeable per-trooper abilities (for which you need Battle Honors).
+These are defined the same as doctrine nodes, see doctrine_nodes.xml for implementation details.
+They are referenced in units.xml for each class.
+-->
+
+<DoctrineNodes>
+
+	<!-- Empty BH-->
+	<!-- Fix for units with unassigned BH's showing the previous units BH's on thier screen -->
+	<Node name="usf_bh_empty" description="">
+	</Node>
+
+	<!-- Rangers -->
+
+	<!-- SF -->
+
+	<!-- CAG -->
+	<Node name="usf_cag_bh_combat_eye" description="@usf_cag_bh_combat_eye_desc">
+		<AttackTypeModifier minRange="0" maxRange="9999">
+			<AddTo
+				minAimTime="-25"
+				maxAimTime="-25"
+			/>
+		</AttackTypeModifier>
+	</Node>
+
+	<Node name="usf_cag_bh_calm_under_fire" description="@usf_cag_bh_calm_under_fire_desc">
+		<EquipmentModifier
+			suppressionRecoveryAdd="70"
+		/>
+		<EquipmentModifier>
+			<AddTo
+				flinchResistance="5"
+			/>
+		</EquipmentModifier>
+	</Node>
+
+	<Node name="usf_cag_bh_calm_under_fire2" description="@usf_cag_bh_calm_under_fire_desc">
+		<EquipmentModifier
+			suppressionRecoveryAdd="70"
+		/>
+		<EquipmentModifier>
+			<AddTo
+				flinchResistance="5"
+			/>
+		</EquipmentModifier>
+	</Node>
+
+	<Node name="usf_cag_bh_smooth_hands" description="@usf_cag_bh_smooth_hands_desc">
+		<EquipmentModifier target="Grenade"
+			throwTime="-160"
+			throwTimeCorner="-200"
+		/>
+	</Node>
+
+
+	<!-- Test -->
+	<Node name="usf_bh_situational_awareness" description="Situational Awareness (Faster aim and response time)">
+	</Node>
+
+	<Node name="usf_bh_flinch_response" description="Reduced Flinch Response (Increased flinch resistance)">
+	</Node>
+
+	<Node name="usf_bh_composed_under_pressure" description="Composed under pressure (Faster callouts to CAS teams when under fire)">
+	</Node>
+
+	<Node name="usf_bh_strategic_positioning" description="Strategic Positioning (Increased cover area)">
+	</Node>
+</DoctrineNodes>

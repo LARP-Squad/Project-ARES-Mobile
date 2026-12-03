@@ -1,0 +1,145 @@
+<Units>
+    <!--
+        'name' uniquely identifies this unit throughout the xml files (like in humans.xml)
+        'nameUI' is the localized version that shows up in the game's UI, therefore it's not unique
+		'@#squadnamebabyseals' refers to the pool of random names assigned to a new BabySeals squad, defined in data/localization/seals_squadname_pool.txt
+		'supply' is how much a single trooper from that class will count in total supply allowed for a map. One slot = 100 supply
+    -->
+    <Unit
+        name="Regiment"
+        nameUI="@usf_reg_name"
+        description="@usf_reg_desc"
+        flagTex="data/textures/reg_squad_bg.dds"
+        flagColor="7b3439"
+        rndNameEntry="@#squadnamerangerolem"
+        movie="data/movies/usf_unlock_rangers.ogv"
+        incapacitationChance="80"
+      	incapacitationChanceCrit="25"
+		voicepack="commander_eng">
+
+
+
+
+        <Classes>
+			<!--
+				'name' links to a human defined in seals_humans.xml
+				'nameUI' is the localized version that shows up in the game's UI, therefore it's not unique
+			-->
+
+			<Class name="reg2"       nameUI="@usf_reg_tl_class_name"      description="@usf_reg_tl_class" numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_teamleader.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg3"       nameUI="@usf_reg_ar_class_name" description="@usf_reg_ar_class"     numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_automatic.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg4"       nameUI="@usf_reg_gr_class_name"       description="@usf_reg_gr_class" numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_grenadier.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg5"       nameUI="@usf_reg_rm_class_name"      description="@usf_reg_rm_class" numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_riflemanassaulter.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg6"       nameUI="@usf_reg_tl_class_name"      description="@usf_reg_tl_class" numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_teamleader.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg7"       nameUI="@usf_reg_ar_class_name"    description="@usf_reg_ar_class"   numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_automatic.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg8"       nameUI="@usf_reg_gr_class_name"     description="@usf_reg_gr_class" numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_grenadier.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg9"       nameUI="@usf_reg_rm_class_name"     description="@usf_reg_rm_class"  numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_riflemanassaulter.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+
+			<Class name="reg11"      nameUI="@usf_reg_tl_class_name"       description="@usf_reg_tl_class" numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_teamleader.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg12"      nameUI="@usf_reg_ar_class_name"       description="@usf_reg_ar_class" numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_automatic.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg13"      nameUI="@usf_reg_gr_class_name"      description="@usf_reg_gr_class"  numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_grenadier.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg14"      nameUI="@usf_reg_rm_class_name"       description="@usf_reg_rm_class" numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_riflemanassaulter.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg15"      nameUI="@usf_reg_tl_class_name"     description="@usf_reg_tl_class"   numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_teamleader.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg16"      nameUI="@usf_reg_ar_class_name"    description="@usf_reg_ar_class"    numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_automatic.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg17"      nameUI="@usf_reg_gr_class_name"      description="@usf_reg_gr_class"  numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_grenadier.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg18"      nameUI="@usf_reg_rm_class_name"       description="@usf_reg_rm_class" numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_riflemanassaulter.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+
+			<Class name="reg19"      nameUI="@usf_reg_pg_class_name"    description="@usf_reg_pg_class"    numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_support.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg20"      nameUI="@usf_reg_pg_class_name"     description="@usf_reg_pg_class"  numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_support.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg21"      nameUI="@usf_reg_gg_class_name"      description="@usf_reg_gg_class" numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_atspec.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg22"      nameUI="@usf_reg_gg_class_name"      description="@usf_reg_gg_class" numSlots="1"  supply="75" iconTex="data/textures/gui/deploy/class_icon_atspec.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+
+			<Class name="reg1"       nameUI="@usf_reg_pl_class_name"    description="@usf_reg_pl_class"   numSlots="1"  supply="125" iconTex="data/textures/gui/deploy/class_icon_platoonleader.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="reg10"      nameUI="@usf_reg_ps_class_name"  description="@usf_reg_ps_class"     numSlots="1"  supply="125" iconTex="data/textures/gui/deploy/class_icon_platoonsgt.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="jtac1"      nameUI="@usf_reg_jtac_class_name"     description="@usf_reg_jtac_class"   numSlots="1"  supply="125" iconTex="data/textures/gui/deploy/class_icon_jtac.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="jtac2"      nameUI="@usf_reg_jtac_class_name"     description="@usf_reg_jtac_class" numSlots="1"  supply="125" iconTex="data/textures/gui/deploy/class_icon_jtac.dds" upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+
+        </Classes>
+
+        <TrooperRanks>
+            <Rank name="@usf_rank_01" xpNeeded="0"         badgeTex="data/textures/gui/customization/usf_rank_01.dds"/>
+            <Rank name="@usf_rank_02" xpNeeded="700"       badgeTex="data/textures/gui/customization/usf_rank_02.dds"/>
+            <Rank name="@usf_rank_02" xpNeeded="2300"      badgeTex="data/textures/gui/customization/usf_rank_03.dds"/>
+            <Rank name="@usf_rank_04" xpNeeded="5600"      badgeTex="data/textures/gui/customization/usf_rank_04.dds"/>
+            <Rank name="@usf_rank_05" xpNeeded="11800"     badgeTex="data/textures/gui/customization/usf_rank_05.dds"/>
+            <Rank name="@usf_rank_06" xpNeeded="22400"     badgeTex="data/textures/gui/customization/usf_rank_06.dds"/>
+            <Rank name="@usf_rank_07" xpNeeded="38400"     badgeTex="data/textures/gui/customization/usf_rank_07.dds"/>
+            <Rank name="@usf_rank_08" xpNeeded="60200"     badgeTex="data/textures/gui/customization/usf_rank_08.dds"/>
+            <Rank name="@usf_rank_09" xpNeeded="86400"     badgeTex="data/textures/gui/customization/usf_rank_09.dds"/>
+            <Rank name="@usf_rank_10" xpNeeded="126400"   badgeTex="data/textures/gui/customization/usf_rank_10.dds"/>
+        </TrooperRanks>
+
+		<Ranks>
+            <Rank xpNeeded="0"      badgeTex=""/>
+            <Rank xpNeeded="4000"   badgeTex=""/>
+            <Rank xpNeeded="9000"   badgeTex=""/>
+            <Rank xpNeeded="14980"  badgeTex=""/>
+            <Rank xpNeeded="21920"  badgeTex=""/>
+            <Rank xpNeeded="29800"  badgeTex=""/>
+            <Rank xpNeeded="38600"  badgeTex=""/>
+            <Rank xpNeeded="48310"  badgeTex=""/>
+            <Rank xpNeeded="58900"  badgeTex=""/>
+            <Rank xpNeeded="70360"  badgeTex=""/>
+            <Rank xpNeeded="82680"  badgeTex=""/>
+            <Rank xpNeeded="95820"  badgeTex=""/>
+            <Rank xpNeeded="109790" badgeTex=""/>
+            <Rank xpNeeded="124550" badgeTex=""/>
+            <Rank xpNeeded="140100" badgeTex=""/>
+            <Rank xpNeeded="156420" badgeTex=""/>
+        </Ranks>
+
+
+
+        <!-- DOCTRINE HELP
+    			'doctrinePointsPerSquadLevel' = number of usable doctrine points we get for each squad rank.
+
+    			Nodes reference those defined in doctrine_nodes.xml. We declare the relations between them and things like min squad level required and number of points allowed.
+
+    			'numLevels' = the number of points we are allowed to put into this node. Defaults to 1.
+    				any existing child will only be unlocked when all levels have been added, but the benefits will be received for each level additively.
+    			'minSquadLevel' = you can only unlock this node once your squad reaches the specified level. Defaults to 1.
+
+    			Child nodes will only unlock once we unlock their parent. One node can have multiple parents (up to 4) and they all need to be unlocked for the child to activate.
+    				Nodes with multiple parents must be copy/pasted as a child to all its parents.
+
+    			The UI for these is defined in data/gui/doctrine.xml
+    		-->
+        <Doctrine doctrinePointsPerSquadLevel="2">
+          <Node name="usf_reg_platoon_leadership">
+            <Node name="usf_reg_barricade_shooting"/>
+            <Node name="usf_reg_obscured_targets">
+              <Node name="usf_reg_assault_planning"    minSquadLevel="11"/>
+            </Node>
+          </Node>
+          <Node name="usf_reg_advanced_controllers"/>
+          <Node name="usf_reg_obscured_targets"/>
+          <Node name="usf_reg_shock_and_awe"/>
+          <Node name="usf_reg_short_range_drills"/>
+          <Node name="usf_reg_reload_drills"/>
+          <Node name="usf_reg_medium_range_drills">
+            <Node name="usf_reg_surgical_shooting"/>
+            <Node name="usf_reg_long_range_drills"/>
+          </Node>
+          <Node name="usf_reg_improved_suppression">
+            <Node name="usf_reg_improved_suppression_lmg"/>
+          </Node>
+          <Node name="usf_reg_VoA"                  minSquadLevel="11"/>
+          <Node name="usf_reg_breaching_tools_handing"/>
+          <Node name="usf_reg_throwable_training"/>
+          <Node name="usf_reg_improved_medevac"/>
+          <Node name="usf_reg_ubgl_drills">
+            <Node name="usf_reg_launchers_drills"/>
+          </Node>
+          <Node name="usf_reg_melee_pratice"/>
+          <Node name="usf_reg_room_clearing_drills"  minSquadLevel="14"/>
+          <Node name="usf_reg_explosive_breaching"   minSquadLevel="14"/>
+          <Node name="usf_reg_pistol_drills"         minSquadLevel="14"/>
+    		</Doctrine>
+
+
+
+
+
+
+    </Unit>
+</Units>

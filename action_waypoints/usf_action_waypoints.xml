@@ -1,0 +1,283 @@
+<ActionWaypoints>
+	<wp type="IGNORE"
+		equipment="ISA_Man_Dress_01"/>
+
+	<wp type="IGNORE"
+		equipment="ISA_Man_Dress_02"/>
+
+	<wp
+		type="PICK_LOCK_MACHINE"
+		equipment="usf_Lockpick Machine"
+		ui_prefix="data/textures/gui_ingame/waypoints/lockpick_machine"
+		ttip="@menu_game_lockpick_machine_ttip"
+		ttip_disabled="@menu_game_tool_disabled_ttip"
+		ttip_empty="@menu_game_tool_none_ttip"/>
+
+	<wp
+		type="SPY_CAMERA"
+		equipment="usf_mirror"
+		ui_prefix="data/textures/gui_ingame/waypoints/usf_mirror_wand"
+		ttip="@usf_menu_game_mirror_ttip"
+		ttip_disabled="@menu_game_tool_disabled_ttip"
+		ttip_emtpy="@menu_game_spy_none_ttip"/>
+
+	<wp
+		type="TEC_TORCH"
+		equipment="usf_power_saw"
+		ui_prefix="data/textures/gui_ingame/waypoints/usf_saw"
+		ttip="@menu_game_crowbarbreach_ttip"
+		ttip_disabled="@menu_game_tool_disabled_ttip"/>
+
+	<wp
+		type="BOLT_CUTTER"
+		equipment="usf_Bolt Cutter"
+		ui_prefix="data/textures/gui_ingame/waypoints/bolt_cutter"
+		ttip="@menu_game_boltcutter_ttip"
+		ttip_disabled="@menu_game_tool_disabled_ttip"/>
+
+	<wp
+		type="PICK_LOCK_MACHINE"
+		equipment="Snap Gun"
+		ui_prefix="data/textures/gui_ingame/waypoints/lockpick_machine"
+		ttip="@menu_game_lockpick_machine_ttip"
+		ttip_disabled="@menu_game_tool_disabled_ttip"/>
+
+	<wp
+		type="CROWBAR"
+		equipment="usf_halligan"
+		ui_prefix="data/textures/gui_ingame/waypoints/crowbar"
+		ttip="@menu_game_crowbarbreach_ttip"
+		ttip_disabled="@menu_game_tool_disabled_ttip"/>
+
+	<wp
+		type="ROCKET_LAUNCHER"
+		equipment="usf_M72LAW"
+		ui_prefix="data/textures/gui_ingame/waypoints/rocket_launcher"
+		ttip="@menu_game_rocketlaunch_ttip"
+		ttip_disabled="@menu_generic_cannot_use"
+		ttip_empty="@menu_game_grenadelaunch_none_ttip"/>
+
+	<wp
+		type="ROCKET_LAUNCHER"
+		equipment="usf_Carl_Gustaf"
+		ui_prefix="data/textures/gui_ingame/waypoints/rocket_launcher"
+		ttip="@menu_game_rocketlaunch_ttip"
+		ttip_disabled="@menu_generic_cannot_use"
+		ttip_empty="@menu_game_grenadelaunch_none_ttip"/>
+
+	<wp
+		type="THROW_GRENADE"
+		equipment="usf_iov_9Bang"
+		ui_prefix="data/textures/gui_ingame/waypoints/flash9bang"
+		ttip="@menu_game_f9b_ttip"
+		ttip_disabled="@menu_generic_cannot_use"
+		ttip_empty="@menu_game_f9b_none_ttip"/>
+
+	<wp
+		type="THROW_GRENADE"
+		equipment="usf_iov_9Bang_kit"
+		ui_prefix="data/textures/gui_ingame/waypoints/flash9bang"
+		ttip="@menu_game_f9b_ttip"
+		ttip_disabled="@menu_generic_cannot_use"
+		ttip_empty="@menu_game_f9b_none_ttip"/>
+
+	<wp
+		type="GRENADE_LAUNCHER"
+		equipment="usf_M320_HE"
+		ui_prefix="data/textures/gui_ingame/waypoints/grenade_launcher"
+		ttip="@menu_game_grenadelaunch_ttip"
+		ttip_empty="@menu_game_grenadelaunch_none_ttip"/>
+	<wp
+		type="GRENADE_LAUNCHER"
+		equipment="usf_M320_HEDP"
+		ui_prefix="data/textures/gui_ingame/waypoints/grenade_launcher"
+		ttip="@menu_game_grenadelaunch_ttip"
+		ttip_empty="@menu_game_grenadelaunch_none_ttip"/>
+	<wp
+		type="GRENADE_LAUNCHER"
+		equipment="usf_M79_HEDP"
+		ui_prefix="data/textures/gui_ingame/waypoints/grenade_launcher"
+		ttip="@menu_game_grenadelaunch_ttip"
+		ttip_empty="@menu_game_grenadelaunch_none_ttip"/>
+	<wp
+		type="GRENADE_LAUNCHER"
+		equipment="usf_M79_HE"
+		ui_prefix="data/textures/gui_ingame/waypoints/grenade_launcher"
+		ttip="@menu_game_grenadelaunch_ttip"
+		ttip_empty="@menu_game_grenadelaunch_none_ttip"/>
+
+	<wp
+	    type="ROCKET_LAUNCHER"
+	    equipment="sfg_M107"
+	    ui_prefix="data/textures/gui_ingame/waypoints/sniper"
+	    ttip="@menu_game_barrett_ttip"
+	    ttip_disabled="@menu_generic_cannot_use"
+	    ttip_empty="@menu_game_barrett_none_ttip"/>
+
+	<wp
+		type="CROWBAR"
+		equipment="Crowbar_usf"
+		ui_prefix="data/textures/gui_ingame/waypoints/crowbar"
+		ttip="@menu_game_crowbarbreach_ttip"
+		ttip_disabled="@menu_game_tool_disabled_ttip"/>
+
+	<wp
+		type="PICK_LOCK"
+		equipment="Lockpick_usf"
+		ui_prefix="data/textures/gui_ingame/waypoints/lockpick"
+		ttip="@menu_game_lockpick_ttip"
+		ttip_disabled="@menu_game_tool_disabled_ttip"/>
+
+
+		<wp
+			type="THROW_GRENADE"
+			equipment="cag_medkit"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_medkit"
+			ttip="@jsoc_medkit_use_ttip"
+			ttip_disabled="@menu_generic_cannot_use"
+			ttip_empty="@jsoc_medkit_disabled_ttip"/>
+
+			<wp
+				type="THROW_GRENADE"
+				equipment="usf_cag_large_medkit"
+				ui_prefix="data/textures/gui_ingame/waypoints/jsoc_medkit"
+				ttip="@jsoc_medkit_use_ttip"
+				ttip_disabled="@menu_generic_cannot_use"
+				ttip_empty="@jsoc_medkit_disabled_ttip"/>
+
+		<wp
+			type="BREACHER_SHOTGUN"
+			equipment="JSOC_Breacher_Shotgun"
+			ui_prefix="data/textures/gui_ingame/waypoints/breacher_shotgun"
+			ttip="@menu_game_shotgunbreach_ttip"
+			ttip_disabled="@menu_game_tool_disabled_ttip"/>
+
+		<wp
+			type="THROW_GRENADE"
+			equipment="JSOC_Glowstick"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_glowstick"
+			ttip="@jsoc_glowstick_use_ttip"
+			ttip_disabled="@jsoc_glowstick_disabled"
+			ttip_empty="@jsoc_glowstick_empty_ttip"/>
+
+		<wp
+			type="THROW_GRENADE"
+			equipment="JSOC_Mk21_Grenade"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_hedp"
+			ttip="@jsoc_conc_use_ttip"
+			ttip_disabled="@menu_generic_cannot_use"
+			ttip_empty="@jsoc_conc_disabled_ttip"/>
+
+		<wp
+			type="THROW_GRENADE"
+			equipment="JSOC_Mk21_Stack"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_stack"
+			ttip="@jsoc_conc_stack_use_ttip"
+			ttip_disabled="@menu_generic_cannot_use"
+			ttip_empty="@jsoc_conc_disabled_ttip"/>
+
+		<wp
+			type="THROW_GRENADE"
+			equipment="JSOC_9Bang"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_9bang"
+			ttip="@usf_9bang_use_ttip"
+			ttip_disabled="@menu_generic_cannot_use"
+			ttip_empty="@usf_9bang_disabled_ttip"/>
+
+		<wp
+			type="THROW_GRENADE"
+			equipment="JSOC_9Bang_Kit"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_9bang"
+			ttip="@usf_9bang_use_ttip"
+			ttip_disabled="@menu_generic_cannot_use"
+			ttip_empty="@jsoc_9bang_disabled_ttip"/>
+
+		<wp
+			type="THROW_GRENADE"
+			equipment="notFriendly_9bang_usf"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_9bang"
+			ttip="@usf_9bang_use_ttip"
+			ttip_disabled="@menu_generic_cannot_use"
+			ttip_empty="@usf_9bang_disabled_ttip"/>
+
+		<wp
+			type="THROW_GRENADE"
+			equipment="notFriendly_9bang_usf_kit"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_9bang"
+			ttip="@usf_9bang_use_ttip"
+			ttip_disabled="@menu_generic_cannot_use"
+			ttip_empty="@usf_9bang_disabled_ttip"/>
+
+		<wp
+			type="PLANT_EXPLOSIVES"
+			equipment="JSOC_Slap2x"
+			ui_prefix="data/textures/gui_ingame/waypoints/charge_slap"
+			ttip="@menu_game_slapcharge_ttip"
+			ttip_disabled="@menu_generic_cannot_use"
+			ttip_empty="@menu_game_slapcharge_none_ttip"/>
+
+		<wp
+			type="PLANT_EXPLOSIVES"
+			equipment="JSOC_Strip_Charge"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_charge_pocket"
+			ttip="@jsoc_strip_use_ttip"
+			ttip_disabled="@menu_generic_cannot_use"
+			ttip_empty="@menu_game_slapcharge_none_ttip"/>
+
+		<wp
+			type="PLANT_EXPLOSIVES"
+			equipment="JSOC_C4 Kit"
+			ui_prefix="data/textures/gui_ingame/waypoints/charge_breach"
+			ttip="@jsoc_c4_use_ttip"
+			ttip_disabled="@menu_generic_cannot_use"
+			ttip_empty="@menu_game_charges_none_ttip"/>
+
+		<wp
+			type="TEC_TORCH"
+			equipment="JSOC_TEC_Torch2x"
+			ui_prefix="data/textures/gui_ingame/waypoints/tec_torch"
+			ttip="@menu_game_tec_torch_ttip"
+			ttip_disabled="@menu_game_tool_disabled_ttip"
+			ttip_empty="@menu_cust_item_empty"/>
+
+		<wp
+			type="TEC_TORCH"
+			equipment="JSOC_TEC_Torch_Kit"
+			ui_prefix="data/textures/gui_ingame/waypoints/tec_torch"
+			ttip="@menu_game_tec_torch_ttip"
+			ttip_disabled="@menu_game_tool_disabled_ttip"
+			ttip_empty="@menu_cust_item_empty"/>
+
+		<wp
+			type="ROCKET_LAUNCHER"
+			equipment="JSOC_Proximity_Mine"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_proximity"
+			ttip="Check it out"
+			ttip_disabled="ayo nuh uh"
+			ttip_empty="used up"/>
+
+		<wp
+			type="DYNAMIC_HAMMER"
+			equipment="ram_usf"
+			ui_prefix="data/textures/gui_ingame/waypoints/jsoc_ram"
+			ttip="@menu_game_tool_ram_ttip"
+			ttip_disabled="@menu_game_tool_disabled_ttip"/>
+
+		<wp
+			type="GRENADE_LAUNCHER"
+			equipment="usf_rpg7"
+			ui_prefix="data/textures/gui_ingame/waypoints/rocket_launcher"
+			ttip="@menu_game_barrett_ttip"
+			ttip_disabled="@menu_generic_cannot_use"
+			ttip_empty="@menu_game_barrett_none_ttip"/>
+
+		<wp
+			type="SPY_CAMERA"
+			equipment="usf_rpgPack"
+			ui_prefix="data/textures/gui_ingame/waypoints/usf_rpgb"
+			ttip="@menu_game_rpgb_usf_ttip"
+			ttip_disabled="@menu_game_tool_disabled_ttip"
+			ttip_emtpy="@menu_game_spy_none_ttip"/>
+
+
+</ActionWaypoints>

@@ -1,0 +1,274 @@
+<Equipment>
+
+<!-- Halligan Tool-->
+
+
+	<Bind eqp="usf_halligan">
+		<to name="gate_poor_01_locked"/>
+		<to name="door_grate_01_locked"/>
+		<to name="door_metal_sheet_locked"/>
+		<to name="door_grate_02_locked"/>
+		<to name="gate_metal_sheet_locked"/>
+		<to name="door_wood_01_locked"/>
+		<to name="door_wood_old_locked"/>
+		<to name="door_flat_01_locked"/>
+	</Bind>
+
+	<Crowbar name="usf_halligan" inventoryBinding="SupportGear1" unlockCost="3"
+		tooltip="@utility_usf_halligan_name"
+		description="@utility_usf_halligan_desc"
+		img="data/models/equipment/usf_halligan_ui.dds"
+
+		animationSet="crowbar"
+		>
+
+		<RenderObject3D model="data/models/equipment/crowbar.khm" attachSlot="vest_back_right" skipGOSSAO="true" diffuseTex="data/models/equipment/crowbar.dds">
+			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+
+		<ConcealmentModifier add="-3" />
+		<ModifiableParams
+			changeInTime="1150"
+			changeOutTime="1256"
+			efficiencyPercent="160"
+			audibleSoundRadius="12.0"
+		/>
+		<MobilityModifiers moveSpeedModifierPercent="-3" turnSpeedModifierPercent="-2"/>
+	</Crowbar>
+
+
+
+
+<!--		Feet of Plexiglass			-->
+
+
+
+
+	<Bind eqp="usf_FeetOfPlexiglass">
+
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com11"/>
+		<to name="com12"/>
+
+
+		<to name="gate_poor_01_locked"/>
+		<to name="door_grate_01_locked"/>
+		<to name="door_metal_sheet_locked"/>
+		<to name="door_grate_02_locked"/>
+		<to name="gate_metal_sheet_locked"/>
+		<to name="door_wood_01_locked"/>
+		<to name="door_wood_old_locked"/>
+		<to name="door_flat_01_locked"/>
+	</Bind>
+
+	<FeetOfSteel name="usf_FeetOfPlexiglass" inventoryBinding="SupportGear3"
+
+		tooltip="Feet of Plexiglass"
+		description="@usf_kick_hockers_and_rule_the_day"
+		img="data/models/equipment/kick-a-lot_ui.dds"
+
+		>
+
+		<!--
+			The total time it takes to destroy a door is taken from the door's "breachTimeMsec" param (the same one used for crowbars)
+			   It is then multiplied by the efficiency percent.
+			   Then it's slightly adjusted in order to make the door break on precisely the last kick event.
+			Note that efficiency is modified by fieldSkills innate ability, which currently starts at -25% (a -25,+25 range is a bit too much?)
+			The number of kicks = breachTimeMsec / timePerKickMsec
+
+			'damagePerKick' is not used for doors! But it will be used when kicking any other entity type (if we bind this equipment to other entity types)
+			  For those, the total destroy time = (entityHealth / damagePerKick) * timePerKick
+		      'damageType' is here just for fun.
+		-->
+		<ModifiableParams
+			efficiencyPercent="60"
+			audibleSoundRadius="12.0"
+			timePerKickMsec="1000"
+			damagePerKick="20"
+			damageType="1"
+		/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+	</FeetOfSteel>
+
+
+
+
+
+
+
+
+
+
+
+<!--		RPG-7			-->
+
+	<Firearm name="usf_rpg7" inventoryBinding="PrimaryWeapon" category="rpg_commandos"
+			tooltip="@firearm_usf_rpg7_name"
+			description="@firearm_usf_rpg7_desc"
+			img="data/models/weapons/rpg7_ui.dds"
+			animationSet="rpg7"
+			soundUseVoice="VOX_GEAR_ROCKET"
+		>
+		<RenderObject3D model="data/models/weapons/usf_rpg7.khm" attachSlot="prop_back_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_rpg7.dds">
+			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+		<RenderObject3D model="data/models/humans/attachments/usf_enemy_vest_rpg2.khm" attachSlot="prop_back_rpg" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/enemy_vest_diffuse.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-30" turnSpeedModifierPercent="-30"/>
+
+		<ModifiableParams
+			projectilesPerMagazine="1"
+
+			reloadTime="6000"
+			reloadEmptyTime="6000"
+			changeInTime="1300"
+			changeOutTime="600"
+			readyTime="700"
+			guardTime="300"
+			
+			cyclicReload="1"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_usf_caliber_40_name"
+			operationInfoText="@firearm_operation_singleshot_name"
+			ai_rangeMin="6.0"
+			ai_rangeOptimal="20.0"
+			ai_rangeMax="300.0"
+			ai_stopWhenShooting="true"
+		/>
+
+		<AttackTypesProjectile>
+			<AttackType name="NWAC_RPG_dummy" rangeMeters="8"/>
+			<AttackType name="RPG_QuickAimClose" rangeMeters="18"/>
+			<AttackType name="NWAC_RPG_fire" rangeMeters="58"/>
+			<AttackType name="NWAC_RPG_dummy" rangeMeters="999"/>
+		</AttackTypesProjectile>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge">
+			<Flare particles="RpgLaunch_01" />
+		</MuzzleFlash>
+
+		<Projectile
+			bodyTemplate="Rpg7RocketBody"
+			trailParticles="RpgTrail"
+			lightTemplate="Rocket Red"
+
+			soundExplosion="usf_rpg_explosion"
+			soundOnSpawn="usf_rpg_fire"
+			soundFollow="usf_rpg_flyby"
+
+			ai_aimForCover="true"
+			ai_launchBlastRadius="3.0"
+
+			minVelocity="2.0"
+			maxVelocity="20.0"
+			acceleration="8.5"
+			mass="0.01"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			roundsPerSecond="1.0"
+			accuracyPercent="65"
+			physicsDetonationForce="100"
+			audibleLaunchSoundRadius="15"
+			audibleDetonationSoundRadius="100"
+			>
+
+			<FX
+				particles="RpgExplosion"
+				entity1="ExplosionLight"
+				entity2="Explosion Scorch Mark"
+				entity3="FX_dust_large"
+				deleteAfterMS3="35000"
+				anim2D="">
+			</FX>
+`
+			<EffectRange radiusMeters="2">
+				<DamageEffect chancePercent="100" damage="1000" damageType="2" armorPenetration="300"/>
+			</EffectRange>
+			
+			<EffectRange radiusMeters="2.1">
+				<DamageEffect chancePercent="40" damage="1000" damageType="2" armorPenetration="400"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="5">
+				<StunEffect chancePercent="50" innerRangeTimeMSec="1000" outerRangeTimeMSec="200"/>
+				<ScatterEffect chancePercent="100"/>
+				<SuppressEffect amount="30"/>
+			</EffectRange>
+			
+			
+		</Projectile>
+
+		<Sounds> <!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_rpg_reload"/>
+			<ReloadEmpty name="usf_rpg_reload"/>
+			<!--<Fire name="usf_commando_contact"/> -->
+			<!-- <ShellDrop name="rifle_shell_drop"/> -->
+			<!-- <Empty name="usf_commando_reload"/> -->
+		</Sounds>
+	</Firearm>
+
+
+
+
+
+
+		
+	<Bind eqp="usf_rpgPack">
+
+		<to name="com4"/>
+		<to name="com8"/>
+		<to name="com12"/>
+
+	</Bind>
+	
+	<SpyCamera name="usf_rpgPack" inventoryBinding="SupportGear1" unlockCost="0"
+		tooltip="@utility_usf_rpgpack_name"
+		description="@utility_usf_rpgpack_desc"
+		img="data/models/equipment/rpg_bag_ui_usf.dds"
+		animationSet="generic_device"
+		crouchOnUse="true"
+
+		>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_enemy_vest_rpg2.khm" attachSlot="prop_back_rpg" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/enemy_vest_diffuse.dds"/>
+
+		<ConcealmentModifier add="-3" />
+
+		<MobilityModifiers moveSpeedModifierPercent="-5" turnSpeedModifierPercent="-3"/>
+		<ModifiableParams
+			nightVision="0"
+			fovDegrees="90"
+			fovRadiusMeters="0"
+			changeInTime="500"
+			changeOutTime="600"
+			audibleSoundRadius="0"
+		/>
+	</SpyCamera>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</Equipment>

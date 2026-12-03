@@ -1,0 +1,8 @@
+<Animations>
+
+	<Animation name="hk_slap_mp5_usf" >
+		<File name="data/animations/hkSlap/hk_slap.khm"/>
+	</Animation>
+
+
+</Animations>

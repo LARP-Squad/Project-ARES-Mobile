@@ -1,0 +1,77 @@
+<!--
+BBuffs and debuffs - Apply doctrine effects to other humans, permanent or temporary, using a few simple rules
+
+	Use the <GiveBuff> node with the following attributes
+		target			- who to apply the buff to.Values are "friends_in_radius", "enemies_in_radius" or "self"(default)
+		targetClass		- only targets with this class get the buff ( Use with "self" to make Doctrines that only apply to specific classes, see MilitiaTraining )
+		targetHasEquipped - only targets with this equipment get the buff ( it can be 1. a specific equipment name 2. a category of firearm 3. a category of equipment, like Grenade )
+		when			- "kill" or "always"(default). "kill" means the effect is applied when the buff GIVER makes a kill
+		radius			- radius in meters (for non-self targets)
+		durationMs		- buff duration in milliseconds (defaults to -1 for permanent effects)
+		nodeName		- Doctrine node to apply to the target. This is how you choose the buff effect, by making a new Doctrine <Node> and using its name here
+	Temporary buffs show a text line in the human tooltip, using the buff <Node>'s "description" attribute (so NOT the <GiveBuff> doctrine, but the "nodeName" doctrine)
+
+	Multiple buffs on the same target with the same name will extend the duration, using the latest expiration time.
+
+	See "Elite_ViolenceOfAction" doctrine for a more complex buff behavior example:
+		The "Elite_ViolenceOfAction" doctrine gives "self" a temporary buff called "Violent" whenever you make a kill
+			"Violent" is a buff which gives enemies in radius a temporary debuff called "ScaredShitless" which lowers their suppression resistance
+		Since "Violent" doesn't have a "description" it will not show up on the Trooper tooltip while active
+
+	IMPORTANT LIMITATION: Temporary buffs can't change targeted EquipmentModifier settings, like "reloadSpeed" or "changeOutTime"
+		But AttackTypes, Skills and global EquipmentModifier settings like "conditioning" or "suppressionRecoveryAdd" will work on temporary buffs
+		This is a concession we've made for the sake of performance
+-->
+
+<DoctrineNodes>
+
+  #Rangers
+
+  <Node name="usf_test_buff">
+		<GiveBuff nodeName="usf_test" target="self" targetHasEquipped="reg_M4block1" radius="7.0" durationMs="1" />
+	</Node>
+
+	<Node name="usf_test" nameUI="" description="WHAT THE FUCK IS A SCAR AHHHHHHH">
+	</Node>
+  #SF
+
+
+ <!-- Commando RPG Backpack -->
+
+
+	<Node name="usf_commRPGPack_buff" nameUI="" texturePrefix="">
+		<GiveBuff nodeName="usf_commRPGPack_buff_1" target="self" durationMs="100" targetHasEquipped="usf_rpgPack"/>
+	</Node>
+
+	<Node name="usf_commRPGPack_buff_1">
+		<GiveBuff nodeName="usf_commRPGPack_buff_2" target="friends_in_radius"  targetHasEquipped="usf_rpg7" radius="2.5" durationMs="1000"/>
+		<GiveBuff nodeName="usf_commRPGPack_buff_self" target="self" durationMs="5000"/>
+	</Node>
+
+	<Node name="usf_commRPGPack_buff_2" description="@usf_com_RPG_pack_buff" nameUI="">
+
+		<EquipmentModifier target="rpg_commandos"
+			reloadTime="-5500"
+			reloadEmptyTime="-5500"
+			conditioning="20"
+			readyTime="-50"
+		/>
+		<AttackTypeModifier target="rpg_commandos" minRange="5" maxRange="8"
+			minAimTime="-4000"
+			maxAimTime="-4000"
+			resetTime="-20"
+			accuracyAdd="+90"
+		/>
+
+		<AttackTypeModifier target="rpg_commandos" minRange="8" maxRange="100"
+			minAimTime="-200"
+			maxAimTime="-500"
+			accuracyAdd="+40"
+		/>
+	</Node>
+
+	<Node name="usf_commRPGPack_buff_self" description="@usf_com_RPG_pack_self_buff" nameUI="" />
+
+  #Delta
+
+</DoctrineNodes>

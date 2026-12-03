@@ -1,0 +1,16 @@
+
+<AnimationSets>
+
+	<AnimationSet name="artillery_map" inherit="rifle">
+		<Animation handle="idle" name="artillery_support_idle_usf" />
+		<Animation handle="idle_low" name="artillery_support_idle_usf" />
+		<Animation handle="fire" name="artillery_support_fire_usf" />
+		<Animation handle="lowerweapon" name="artillery_support_idle_usf" />
+		<Animation handle="raiseweapon" name="artillery_support_idle_usf" />
+		<Animation handle="change_in" name="rpg26_change_in" />
+		<Animation handle="change_out" name="rpg26_change_out" />
+	</AnimationSet>
+
+
+</AnimationSets>
+

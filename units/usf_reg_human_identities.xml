@@ -1,0 +1,182 @@
+<HumanIdentities>
+	<!-- Reg male -->
+	<Portrait tex="data/textures/portraits/usfman1.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman2.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman3.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman4.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman7.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman8.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman9.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman10.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman13.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman14.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman15.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman16.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman17.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman18.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman21.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman22.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman24.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman25.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman26.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman27.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman33.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman34.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman35.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman36.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman38.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman41.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman42.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman43.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman44.dds" unit="Regiment" gender="0"/>
+	<!Portrait tex="data/textures/portraits/usfman45.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman47.dds" unit="Regiment" gender="0"/>
+	<Portrait tex="data/textures/portraits/usfman48.dds" unit="Regiment" gender="0"/>
+
+
+	<UnitNames unit0="Regiment">
+		<Gender value="0">
+			<Name n="Watson"/>
+			<Name n="Hudson"/>
+			<Name n="McDaniel"/>
+			<Name n="Allison"/>
+			<Name n="Faris"/>
+			<Name n="Merritt"/>
+			<Name n="Meyers"/>
+			<Name n="Rasmussen"/>
+			<Name n="Hendrix"/>
+			<Name n="Weaver"/>
+			<Name n="Wilcox"/>
+			<Name n="Stanton"/>
+			<Name n="Vance"/>
+			<Name n="Bacon"/>
+			<Name n="Doherty"/>
+			<Name n="Snider"/>
+			<Name n="Sellers"/>
+			<Name n="Underwood"/>
+			<Name n="Emerson"/>
+			<Name n="Roy"/>
+			<Name n="Massey"/>
+			<Name n="Faulkner"/>
+			<Name n="Gonzalez"/>
+			<Name n="Dolan"/>
+			<Name n="Rhodes"/>
+			<Name n="McCann"/>
+			<Name n="Hoff"/>
+			<Name n="Schafer"/>
+			<Name n="Helms"/>
+			<Name n="Daly"/>
+			<Name n="Bush"/>
+			<Name n="Richards"/>
+			<Name n="Albert"/>
+			<Name n="Duncan"/>
+			<Name n="Lester"/>
+			<Name n="MacDonald"/>
+			<Name n="Hansen"/>
+			<Name n="Clay"/>
+			<Name n="Townsend"/>
+			<Name n="McConnell"/>
+			<Name n="Burton"/>
+			<Name n="Cain"/>
+			<Name n="Rollins"/>
+			<Name n="Mann"/>
+			<Name n="Avila"/>
+			<Name n="Arias"/>
+			<Name n="Carreon"/>
+			<Name n="Olivarez"/>
+			<Name n="Cruz"/>
+			<Name n="Aparicio"/>
+			<Name n="Guillén"/>
+			<Name n="Mina"/>
+			<Name n="Palau"/>
+			<Name n="Campos"/>
+			<Name n="Yepes"/>
+			<Name n="Murillo"/>
+			<Name n="Leoz"/>
+			<Name n="Tafalla"/>
+			<Name n="Cambeiro"/>
+			<Name n="Pozo"/>
+			<Name n="Gutiérrez"/>
+			<Name n="García"/>
+			<Name n="Santángel"/>
+			<Name n="Gilabert"/>
+			<Name n="Manzanedo"/>
+			<Name n="Carvallo"/>
+			<Name n="Romero"/>
+			<Name n="McCabe"/>
+			<Name n="Bartlett"/>
+			<Name n="Davidson"/>
+			<Name n="Lloyd"/>
+			<Name n="Hamm"/>
+			<Name n="Maxwell"/>
+			<Name n="King"/>
+			<Name n="Todd"/>
+			<Name n="Ayers"/>
+			<Name n="Gibbons"/>
+			<Name n="Bradford"/>
+			<Name n="Petty"/>
+			<Name n="Freeman"/>
+			<Name n="Bruce"/>
+			<Name n="Dixon"/>
+			<Name n="Delaney"/>
+			<Name n="Garrison"/>
+			<Name n="Tuttle"/>
+			<Name n="Slater"/>
+			<Name n="Nelson"/>
+			<Name n="Sutherland"/>
+			<Name n="Fritz"/>
+			<Name n="Lake"/>
+			<Name n="McBride"/>
+			<Name n="Burgess"/>
+			<Name n="Church"/>
+			<Name n="Travis"/>
+			<Name n="Newell"/>
+			<Name n="Stuart"/>
+			<Name n="Warren"/>
+			<Name n="Lindsay"/>
+			<Name n="Shaffer"/>
+			<Name n="Craft"/>
+			<Name n="Snyder"/>
+			<Name n="Welch"/>
+			<Name n="Patrick"/>
+			<Name n="Peters"/>
+			<Name n="Larson"/>
+			<Name n="Newton"/>
+			<Name n="Goodman"/>
+			<Name n="Patton"/>
+			<Name n="Simmons"/>
+			<Name n="Wyatt"/>
+			<Name n="Hill"/>
+			<Name n="Schultz"/>
+			<Name n="Daniel"/>
+
+			<Name n="Pairs"/>
+		</Gender>
+
+		<Gender value="1">
+			<Name n="Lyndsey"/>
+			<Name n="Jersey"/>
+			<Name n="Dionne"/>  <!-- :( -->
+			<Name n="Gabs"/>
+			<Name n="Mia"/>
+			<Name n="Nikki"/>
+			<Name n="Kim"/>
+			<Name n="Ellie"/>
+			<Name n="Maxine"/>
+			<Name n="Olivia"/>
+			<Name n="Nova"/>
+			<Name n="Grace"/>
+			<Name n="Kate"/>
+			<Name n="Emma"/>
+			<Name n="Becky"/>
+			<Name n="Case"/>
+			<Name n="Hannah"/>
+			<Name n="Anna"/>
+			<Name n="Liz"/>
+			<Name n="June"/>
+			<Name n="Cass"/>
+			<Name n="Siris"/>
+			<Name n="Megan"/>
+		</Gender>
+	</UnitNames>
+</HumanIdentities>

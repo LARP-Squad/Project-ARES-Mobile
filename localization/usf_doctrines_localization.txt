@@ -1,0 +1,228 @@
+#In hindsight I should of done these in alphabetical order but we are here now - Anthony
+
+#Reminder: make sure to add local tags for each of the doctrine headers when we are certain we are fine with them - Anthony
+
+@usf_wip_doctrine_textbox_name=Notice
+@usf_wip_doctrine_textbox_1=Ares doctrines are still in active development, thank you for your support and understanding
+@usf_wip_doctrine_textbox_2=Now get out of here and kick some doors son
+@usf_wip_doctrine_textbox_3=Unavailable
+#old text Still in Active Development
+
+#CAG UNIT UPGRADES
+@usf_cag_bh_combat_eye_desc=Combat Eye: Faster Aim Speed
+@usf_cag_bh_calm_under_fire_desc=Calm Under Fire: Reduced flinch when hit and faster suppression recovery
+@usf_cag_bh_smooth_hands_desc=Smooth Hands: Faster grenade deployment
+
+#CAG DOCTRINE
+@usf_cag_doctrine_intel_skills_header=INTEL SKILLS
+@usf_cag_doctrine_kill_house_header=KILLHOUSE
+@usf_cag_doctrine_conditioning_header=CONDITIONING
+
+@usf_local_customs_name=Grey Profile
+@usf_local_customs_desc=Your Intel Specialists leverage local guidance to further reduce their signature, adopting behaviors, clothing, and routines that allow them to blend in and operate unnoticed in populated areas. They remain undetected for significantly longer.
+
+@usf_humit_network_name=Humint Network
+@usf_humit_network_desc=You extend your network of local assets and get intel on enemy positions at mission start.
+
+@usf_cag_shoot_pistol_retention_name=CQB Pistol Flow
+@usf_cag_shoot_pistol_retention_desc=Operators train to rapidly transition from retention to full presentation under pressure, enabling them to fire pistols much faster from a compressed ready position.
+
+@usf_advance_intel_name=Advance Intel
+@usf_advance_intel_desc=Your Intel Network becomes more powerful, revealing mission objectives for 10 seconds on mission start.
+
+@usf_improved_disguises_name=Improved Disguises
+@usf_improved_disguises_desc=Your Intel Specialists study the locals and source better items to help conceal their equipment, gaining +2 Total Concealment.
+
+@usf_close_quarters_precision_name=Centerline Control
+@usf_close_quarters_precision_desc=Your operators drill full-body alignment, using hip-driven movement and plate-forward posture to deliver more lethal shots while keeping vital areas better protected in CQB.
+
+@usf_close_quarters_speed_name=Close Contact Rifle Speed
+@usf_close_quarters_speed_desc=Your operators drill extensively on targets at room distance - up to 7m, working with a partial sight picture to get hits on target as fast as possible.
+
+@usf_tactical_reloads_name=Tactical Reloads
+@usf_tactical_reloads_desc=Your operators drill extensively on reloading their weapons in combat, improving their times for both tactical reloads and speed reloads.
+
+@usf_long_range_drills_name=Long Range Drills
+@usf_long_range_drills_desc=The squad drills on engaging targets at long range, increasing accuracy and engagement speed in such scenarios.
+
+@usf_suppessor_drills_name=Suppressor Drills
+@usf_suppessor_drills_desc=Operators train extensively to eliminate all handling penalties of suppressed rifles: movement, aim speed, and reload times are fully restored, leaving barrel length as the only trade-off.
+
+@usf_obscured_targets_name=Obscured Targets
+@usf_obscured_targets_desc=Your squad practices engaging targets partially obscured by hard cover, reducing its effectiveness.
+
+@usf_barricade_shooting_name=Barricade Shooting
+@usf_barricade_shooting_desc=Your squad practice shooting from difficult positions, behind cover, increasing its effectiveness and using it to improve recoil control.
+
+@usf_pistol_drills_name=Close Range Pistol Drills
+@usf_pistol_drills_desc=Operators include pistol runs in their killhouse routine, resulting in more accurate follow-up shots at close range up to 7 meters. Their reloads also become much faster.
+@usf_reg_pistol_drills_desc=
+
+@usf_surgical_shooting_name=Surgical Shooting
+@usf_surgical_shooting_desc=Your operators train rifle precision across varied distances and terrain, improving accuracy and kill probability.
+@usf_reg_surgical_shooting_desc=Your troops focus on hitting the A-zone of their targets, improving accuracy and Kill Probability.
+
+@usf_short_stocking_name=Short Stocking
+@usf_short_stocking_desc=Operators practice moving around obstacles with the rifle stock raised above their shoulder, thus making for a much faster return to firing position once the obstacle is cleared.
+
+@usf_conditioning_name=Extra Conditioning
+@usf_conditioning_desc=The squad spends extra time working out, improving their movement speed and maneuvering with heavy weapons.
+
+@usf_cag_legday_name=Combat Agility
+@usf_cag_legday_desc=Your operators intensify physical training, enabling faster target acquisition, quicker transitions between threats, and increased movement speed.
+
+@usf_melee_name=Buttstroke
+@usf_melee_desc=Your team take a course of learning prominent offensive techniques such as buttstrokes and muzzle strikes against enemies, stunning them or taking them out of battle completely
+
+@usf_medic_name=Faster Care Under Fire
+@usf_medic_desc=Pararescue operators maintain their cool under the chaos of battle, allowing them to provide faster medical treatment to injured and incapacitated personnel. Reduces the time it takes to use the small and large medkits.
+
+<!-- Sensitive Equipment Disposal -->
+@usf_equipment_disposal_name=Black Hawk Down
+@usf_equipment_disposal_desc=Downed aircraft contain a wealth of sensitive material that must not be captured. When there is no time or means to recover it, it is the team's duty to dispose of it.\n\nDemolition training accelerates these operations.
+
+@usf_self_first_aid_name=Casualty Stabilization
+@usf_self_first_aid_desc=All operators receive advanced medical training, enabling the entire team to contribute to rapid casualty stabilization in the field - significantly enhancing survivability.
+
+@usf_nvg_comfortabilty_name=Low-Light Visibility Training
+@usf_nvg_comfortabilty_desc=Your operators have trained extensively under NODs, achieving full mobility and operational effectiveness without impairment.
+
+@usf_cag_celltactics_name=Cell Tactics
+@usf_cag_celltactics_desc=Your operators master body indexing: maintaining light physical contact to coordinate movement, cover flanks, and communicate nonverbally. This improves speed, confidence, and efficiency when two or more operators work in close proximity.
+@usf_cag_bodyindexing_desc=Agility and Armor Coverage Boosted
+
+@usf_advance_combative_name=Advanced Combatives
+@usf_advance_combative_desc=ISA operators practice muzzle and butt strikes and pouncing on their enemies from behind, stunning them to a greater extent or taking them out of combat.
+
+@usf_basic_lang_name=Language Basics
+@usf_basic_lang_desc=CAG operators learn a few basic interactions in the main Nowheraki languages, getting them better reactions from nearby civilians.
+
+@usf_VoA_name=Extreme Violence of Action
+@usf_VoA_desc=Operators learn to move with impunity and dominate the room during CQB, terrifying lesser trained enemies when they deliver kills up to 15m.
+@usf_reg_VoA_desc=Troopers learn to move with impunity and dominate the room during CQB, terrifying lesser trained enemies when they deliver kills at close range.
+
+@usf_tools_handing_name=Breaching Tools Handing
+@usf_tools_handing_desc=Your operators undergo extensive breach training with tools of their craft, improving their speed and efficiently.
+
+@usf_death_dealing_name=Death Dealing
+@usf_death_dealing_desc=Operators learn to not mess around in Close Quarters and quickly headshot targets that survive initial attacks.
+
+@usf_advance_shooting_name=Advanced Shooting
+@usf_advance_shooting_desc=Your riflemen focus on delivering hits to the A zone as fast as possible, effectively increasing their chance to end the fight early.
+
+@usf_assault_planning_name=Assault Planning
+@usf_assault_planning_desc=The squad practices assaulting a single target area designated as the 'Hot Room' to perfection, learning its layout and potential threats and pitfalls to gain confidence and battle efficiency.
+
+@usf_platoon_leadership_name=Platoon Leadership
+@usf_platoon_leadership_desc=
+
+@usf_advanced_controllers_name=Advanced Controllers
+@usf_advanced_controllers_desc=
+
+@usf_shock_and_awe_name=Shock and Awe
+@usf_shock_and_awe_desc=
+
+@usf_short_range_drills_name=Short Range Drills
+@usf_short_range_drills_desc=The troopers practice engaging close range targets with their rifles, focusing on improving their first shot time and subsequent rate of fire, without sacrificing accuracy.
+
+@usf_reload_drills_name=Reload Drills
+@usf_reload_drills_desc=Your squad takes time to practice reloading their rifles, aiming to get the weapons back into the fight as fast as possible
+
+@usf_medium_range_drills_name=Medium Range Drills
+@usf_medium_range_drills_desc=Troopers drill on targets at ranges of XX to XXm, working out how to engage them faster and more accurately.
+
+@usf_improved_suppression_name=Improved Suppression
+@usf_improved_suppression_desc=
+
+@usf_improved_suppression_lmg_name=Improved LMG Suppression
+@usf_improved_suppression_lmg_desc=
+
+@usf_throwable_training_name=Throwable Training
+@usf_throwable_training_desc=Troops practice deploying their throwables faster, to shorten their vulnerability time and catch the enemy off-guard.
+
+@usf_ubgl_drills_name=UBGL Drills
+@usf_ubgl_drills_desc=
+
+@usf_launchers_drills_name=Launchers Drills
+@usf_launchers_drills_desc=
+
+@usf_room_clearing_drills_name=Room Clearing Drills
+@usf_room_clearing_drills_desc=Troopers practice engaging multiple targets in complex CQB scenarios, improving their target-to-target transition time.
+@usf_cag_room_clearing_drills_desc=Operators practice engaging multiple targets in complex CQB scenarios, improving their target-to-target transition time.
+
+@usf_explosive_breaching_name=Explosive Breaching
+@usf_explosive_breaching_desc=The troops practice blowing stuff up until they learn not to fear the bombs, and they can mount them much faster.
+
+@usf_improved_medevac_name=Improved Medevac
+@usf_improved_medevac_desc=Divert resources to evacuate casualties faster and increase their survival chance from xx percent to xx percent.
+
+
+# SFG
+
+# Cross Unit
+@usf_sfg_cross_unit_name=cross_unit_name
+
+@usf_sfg_small_unit_tactics_name=small_unit_tactics_name
+@usf_sfg_small_unit_tactics_desc=Your ODA and Commandos engage in cross-training on small-unit tactics, mastering critical CQB skills, precision weapons handling in confined spaces, and the decisive application of violence of action.
+@usf_sfg_brothers_in_arms_name=brothers_in_arms_name
+@usf_sfg_brothers_in_arms_desc=Brotherhood is forged in the fires of battle—and the bond between your ODA team and Commando platoon has only grown stronger. Advisors grant combat bonuses when operating alongside Commandos or fellow Green Berets.
+@usf_sfg_persuasion_name=persuasion_name
+@usf_sfg_persuasion_desc=Your troops employ tactical questioning and battlefield interrogation techniques to gather vital intelligence for the operations sergeant—extracting critical intel from detained combatants and civilians to pinpoint nearby enemy targets.
+@usf_sfg_field_craft_name=field_craft_name
+@usf_sfg_field_craft_desc=The ODA team mentors Commandos in field movement tactics, refining their operational maneuverability. This training reduces the burden of heavy weaponry and enhances overall mobility.
+@usf_sfg_weapons_reload_training_name=weapons_reload_training_name
+@usf_sfg_weapons_reload_training_desc=Your troops drill tactical reloads and weapon handling procedures, achieving faster reload times under operational conditions.
+@usf_sfg_conflict_resolution_name=conflict_resolution_name
+@usf_sfg_conflict_resolution_desc=Your Commandos receive training in conflict resolution, while your ODA works alongside tribal elders to mediate disputes within Commando ranks—addressing sectarian and tribal divisions.
+
+# Advisors
+@usf_sfg_advisors_name=advisors_name
+
+@usf_sfg_assault_saws_name=assault_saws_name
+@usf_sfg_assault_saws_desc=The weapons sergeant rolls out with his team and Commando brothers, shouldering an LMG while perfecting SAW tactics for close quarters combat.
+@usf_sfg_improved_suppression_name=improved_suppression_name
+@usf_sfg_improved_suppression_desc=ODA Weapons Sergeants maintain relentless suppression, dominating the battlefield with disciplined fires.
+@usf_sfg_m320_mastery_name=m320_mastery_name
+@usf_sfg_m320_mastery_desc=The Green Beret team leaders got handed a M320 and now employ their standalone grenade launchers with greater tactical precision.
+@usf_sfg_assault_marksmens_name=assault_marksmens_name
+@usf_sfg_assault_marksmens_desc=Though not designed for CQB, ODA sniper teams train in close-quarters combat with their precision rifles for contingency situations.
+@usf_sfg_sniper_course_name=sniper_course_name
+@usf_sfg_sniper_course_desc=Green Berets undergo advanced marksmanship training to achieve expert-level proficiency in long-range precision fire.
+@usf_sfg_huminit_network_name=huminit_network_name
+@usf_sfg_huminit_network_desc=Your operations sergeant cultivates trusted relationships with local assets to establish a robust intel network.
+
+# Commandos
+@usf_sfg_commandos_name=commandos_name
+
+@usf_sfg_handguns_training_name=handguns_training_name
+@usf_sfg_handguns_training_desc=Commandos complete a pistol fundamentals course, mastering essential shooting techniques
+@usf_sfg_failure_to_stop_name=failure_to_stop_name
+@usf_sfg_failure_to_stop_desc=Your Commandos master the Mozambique Drill - two rapid center-mass shots followed by a decisive cranial shot as a fight-stopper.
+@usf_sfg_double_tap_name=double_tap_name
+@usf_sfg_double_tap_desc=Your partner force trains in double-tap shooting techniques to ensure rapid target neutralization, emphasizing controlled precision over indiscriminate fire.
+@usf_sfg_combat_stance_name=combat_stance_name
+@usf_sfg_combat_stance_desc=Commandos employ modern shooting stances, utilizing dynamic footwork and optimized body positioning to maximize ballistic plate coverage while maintaining compressed weapon-ready positions for rapid target acquisition around obstacles.
+@usf_sfg_western_family_name=western_family_name
+@usf_sfg_western_family_desc=Commandos relentlessly drill with Western weapon systems until operation becomes instinctive - achieving flawless recoil management and perfect trigger discipline.
+@usf_sfg_close_quarters_precision_name=close_quarters_precision_name
+@usf_sfg_close_quarters_precision_desc=Commandos master Close Quarters Battle techniques, delivering precise shots to the body to eliminate immediate threats.
+@usf_sfg_close_quarters_speed_name=close_quarters_speed_name
+@usf_sfg_close_quarters_speed_desc=Commandos train extensively in Close Quarters Battle techniques, refining rapid target engagement to quickly eliminate immediate threats.
+@usf_sfg_eastern_weapons_name=eastern_weapons_name
+@usf_sfg_eastern_weapons_desc=Forged in blood and steel, your Nowheraki allies transform into devils of war—mastering their native weapons with terrifying proficiency.
+@usf_sfg_controlled_shooting_name=controlled_shooting_name
+@usf_sfg_controlled_shooting_desc=Your troops transition from full-auto to controlled bursts in CQB environments, significantly reducing the risk of civilian casualties.
+@usf_sfg_our_land_their_blood_name=our_land_their_blood_name
+@usf_sfg_our_land_their_blood_desc=Fueled by vengeance, patriotism, or both—your men now fight with unshakable resolve, embracing death as willingly as they embrace victory.
+@usf_sfg_inspired_leadership_name=inspired_leadership_name
+@usf_sfg_inspired_leadership_desc=Forged in the heat of combat and resolved disputes, your officers have transcended past divisions with their subordinates. Now they lead by example, inspiring their men through unwavering leadership.
+@usf_sfg_shoulder_munitions_training_name=shoulder_munitions_training_name
+@usf_sfg_shoulder_munitions_training_desc=Commandos receive expert training from Green Beret weapons advisors on the tactical employment of shoulder-fired munitions. They master proper weapon shouldering techniques and effective firing procedures, reducing launcher fatigue while increasing engagement speed.
+@usf_sfg_rpg_precision_name=rpg_precision_name
+@usf_sfg_rpg_precision_desc=Commandos learn to calculate distance and depth to improve the precision of their RPG-7 and RPG-26 shots.
+@usf_sfg_grenadier_training_name=grenadier_training_name
+@usf_sfg_grenadier_training_desc=Commando grenadiers drill relentlessly to perfect their grenade trajectory control and range estimation skills.
+@usf_sfg_medium_shooting_drills_name=medium_shooting_drills_name
+@usf_sfg_medium_shooting_drills_desc=Commandos complete a Basic Rifle Marksmanship course to enhance their medium-range engagement capabilities
+@usf_sfg_long_distance_shooting_drills_name=long_distance_shooting_drills_name
+@usf_sfg_long_distance_shooting_drills_desc=Commando riflemen train to extend their effective engagement range beyond intermediate distances.

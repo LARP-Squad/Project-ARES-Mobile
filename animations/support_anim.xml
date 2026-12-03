@@ -1,0 +1,13 @@
+<Animations>
+
+	<Animation name="artillery_support_idle_usf" speedSyncWithUnit="0.5" loop="flase">
+		<File name="data/animations/map/usf_call_support.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+	</Animation>
+
+	<Animation name="artillery_support_fire_usf" loop="true">
+		<File name="data/animations/map/usf_call_support.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+	</Animation>
+	
+</Animations>

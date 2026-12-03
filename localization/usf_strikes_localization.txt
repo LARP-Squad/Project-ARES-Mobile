@@ -1,0 +1,20 @@
+#A10
+
+@utility_usf_a10_name=2x 30mm Gun Run
+@utility_usf_a10_desc=Famously known as the Warthog. Rain down the Wrath of God upon your targets with this huge 30mm gatling gun with a plane built around it. BRRT BRRT.\n\nEstimated Arrival Time: 20 - 30s\nEffective Kill Range: 11m
+@firearm_caliber_gau8_name=A-10C Warthog
+
+@utility_usf_f18_name=2x JDAM Strike
+@utility_usf_f18_desc=Multirole fighter equipped with a pair of 2,000-pounder Paveway III laser-guided bombs. Perfect for leveling the AO, including your Ranger platoons.\n\nEstimated Arrival Time: 20 - 30s\nEffective Kill Range: 7.5m
+@firearm_caliber_pavewayIII_name=F/A-18F Rhino
+
+@gear_usf_mortar_name=2x Mortar Strike
+@gear_usf_mortar_desc=Though rarely the subject of glitz and glamor, company mortarmen play an important role in supporting the rifle platoons with indirect fire support. Our platoon leadership reserves the authority to call in mortar strikes danger close, but hopefully not TOO danger close...\n\nEstimated Arrival Time: 20 - 30s\nEffective Kill Range: 7.5m
+@menu_game_usf_mortar_none=Out of ammo
+@menu_game_usf_mortar_ttip=Request Support
+@firearm_caliber_60mmMortar=60mm HE Mortar
+
+@menu_game_airstrike_ttip=Request Air Support
+@menu_game_airstrike_none_ttip=Out of ammo, RTB
+
+@menu_game_airstrike_disabled_ttip=Unavailable

@@ -1,0 +1,123 @@
+<Units>
+
+    <Unit
+        name="SFOD-D"
+        nameUI="@usf_cag_name"
+        description="@usf_cag_desc"
+        flagTex="data/textures/cag_squad_bg.dds"
+        flagColor="2E382F"
+        rndNameEntry="@#squadnamescag"
+        movie="data/movies/usf_unlock_rangers.ogv"
+        incapacitationChance="80"
+      	incapacitationChanceCrit="25"
+		voicepack="commander_eng"
+        unlockedBy="15 missions">
+
+    <Classes>
+		<Class name="cag1"       nameUI="@usf_cag_tl_class_name"    description="@usf_cag_tl_class"  numSlots="1"  supply="100" iconTex="data/textures/gui/deploy/class_icon_teamleader.dds"
+		upgrades="usf_cag_bh_calm_under_fire, usf_cag_bh_combat_eye, usf_cag_bh_calm_under_fire2, usf_cag_bh_smooth_hands" maxUpgradeable="2"/>
+
+		<Class name="cag2"       nameUI="@usf_cag_as_class_name"   description="@usf_cag_as_class"  numSlots="1"  supply="100" iconTex="data/textures/gui/deploy/class_icon_assaulter.dds"
+		upgrades="usf_cag_bh_calm_under_fire, usf_cag_bh_combat_eye, usf_cag_bh_calm_under_fire2, usf_cag_bh_smooth_hands" maxUpgradeable="2"/>
+		
+		<Class name="cag3"       nameUI="@usf_cag_br_class_name"    description="@usf_cag_br_class"  numSlots="1"  supply="100" iconTex="data/textures/gui/deploy/jsoc_breacher_icon.dds"
+		upgrades="usf_cag_bh_calm_under_fire, usf_cag_bh_combat_eye, usf_cag_bh_calm_under_fire2, usf_cag_bh_smooth_hands" maxUpgradeable="2"/>
+			
+		<Class name="cag4"       nameUI="@usf_cag_pm_class_name"    description="@usf_cag_pm_class"  numSlots="1"  supply="100" iconTex="data/textures/gui/deploy/jsoc_pointman_icon.dds"
+		upgrades="usf_cag_bh_calm_under_fire, usf_cag_bh_combat_eye, usf_cag_bh_calm_under_fire2, usf_cag_bh_smooth_hands" maxUpgradeable="2"/>
+			
+		<Class name="cag5"       nameUI="@usf_cag_as_class_name"   description="@usf_cag_as_class"  numSlots="1"  supply="100" iconTex="data/textures/gui/deploy/class_icon_assaulter.dds"
+		upgrades="usf_cag_bh_calm_under_fire, usf_cag_bh_combat_eye, usf_cag_bh_calm_under_fire2, usf_cag_bh_smooth_hands" maxUpgradeable="2"/>
+			
+		<Class name="cag6"       nameUI="@usf_cag_br_class_name"    description="@usf_cag_br_class"  numSlots="1"  supply="100" iconTex="data/textures/gui/deploy/jsoc_breacher_icon.dds"
+		upgrades="usf_cag_bh_calm_under_fire, usf_cag_bh_combat_eye, usf_cag_bh_calm_under_fire2, usf_cag_bh_smooth_hands" maxUpgradeable="2"/>
+
+		<Class name="sts1"       nameUI="@usf_cag_jtac_class_name"        description="@usf_cag_jtac_class"  numSlots="1"  supply="100" iconTex="data/textures/gui/deploy/class_icon_jtac.dds"
+		upgrades="usf_cag_bh_calm_under_fire, usf_cag_bh_combat_eye, usf_cag_bh_calm_under_fire2, usf_cag_bh_smooth_hands" maxUpgradeable="2"/>
+
+		<Class name="pj1"        nameUI="@usf_cag_pj_class_name"        description="@usf_cag_pj_class"  numSlots="1"  supply="100" iconTex="data/textures/gui/deploy/class_icon_medic.dds"
+		upgrades="usf_cag_bh_calm_under_fire, usf_cag_bh_combat_eye, usf_cag_bh_calm_under_fire2, usf_cag_bh_smooth_hands" maxUpgradeable="2"/>
+
+		<Class name="isa1"       nameUI="@usf_cag_isa_class_name"      description="@usf_cag_isa_class"  numSlots="1"  supply="100" iconTex="data/textures/gui/deploy/class_icon_undercover.dds"
+		upgrades="usf_cag_bh_calm_under_fire, usf_cag_bh_combat_eye, usf_cag_bh_calm_under_fire2, usf_cag_bh_smooth_hands" maxUpgradeable="2"/>
+		
+		<Class name="isa2"       nameUI="@usf_cag_isa_class_name"      description="@usf_cag_isa_class"  numSlots="1"  supply="100" iconTex="data/textures/gui/deploy/class_icon_undercover.dds"
+		upgrades="usf_cag_bh_calm_under_fire, usf_cag_bh_combat_eye, usf_cag_bh_calm_under_fire2, usf_cag_bh_smooth_hands" maxUpgradeable="2"/>
+    </Classes>
+
+    <TrooperRanks>
+      <Rank name="@usf_rank_01" xpNeeded="0"         badgeTex="data/textures/gui/customization/usf_rank_01.dds"/>
+      <Rank name="@usf_rank_02" xpNeeded="700"       badgeTex="data/textures/gui/customization/usf_rank_02.dds"/>
+      <Rank name="@usf_rank_02" xpNeeded="2300"      badgeTex="data/textures/gui/customization/usf_rank_03.dds"/>
+      <Rank name="@usf_rank_04" xpNeeded="5600"      badgeTex="data/textures/gui/customization/usf_rank_04.dds"/>
+      <Rank name="@usf_rank_05" xpNeeded="11800"     badgeTex="data/textures/gui/customization/usf_rank_05.dds"/>
+      <Rank name="@usf_rank_06" xpNeeded="22400"     badgeTex="data/textures/gui/customization/usf_rank_06.dds"/>
+      <Rank name="@usf_rank_07" xpNeeded="38400"     badgeTex="data/textures/gui/customization/usf_rank_07.dds"/>
+      <Rank name="@usf_rank_08" xpNeeded="60200"     badgeTex="data/textures/gui/customization/usf_rank_08.dds"/>
+      <Rank name="@usf_rank_09" xpNeeded="86400"     badgeTex="data/textures/gui/customization/usf_rank_09.dds"/>
+      <Rank name="@usf_rank_10" xpNeeded="126400"    badgeTex="data/textures/gui/customization/usf_rank_10.dds"/>
+    </TrooperRanks>
+
+	<Ranks>
+      <Rank xpNeeded="0"      badgeTex=""/>
+      <Rank xpNeeded="4000"   badgeTex=""/>
+      <Rank xpNeeded="9000"   badgeTex=""/>
+      <Rank xpNeeded="14980"  badgeTex=""/>
+      <Rank xpNeeded="21920"  badgeTex=""/>
+      <Rank xpNeeded="29800"  badgeTex=""/>
+      <Rank xpNeeded="38600"  badgeTex=""/>
+      <Rank xpNeeded="48310"  badgeTex=""/>
+      <Rank xpNeeded="58900"  badgeTex=""/>
+      <Rank xpNeeded="70360"  badgeTex=""/>
+      <Rank xpNeeded="82680"  badgeTex=""/>
+      <Rank xpNeeded="95820"  badgeTex=""/>
+      <Rank xpNeeded="109790" badgeTex=""/>
+      <Rank xpNeeded="124550" badgeTex=""/>
+      <Rank xpNeeded="140100" badgeTex=""/>
+      <Rank xpNeeded="156420" badgeTex=""/>
+    </Ranks>
+
+    <!-- In this profession you either die a hero, or you live long enough to become subpar - Briz -->
+
+    <!-- Pre v1.0 mfs be like Delta is too OP, Post v1.0 mfs be like Delta is too weak, you can't make these ppl happy - Anthony -->
+    <Doctrine doctrinePointsPerSquadLevel="1">
+      <Node name="usf_cag_local_customs"/>
+      <Node name="usf_cag_humit_network">
+        <Node name="usf_cag_advance_intel" minSquadLevel="8"/>
+      </Node>
+      <Node name="usf_cag_shoot_pistol_retention"/>
+      <!-- <Node name="usf_cag_draw"/> -->
+      <Node name="usf_cag_improved_disguises"/>
+
+      <Node name="usf_cag_close_quarters_speed">
+        <Node name="usf_cag_close_quarters_precision"/>
+		<!-- usf_cag_close_quarters_precision is currently not used -->
+      </Node>
+      <Node name="usf_cag_celltactics">
+          <Node name="usf_cag_CQB_drills"/>
+          <Node name="usf_cag_short_stocking"/>
+      </Node>
+      <Node name="usf_cag_tactical_reloads" numLevels="2"/>
+      <Node name="usf_cag_obscured_targets"/>
+      <Node name="usf_cag_long_range_drills" numLevels="2"/>
+      <Node name="usf_cag_barricade_shooting"/>
+      <Node name="usf_cag_suppessor_drills"/>
+      <Node name="usf_cag_pistol_drills"/>
+      <Node name="usf_cag_surgical_shooting" numLevels="2"/>
+
+
+      <Node name="usf_cag_conditioning" minSquadLevel="14"/>
+      <Node name="usf_cag_melee"/>
+      <Node name="usf_cag_medic">
+        <Node name="usf_cag_self_first_aid" minSquadLevel="8"/>
+      </Node>
+      <Node name="usf_cag_equipment_disposal" numLevels="2" />
+      <Node name="usf_cag_nvg_comfortabilty"/>
+
+			<Node name="usf_cag_basic_lang"  minSquadLevel="14"/>
+      <Node name="usf_cag_VoA"     minSquadLevel="14"/>
+			<Node name="usf_cag_tools_handing" minSquadLevel="14"/>
+
+		</Doctrine>
+    </Unit>
+</Units>

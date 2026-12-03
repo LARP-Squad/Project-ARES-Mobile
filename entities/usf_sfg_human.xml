@@ -1,0 +1,796 @@
+<Entities>
+	<Entity name="SFG1" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_overlord.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_gray.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_long.khm" diffuseTex="data/models/humans/attachments/usf_beard_brown.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_oran.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="sfg1">
+
+          		<FOV degrees="95" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_assaulters"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="sfg_M4block1"/>
+				<Item name="MICH_2000_tan"/>
+				<Item name="sfg_M9_Pistol"/>
+				<Item name="usf_mbav_commander_cb"/>
+				<Item name="Flashbang"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crowbar"/>
+				<Item name="BDU_SF"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="Elite_AdvancedLanguage"/>
+			<Doctrine name="Handguns_TransitionDrills"/>
+
+		</Human>
+	</Entity>
+
+	<Entity name="SFG2" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_green.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_goatee.khm" diffuseTex="data/models/humans/attachments/usf_beard_fuzzy.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_blk.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="sfg2">
+
+          		<FOV degrees="95" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_assaulters"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="sfg_M4block1"/>
+				<Item name="MICH_2000_tan"/>
+				<Item name="sfg_M9_Pistol"/>
+				<Item name="usf_mbav_pack_cb"/>
+				<Item name="Flashbang"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crowbar"/>
+				<Item name="BDU_SF"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="Elite_AdvancedLanguage"/>
+			<Doctrine name="Handguns_TransitionDrills"/>
+		</Human>
+	</Entity>
+
+	<Entity name="SG3" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_gray.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_stache.khm" diffuseTex="data/models/humans/attachments/usf_beard_black.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="sfg3">
+
+          		<FOV degrees="95" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_assaulters"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="sfg_M4block1"/>
+				<Item name="MICH_2000_tan"/>
+				<Item name="sfg_M9_Pistol"/>
+				<Item name="usf_mbav_mg_cb"/>
+				<Item name="Flashbang"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crowbar"/>
+				<Item name="BDU_SF"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="Elite_AdvancedLanguage"/>
+			<Doctrine name="Handguns_TransitionDrills"/>
+		</Human>
+	</Entity>
+
+<Entity name="SG4" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_thor.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_tan.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_short.khm" diffuseTex="data/models/humans/attachments/usf_beard_ginger.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="sfg4">
+
+          		<FOV degrees="95" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_assaulters"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="sfg_M4block1"/>
+				<Item name="MICH_2000_tan"/>
+				<Item name="sfg_M9_Pistol"/>
+				<Item name="usf_mbav_gl_cb"/>
+				<Item name="Flashbang"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crowbar"/>
+				<Item name="BDU_SF"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="Elite_AdvancedLanguage"/>
+			<Doctrine name="Handguns_TransitionDrills"/>
+
+		</Human>
+	</Entity>
+
+	<Entity name="SG5" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_levan.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_tan.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_long.khm" diffuseTex="data/models/humans/attachments/usf_beard_ginger.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="sfg5">
+
+          		<FOV degrees="95" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_assaulters"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="sfg_M4block1"/>
+				<Item name="MICH_2000_tan"/>
+				<Item name="sfg_M9_Pistol"/>
+				<Item name="usf_mbav_pack_cb"/>
+				<Item name="Flashbang"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crowbar"/>
+				<Item name="BDU_SF"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+
+			<Doctrine name="Elite_AdvancedLanguage"/>
+			<Doctrine name="Handguns_TransitionDrills"/>
+
+		</Human>
+	</Entity>
+
+	<Entity name="SG6" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_tan.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_short.khm" diffuseTex="data/models/humans/attachments/usf_beard_brown.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_oran.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="sfg6">
+
+          		<FOV degrees="95" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_assaulters"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="sfg_M4block1"/>
+				<Item name="MICH_2000_tan"/>
+				<Item name="sfg_M9_Pistol"/>
+				<Item name="usf_mbav_mg_cb"/>
+				<Item name="Flashbang"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crowbar"/>
+				<Item name="BDU_SF"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="Elite_AdvancedLanguage"/>
+			<Doctrine name="Handguns_TransitionDrills"/>
+
+		</Human>
+	</Entity>
+
+	<Entity name="COM1" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_green.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_omar.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com1">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male_alt"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm_coolKid"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_lead_blk"/>
+				<item name="com_pasgt_black"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<Item name="Empty_NVG"/>
+				<item name="m81_woodland_usf"/>
+
+			</Equipment>
+
+			<Doctrine name="CIA_Persuasion"/>
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+
+
+		</Human>
+	</Entity>
+
+	<Entity name="COM2" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_green.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_short.khm" diffuseTex="data/models/humans/attachments/usf_beard_black.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_aram.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com2">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_mg_blk"/>
+				<item name="com_pasgt_black"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<item name="m81_woodland_usf"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+		</Human>
+	</Entity>
+
+	<Entity name="COM3" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_tan.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_short.khm" diffuseTex="data/models/humans/attachments/usf_beard_black.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_chad.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com3">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_gl_blk"/>
+				<item name="com_pasgt_tan"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<item name="m81_woodland_usf"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+		</Human>
+	</Entity>
+
+	<Entity name="COM4" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_green.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com4">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_assault_blk"/>
+				<item name="com_pasgt_black"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<item name="m81_woodland_usf"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+		</Human>
+	</Entity>
+
+	<Entity name="COM5" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_gray.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_ahmed.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com5">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male_alt"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm_coolKid"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_lead_blk"/>
+				<item name="com_pasgt_tan"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<item name="m81_woodland_usf"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+		</Human>
+	</Entity>
+
+	<Entity name="COM6" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_green.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_stache.khm" diffuseTex="data/models/humans/attachments/usf_beard_fuzzy.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_aram.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com6">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_mg_blk"/>
+				<item name="com_pasgt_tan"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<item name="m81_woodland_usf"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+		</Human>
+	</Entity>
+
+	<Entity name="COM7" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_tan.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_goatee.khm" diffuseTex="data/models/humans/attachments/usf_beard_black.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_chad.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com7">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_gl_blk"/>
+				<item name="com_pasgt_black"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<item name="m81_woodland_usf"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+		</Human>
+	</Entity>
+
+	<Entity name="COM8" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_green.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_long.khm" diffuseTex="data/models/humans/attachments/usf_beard_black.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com8">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_assault_blk"/>
+				<item name="com_pasgt_black"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<item name="m81_woodland_usf"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+		</Human>
+	</Entity>
+
+	<Entity name="COM9" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_green.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_stache.khm" diffuseTex="data/models/humans/attachments/usf_beard_fuzzy.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_ahmed.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com9">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male_alt"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm_coolKid"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_lead_blk"/>
+				<item name="com_pasgt_tan"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<item name="m81_woodland_usf"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+		</Human>
+	</Entity>
+
+	<Entity name="COM10" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_gray.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_goatee.khm" diffuseTex="data/models/humans/attachments/usf_beard_black.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_aram.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com10">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_mg_blk"/>
+				<item name="com_pasgt_black"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<item name="m81_woodland_usf"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+		</Human>
+	</Entity>
+
+	<Entity name="COM11" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_green.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_chad.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com11">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_gl_blk"/>
+				<item name="com_pasgt_tan"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<item name="m81_woodland_usf"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+		</Human>
+	</Entity>
+
+	<Entity name="COM12" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_scarf.khm" diffuseTex="data/models/humans/attachments/usf_scarf_tan.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_stache.khm" diffuseTex="data/models/humans/attachments/usf_beard_black.dds"/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFCommandos"
+			class="com12">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="nws_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="usf_FeetOfPlexiglass"/>
+				<Item name="com_akm"/>
+				<Item name="com_TT33"/>
+				<item name="usf_mbav_assault_blk"/>
+				<item name="com_pasgt_black"/>
+				<Item name="Frag Grenade"/>
+				<item name="Smoke Grenade"/>
+				<item name="m81_woodland_usf"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="NWS_NativeSpeaker"/>
+			<Doctrine name="usf_commRPGPack_buff"/>
+		</Human>
+	</Entity>
+
+</Entities>

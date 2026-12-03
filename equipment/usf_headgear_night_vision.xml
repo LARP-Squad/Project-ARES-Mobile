@@ -1,0 +1,233 @@
+<!-- Night Vision Setups-->
+<Equipment>
+
+	<!-- AN/PVS-14 -->
+
+	<HelmetNVG name="usf_pvs14" inventoryBinding="HelmetNVG" unlockCost="0"
+			tooltip="@pvs14_name"
+			description="@pvs14_desc"
+			img="data/models/humans/attachments/nvg_01_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="-0"/>
+		<ConcealmentModifier add="0" />
+
+		<!-- fov params overwrite the base ones -->
+		<ModifiableParams
+			fovDegrees="50"
+			fovRadiusMeters="0.50"
+			fovRangeMeters="45"
+		/>
+
+<!-- this is shown for daylight missions -->
+        <RenderObject3D model="data/models/humans/attachments/usf_nvg_pvs14_up.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs14.dds" attachSlot="nvg">
+            <Specular shininess="8" intensity="1.3"/>
+        </RenderObject3D>
+
+        <!-- this is shown in night missions -->
+        <RenderObject3D model="data/models/humans/attachments/usf_nvg_pvs14_down.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs14.dds" attachSlot="nvg">
+            <Specular shininess="8" intensity="1.3"/>
+        </RenderObject3D>
+        <RenderObject3D model="data/models/humans/attachments/ares_nvg_light_1.khm" diffuseTex="data/textures/fx/ares_light_flare_01.dds" diffuseColor="84ff47" blendMode="add" attachSlot="Bip001 Head">
+		</RenderObject3D>
+	</HelmetNVG>
+
+	<!-- PVS-15 -->
+
+	<HelmetNVG name="usf_pvs15" inventoryBinding="HelmetNVG" unlockCost="1"
+			tooltip="@pvs15_name"
+			description="@pvs15_desc"
+			img="data/models/humans/attachments/usf_nvg_anavs6_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="-1"/>
+		<ConcealmentModifier add="0" />
+
+		<!-- fov params overwrite the base ones -->
+		<ModifiableParams
+			fovDegrees="70"
+			fovRadiusMeters="0.45"
+			fovRangeMeters="45"
+		/>
+
+		<!-- this is shown for daylight missions -->
+		<RenderObject3D model="data/models/humans/attachments/usf_nvg_pvs15_up.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs15.dds" attachSlot="nvg">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<!-- this is shown in night missions -->
+		<RenderObject3D model="data/models/humans/attachments/usf_nvg_pvs15_down.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs15.dds" attachSlot="nvg">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+		<RenderObject3D model="data/models/humans/attachments/ares_nvg_light.khm" diffuseTex="data/textures/fx/ares_light_flare_01.dds" diffuseColor="84ff47" blendMode="add" attachSlot="Bip001 Head">
+		</RenderObject3D>
+	</HelmetNVG>
+
+<!-- AN/PVS-31 -->
+
+		<HelmetNVG name="usf_pvs31" inventoryBinding="HelmetNVG" unlockCost="2"
+			discountedBy="usf_pvs31_2"
+			tooltip="@pvs31_name"
+			description="@pvs31_desc"
+			img="data/models/humans/attachments/usf_nvg31_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="-1"/>
+		<ConcealmentModifier add="0" />
+
+		<!-- fov params overwrite the base ones -->
+		<ModifiableParams
+			fovDegrees="70"
+			fovRadiusMeters="0.42"
+			fovRangeMeters="999"
+		/>
+
+		<!-- this is shown for daylight missions -->
+		<RenderObject3D model="data/models/humans/attachments/usf_nvg_pvs31_up_2.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs31.dds" attachSlot="nvg">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<!-- this is shown in night missions -->
+		<RenderObject3D model="data/models/humans/attachments/usf_nvg_pvs31_down.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs31.dds" attachSlot="nvg">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+		<RenderObject3D model="data/models/humans/attachments/ares_nvg_light.khm" diffuseTex="data/textures/fx/ares_light_flare_01.dds" diffuseColor="84ff47" blendMode="add" attachSlot="Bip001 Head">
+		</RenderObject3D>
+	</HelmetNVG>
+
+		<HelmetNVG name="usf_pvs31_2" inventoryBinding="HelmetNVG" unlockCost="2"
+			discountedBy="usf_pvs31"
+			tooltip="@pvs31_name"
+			description="@pvs31_desc"
+			img="data/models/humans/attachments/usf_nvg31_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="-1"/>
+		<ConcealmentModifier add="0" />
+
+		<!-- fov params overwrite the base ones -->
+		<ModifiableParams
+			fovDegrees="70"
+			fovRadiusMeters="0.42"
+			fovRangeMeters="999"
+		/>
+
+		<!-- this is shown for daylight missions -->
+		<RenderObject3D model="data/models/humans/attachments/usf_nvg_pvs31_up_1.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs31.dds" attachSlot="nvg">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<!-- this is shown in night missions -->
+		<RenderObject3D model="data/models/humans/attachments/usf_nvg_pvs31_down.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs31.dds" attachSlot="nvg">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+		<RenderObject3D model="data/models/humans/attachments/ares_nvg_light.khm" diffuseTex="data/textures/fx/ares_light_flare_01.dds" diffuseColor="84ff47" blendMode="add" attachSlot="Bip001 Head">
+		</RenderObject3D>
+	</HelmetNVG>
+
+<!-- empty -->
+
+<Bind eqp="Empty_NVG">
+	<to name="Regiment"/>
+	<to name="SFCommandos"/>
+</Bind>
+
+<Scope name="Empty_NVG" inventoryBinding="HelmetNVG" unlockCost="0"
+		tooltip="@usf_empty_nvg_name"
+		description="@usf_empty_nvg_desc"
+		img="data/models/humans/attachments/usf_ui_nvg_empty.dds"
+		sortId="9999"
+	>
+	<RenderObject3D model="data/models/humans/attachments/usf_nvg_g24_empty.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs31.dds" attachSlot="Wilcox"/>
+	<RenderObject3D model="data/models/humans/attachments/usf_nvg_rhino_empty.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs15.dds" attachSlot="Norotos"/>
+
+	<ModifiableParams/>
+	<Params/>
+</Scope>
+
+<Bind eqp="CAG_GPNVG">
+
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+
+	</Bind>
+	<HelmetNVG name="CAG_GPNVG" inventoryBinding="HelmetNVG" unlockCostBH="3"
+			discountedBy="JSOC_GPNVG"
+			tooltip="@usf_gpnvg_name"
+			description="@usf_gpnvg_desc"
+			img="data/models/humans/attachments/jsoc_gpnvg_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="-1"/>
+		<ConcealmentModifier add="0" />
+
+		<!-- fov params overwrite the base ones -->
+		<ModifiableParams
+			fovDegrees="90"
+			fovRadiusMeters="0.42"
+			fovRangeMeters="999"
+		/>
+
+		<!-- this is shown for daylight missions -->
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_gpnvg.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_gpnvg.dds" attachSlot="nvg_up">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<!-- this is shown in night missions -->
+		<RenderObject3D model="data/models/humans/attachments/jsoc_nvg_gpnvg.khm" diffuseTex="data/models/humans/attachments/jsoc_nvg_gpnvg.dds" attachSlot="nvg_down">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+		<RenderObject3D model="data/models/humans/attachments/ares_nvg_light.khm" diffuseTex="data/textures/fx/ares_light_flare_01.dds" diffuseColor="84ff47" blendMode="add" attachSlot="Bip001 Head">
+		</RenderObject3D>
+	</HelmetNVG>
+
+
+
+	<HelmetNVG name="JSOC_GPNVG" inventoryBinding="HelmetNVG" unlockCostBH="3"
+			discountedBy="CAG_GPNVG"
+			tooltip="@usf_gpnvg_name"
+			description="@usf_gpnvg_desc"
+			img="data/models/humans/attachments/jsoc_gpnvg_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="-1"/>
+		<ConcealmentModifier add="0" />
+
+		<!-- fov params overwrite the base ones -->
+		<ModifiableParams
+			fovDegrees="90"
+			fovRadiusMeters="0.42"
+			fovRangeMeters="999"
+		/>
+
+		<!-- this is shown for daylight missions -->
+		<RenderObject3D model="data/models/humans/attachments/usf_nvg_gpnvg2_up.khm" diffuseTex="data/models/humans/attachments/usf_nvg_gpnvg2.dds" attachSlot="nvg">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+
+		<!-- this is shown in night missions -->
+		<RenderObject3D model="data/models/humans/attachments/usf_nvg_gpnvg2_down.khm" diffuseTex="data/models/humans/attachments/usf_nvg_gpnvg2.dds" attachSlot="nvg">
+			<Specular shininess="8" intensity="1.3"/>
+		</RenderObject3D>
+		<RenderObject3D model="data/models/humans/attachments/ares_nvg_light.khm" diffuseTex="data/textures/fx/ares_light_flare_01.dds" diffuseColor="84ff47" blendMode="add" attachSlot="Bip001 Head">
+		</RenderObject3D>
+	</HelmetNVG>
+
+	<Bind eqp="JSOC_Empty_NVG">
+		<to name="sts1"/>
+		<to name="pj1"/>
+		<to name="isa1"/>
+		<to name="isa2"/>
+	</Bind>
+
+	<ExplosiveCharge name="JSOC_Empty_NVG" inventoryBinding="HelmetNVG" unlockCost="0"
+			tooltip="@usf_empty_nvg_name"
+			description="@usf_empty_nvg_desc"
+			img="data/models/humans/attachments/usf_ui_nvg_empty.dds"
+		>
+		<RenderObject3D model="data/models/humans/attachments/usf_nvg_g24_empty.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs31.dds" attachSlot="Wilcox"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_nvg_rhino_empty.khm" diffuseTex="data/models/humans/attachments/usf_nvg_pvs15.dds" attachSlot="Norotos"/>
+
+		<ModifiableParams/>
+		<Params>
+		</Params>
+	</ExplosiveCharge>
+</Equipment>

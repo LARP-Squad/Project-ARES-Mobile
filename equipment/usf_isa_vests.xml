@@ -1,0 +1,169 @@
+<Equipment>
+
+
+
+<!---ISA Eagle MBAV-->
+
+	<Bind eqp="ISA_lowvis_2">
+
+		<to name="isa1"/>
+		<to name="isa2"/>
+
+	</Bind>
+
+	<Armor name="ISA_lowvis_2" inventoryBinding="Armor" unlockCost="0"
+			tooltip="@armor_cia_concealableII_name"
+			description="@armor_cia_concealableII_desc"
+			img="data/models/equipment/armor_softlevelii_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="0" />
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="30"/>
+			<ProtectionArc degrees="270" coveragePercent="25" piercingProtectionLevel="30"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="30"/>
+		</Params>
+	</Armor>
+
+
+
+
+
+	<Bind eqp="ISA_lowvis_3">
+
+		<to name="isa1"/>
+		<to name="isa2"/>
+
+	</Bind>
+
+	<Armor name="ISA_lowvis_3" inventoryBinding="Armor" unlockCost="0"
+			tooltip="@armor_cia_concealableIIIA_name"
+			description="@armor_cia_concealableIIIA_desc"
+			img="data/models/equipment/armor_softleveliiia_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="-2"/>
+		<ConcealmentModifier add="0" />
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="40"/>
+			<ProtectionArc degrees="270" coveragePercent="25" piercingProtectionLevel="40"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="40"/>
+		</Params>
+	</Armor>
+
+
+
+
+	<Bind eqp="ISA_raid_3">
+
+		<to name="isa1"/>
+		<to name="isa2"/>
+
+	</Bind>
+
+	<Armor name="ISA_raid_3" inventoryBinding="Armor" unlockCost="0"
+			tooltip="@armor_rangers_jumpable_name"
+			description="@armor_rangers_jumpable_desc"
+			img="data/models/equipment/armor_jumpable_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-5" turnSpeedModifierPercent="-2"/>
+		<ConcealmentModifier add="-1" />
+
+		<RenderObject3D model="data/models/humans/attachments/usf_holster.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_holster_cb.dds"/>
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="25" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+
+
+
+	<Bind eqp="ISA_tac_3">
+
+		<to name="isa1"/>
+		<to name="isa2"/>
+
+	</Bind>
+
+	<Armor name="ISA_tac_3" inventoryBinding="Armor" unlockCost="0"
+			tooltip="@armor_cia_tacvestIII_name"
+			description="@armor_cia_tacvestIII_desc"
+			img="data/models/equipment/armor_tacvestiii_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-8" turnSpeedModifierPercent="-3"/>
+		<ConcealmentModifier add="-2" />
+
+		<RenderObject3D model="data/models/humans/attachments/usf_holster.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_holster_cb.dds"/>
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="25" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+
+
+	<Bind eqp="ISA_raid_4">
+
+		<to name="isa1"/>
+		<to name="isa2"/>
+
+	</Bind>
+
+	<Armor name="ISA_raid_4" inventoryBinding="Armor" unlockCost="0"
+			tooltip="@armor_rangers_jump_swimmeriv_name"
+			description="@armor_rangers_jump_swimmeriv_desc"
+			img="data/models/equipment/armor_jump_swimmeriv_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-6" turnSpeedModifierPercent="-3"/>
+		<ConcealmentModifier add="-3" />
+
+		<RenderObject3D model="data/models/humans/attachments/usf_holster.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_holster_mc.dds"/>
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="45" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="45" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+
+
+	<Bind eqp="ISA_tac_4">
+
+		<to name="isa1"/>
+		<to name="isa2"/>
+
+	</Bind>
+
+	<Armor name="ISA_tac_4" inventoryBinding="Armor" unlockCost="0"
+			tooltip="@armor_cia_tacvestIV_name"
+			description="@armor_cia_tacvestIV_desc"
+			img="data/models/equipment/armor_tacvestiv_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-9" turnSpeedModifierPercent="-5"/>
+		<ConcealmentModifier add="-4" />
+
+		<RenderObject3D model="data/models/humans/attachments/usf_holster.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_holster_mc.dds"/>
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="45" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="25" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="360" coveragePercent="45" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+
+
+</Equipment>

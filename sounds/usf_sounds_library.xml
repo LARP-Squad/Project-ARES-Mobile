@@ -1,0 +1,272 @@
+<!--
+Channels (affected by their respective volume category)
+"music"
+"game"
+"ambiental"
+
+If preload="true", the sound will be loaded the first time a map is loaded, the others are loaded only when needed.
+-->
+<Sounds>
+	<!-- Saw Use -->
+	<Sound ID="usf_saw_use" Path="data/sounds/sfx/equipment/usf_saw_use.wav" channel="game" preload="false"/>
+
+	<!-- Lockpick Gun -->
+	<Sound ID="snapgun_use" Path="data/sounds/sfx/equipment/snapgun_use.ogg" channel="game" preload="true"/>
+
+	<!-- EXPLOSIONS -->
+	<Sound ID="Flash9Bang_Expl_iov" Path="data/sounds/sfx/explosions/usf_9bang_expl.wav" channel="game" preload="true"/>
+
+	<!-- Pistol Sounds -->
+	<!-- Glock 9mm -->
+	<Sound ID="usf_glock_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_glock_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_glock_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_glock_fire_03.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_glock_fire_04.wav"/>
+	</Sound>
+	<!-- M9 9mm -->
+	<Sound ID="usf_m9_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_m9_fire_01.wav"/>
+	</Sound>
+
+	<Sound ID="usf_glocksup_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_glocksup_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_glocksup_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_glocksup_fire_03.wav"/>
+	</Sound>
+
+	<!-- Rifle Sounds -->
+	<!-- Reloading -->
+	<Sound ID="usf_m4_reldempt" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_m4_reldempt.wav"/>
+	</Sound>
+
+	<Sound ID="usf_m4_reld" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_m4_reld.wav"/>
+	</Sound>
+
+	<!-- M4 -->
+	<Sound ID="usf_m4_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_fire_03.wav"/>
+	</Sound>
+
+	<!-- Mk18 -->
+	<Sound ID="usf_mk18_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_mk18_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk18_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk18_fire_03.wav"/>
+	</Sound>
+
+	<!-- M4 Sup -->
+	<Sound ID="usf_m4sup_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_sup_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_sup_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_sup_03.wav"/>
+	</Sound>
+
+	<!-- MK17 STD -->
+	<Sound ID="usf_mk17std_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_mk17_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk17_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk17_fire_03.wav"/>
+	</Sound>
+
+	<!-- MK17 CQC -->
+	<Sound ID="usf_mk17cqc_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_mk17cqc_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk17cqc_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk17cqc_fire_03.wav"/>
+	</Sound>
+
+	<!-- MK17 Suppressed -->
+	<Sound ID="usf_mk17sup_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_mk17sup_fire_01.wav"/>
+	</Sound>
+
+	<!-- SR25 -->
+	<Sound ID="usf_sr25_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_sr25_fire_01.wav"/>
+	</Sound>
+
+	<!-- KAC LAMG -->
+	<Sound ID="usf_lamg_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_lamg_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_lamg_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_lamg_fire_03.wav"/>
+	</Sound>
+
+	<!-- MK46 -->
+	<Sound ID="usf_mk46_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_mk46_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk46_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk46_fire_01.wav"/>
+	</Sound>
+
+	<!-- MK46 Suppressed-->
+	<Sound ID="usf_mk46sup_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_mk46sup_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk46sup_fire_01.wav"/>
+	</Sound>
+
+	<!-- MK48 -->
+    <Sound ID="usf_mk48_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_mk48_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk48_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk48_fire_03.wav"/>
+	</Sound>
+
+	<!-- MK48 Suppressed-->
+	<Sound ID="usf_mk48sup_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_mk48sup_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk48sup_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mk48sup_fire_03.wav"/>
+	</Sound>
+
+	<!-- M240 -->
+	<Sound ID="usf_m240_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_m240_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_m240_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_m240_fire_03.wav"/>
+	</Sound>
+
+	<!-- M107 -->
+	<!--Fire-->
+	<Sound ID="usf_m107_fire_01" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_m107_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_m107_fire_02.wav"/>
+	</Sound>
+	<!--Reload-->
+	<Sound ID="usf_m107_reload" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_m107_reload.wav"/>
+	</Sound>
+	<Sound ID="usf_m107_reload_empty" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_m107_reload_empty.wav"/>
+	</Sound>
+
+<!-- Carl Gustav -->
+
+	<Sound ID="usf_carlgustav_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_carlgustav_fire_01.wav"/>
+	</Sound>
+
+<!-- 60MM Mortar -->
+
+<!-- F18 AIRSTRIKE -->
+
+	<!--Blank-->
+
+	<Sound ID="blank" channel="game" preload="true">
+		<Path name="data/sounds/sfx/equipment/empty_sound.wav"/>
+	</Sound>
+
+
+	<!-- Fly by -->
+	<Sound ID="f18_flyby_esp" channel="game" preload="true">
+		<Path name="data/sounds/sfx/Support-F18/f18_flyby_esp.wav"/>
+	</Sound>
+
+	<!--JTAC Comms-->
+	<Sound ID="f18_confirm_esp" channel="game" preload="true">
+		<Path name="data/sounds/sfx/Support-F18/f18_confirm_esp.wav"/>
+	</Sound>
+
+
+	<!-- Falling debris -->
+	<Sound ID="f18_debris_esp" channel="game" preload="true">
+		<Path name="data/sounds/sfx/Support-F18/f18_explosion_debris_01_esp.wav"/>
+		<Path name="data/sounds/sfx/Support-F18/f18_explosion_debris_02_esp.wav"/>
+
+	</Sound>
+
+	<!--Explosion-->
+	<Sound ID="f18_explosion_esp" channel="game" preload="true">
+		<Path name="data/sounds/sfx/Support-F18/f18_explosion_boom_01_esp.wav"/>
+	</Sound>
+
+	<!--Trail-->
+	<Sound ID="f18_trail_esp" channel="game" preload="true">
+		<Path name="data/sounds/sfx/Support-F18/f18_explosion_trail_01_esp.wav"/>
+	</Sound>
+
+<!-- A-10 GAU-8 -->
+
+	<Sound ID="a10_flyby_usf" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/Support-A10/a10_flyby_usf.wav"/>
+	</Sound>
+
+	<Sound ID="a10_pilot_usf" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/Support-A10/a10_pilot_usf.wav"/>
+	</Sound>
+
+	<Sound ID="a10_pilot_attack_usf" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/Support-A10/a10_pilot_attack_usf.wav"/>
+	</Sound>
+
+	<Sound ID="a10_brrrrt_delayed_usf" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/Support-A10/a10_brrrrt_delayed_usf.wav"/>
+	</Sound>
+
+	<Sound ID="a10_brrrrt_usf" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/Support-A10/a10_brrrrt_usf.wav"/>
+	</Sound>
+
+	<Sound ID="a10_ricochet_usf" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/Support-A10/a10_brrrrt_ricochet_usf_01.wav"/>
+		<Path name="data/sounds/sfx/Support-A10/a10_brrrrt_ricochet_usf_02.wav"/>
+		<Path name="data/sounds/sfx/Support-A10/a10_brrrrt_ricochet_usf_03.wav"/>
+	</Sound>
+
+	<!--338 LAPUA-->
+	<!--Fire-->
+	<Sound ID="usf_mk22_fire" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/weapons/usf_mk22_cycleFire_01.wav"/>
+	</Sound>
+
+	<Sound ID="usf_mk22_sup_cycleFire" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/weapons/usf_mk22_sup_cycleFire_01.wav"/>
+	</Sound>
+
+	<!--Deploy-->
+	<Sound ID="usf_mk22_deploy" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/weapons/usf_mk22_deploy.wav"/>
+	</Sound>
+
+	<!--Reload-->
+	<Sound ID="usf_mk22_reload" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/weapons/usf_mk22_reload.wav"/>
+	</Sound>
+	<Sound ID="usf_mk22_reload_empty" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/weapons/usf_mk22_reload_empty.wav"/>
+	</Sound>
+
+
+<!--Mortar Strike-->
+
+	<Sound ID="mortarConfirm_usf" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/mortarStrike/mortar_step0_confirm_usf.wav"/>
+	</Sound>
+
+	<Sound ID="mortarStarting_usf" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/mortarStrike/mortar_step1_thum_usf_05.wav"/>
+	</Sound>
+
+	<Sound ID="mortarFiring_usf" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/mortarStrike/mortar_step1_thum_usf_01.wav"/>
+		<Path name="data/sounds/sfx/mortarStrike/mortar_step1_thum_usf_02.wav"/>
+		<Path name="data/sounds/sfx/mortarStrike/mortar_step1_thum_usf_03.wav"/>
+		<Path name="data/sounds/sfx/mortarStrike/mortar_step1_thum_usf_04.wav"/>
+	</Sound>
+
+	<Sound ID="mortarIncoming_usf" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/mortarStrike/mortar_step2_incomingFire_usf_01.wav"/>
+		<Path name="data/sounds/sfx/mortarStrike/mortar_step2_incomingFire_usf_02.wav"/>
+		<Path name="data/sounds/sfx/mortarStrike/mortar_step2_incomingFire_usf_03.wav"/>
+	</Sound>
+
+	<Sound ID="mortarExplosion_usf" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/mortarStrike/mortar_step3_explosion_usf_01.wav"/>
+	</Sound>
+
+</Sounds>

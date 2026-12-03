@@ -1,0 +1,332 @@
+<Equipment>
+
+	<!--Ranger RRC -->
+
+	<Bind eqp="RRC_covert_1">
+		<to name="reg_rrc2"/>
+	</Bind>
+	<Scope name="RRC_covert_1" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="Civilian Clothes"
+			description="@rrc_civilian_clothes_desc"
+			img="data/models/humans/camo_select/usf_camo_g2_sand.dds"
+			movie="data\movies\cia_concealment.ogv"
+		>
+		<RenderObject3D model="data/models/humans/usf_tshirt.khm" diffuseTex="data/models/humans/civilian_male_standard_03.dds"/>
+		<ConcealmentModifier add="10"/>
+	<Params/>
+	</Scope>
+
+	<Bind eqp="RRC_covert_2">
+		<to name="reg_rrc3"/>
+	</Bind>
+	<Scope name="RRC_covert_2" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="Civilian Clothes"
+			description="@rrc_civilian_clothes_desc"
+			img="data/models/humans/camo_select/usf_camo_g2_sand.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_tshirt.khm" diffuseTex="data/models/humans/civilian_male_standard_04.dds"/>
+		<ConcealmentModifier add="10"/>
+	<Params/>
+	</Scope>
+
+	<Bind eqp="RRC_covert_3">
+		<to name="reg_rrc4"/>
+	</Bind>
+	<Scope name="RRC_covert_3" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="Civilian Clothes"
+			description="@rrc_civilian_clothes_desc"
+			img="data/models/humans/camo_select/usf_camo_g2_sand.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_tshirt.khm" diffuseTex="data/models/humans/cia_01.dds"/>
+		<ConcealmentModifier add="10"/>
+	<Params/>
+	</Scope>
+
+	<Bind eqp="RRC_covert_4">
+		<to name="reg_rrc5"/>
+	</Bind>
+	<Scope name="RRC_covert_4" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="Civilian Clothes"
+			description="@rrc_civilian_clothes_desc"
+			img="data/models/humans/camo_select/usf_camo_g2_sand.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_tshirt.khm" diffuseTex="data/models/humans/civilian_male_standard_05.dds"/>
+		<ConcealmentModifier add="10"/>
+	<Params/>
+	</Scope>
+
+	<Bind eqp="RRC_covert_5">
+		<to name="reg_rrc6"/>
+	</Bind>
+	<Scope name="RRC_covert_5" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="Civilian Clothes"
+			description="@rrc_civilian_clothes_desc"
+			img="data/models/humans/camo_select/usf_camo_g2_sand.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_tshirt.khm" diffuseTex="data/models/humans/civilian_male_standard_02.dds"/>
+		<ConcealmentModifier add="10"/>
+	<Params/>
+	</Scope>
+
+	<Bind eqp="RRC_Desert_Tiger_Jeans">
+		<to name="reg_rrc2"/>
+		<to name="reg_rrc3"/>
+		<to name="reg_rrc4"/>
+		<to name="reg_rrc5"/>
+		<to name="reg_rrc6"/>
+	</Bind>
+	<Scope name="RRC_Desert_Tiger_Jeans" inventoryBinding="Custom1" unlockCost=""
+			tooltip="Desert Tigerstripe + Jeans"
+			description="@rrc_desert_tiger_jeans_desc"
+			img="data/models/humans/camo_select/usf_camo_tiger_jeans.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/jsoc_isa_jeans_ts.dds"/>
+		<ConcealmentModifier add="6"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="RRC_desert_tigerstripe">
+			<to name="reg_rrc2"/>
+			<to name="reg_rrc3"/>
+			<to name="reg_rrc4"/>
+			<to name="reg_rrc5"/>
+			<to name="reg_rrc6"/>
+	</Bind>
+	<Scope name="RRC_desert_tigerstripe" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="AC Desert Tigerstripe"
+			description="@rrc_desert_tiger_desc"
+			img="data/models/humans/camo_select/usf_camo_tiger_rrc_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_trooper_cutsleeve.khm" diffuseTex="data/models/humans/usf_rrc_tiger.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="RRC_tigerstripe">
+			<to name="reg_rrc2"/>
+			<to name="reg_rrc3"/>
+			<to name="reg_rrc4"/>
+			<to name="reg_rrc5"/>
+			<to name="reg_rrc6"/>
+	</Bind>
+	<Scope name="RRC_tigerstripe" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="AC Tigerstripe"
+			description="@rrc_tiger_desc"
+			img="data/models/humans/camo_select/usf_camo_sf_tiger_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_trooper_cutsleeve.khm" diffuseTex="data/models/humans/usf_rrc_tiger.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="Rugby_G3_RRC">
+		<to name="reg_rrc2"/>
+		<to name="reg_rrc3"/>
+		<to name="reg_rrc4"/>
+		<to name="reg_rrc5"/>
+		<to name="reg_rrc6"/>
+	</Bind>
+
+	<Scope name="Rugby_G3_RRC" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="Rugby Shirt Black"
+			description="RRC tactical teams known to rock the black rugby shirts purely to flex on battalion scrubs."
+			img="data/models/humans/camo_select/usf_camo_rugby_mixed.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_trooper_rugby.khm" diffuseTex="data/models/humans/usf_rrc_rugby.dds"/>
+		<RenderObject3D model="data/models/humans/usf_trooper_rugby_feet.khm" diffuseTex="data/models/humans/usf_trooper_rugby_feet.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_short.khm" diffuseTex="data/models/humans/attachments/usf_beard_brown.dds"/>
+		<ConcealmentModifier add="5"/>
+		<Params/>
+	</Scope>
+
+
+
+	<!-- 75th Ranger Regiment -->
+
+	<Bind eqp="PCU">
+		<to name="reg1"/>
+		<to name="reg2"/>
+		<to name="reg3"/>
+		<to name="reg4"/>
+		<to name="reg5"/>
+		<to name="reg6"/>
+		<to name="reg7"/>
+		<to name="reg8"/>
+		<to name="reg9"/>
+		<to name="reg10"/>
+		<to name="reg11"/>
+		<to name="reg12"/>
+		<to name="reg13"/>
+		<to name="reg14"/>
+		<to name="reg15"/>
+		<to name="reg16"/>
+		<to name="reg17"/>
+		<to name="reg18"/>
+		<to name="reg19"/>
+		<to name="reg20"/>
+		<to name="reg21"/>
+		<to name="reg22"/>
+		<to name="jtac1"/>
+		<to name="jtac2"/>
+	</Bind>
+	<Scope name="PCU" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@PCU_name"
+			description="@PCU_desc"
+			img="data/models/humans/camo_select/usf_camo_gray_pcu_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_jacket.khm" diffuseTex="data/models/humans/usf_pcu.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="DCU">
+		<to name="jtac1"/>
+		<to name="jtac2"/>
+
+		<to name="reg_rrc2"/>
+		<to name="reg_rrc3"/>
+		<to name="reg_rrc4"/>
+		<to name="reg_rrc5"/>
+		<to name="reg_rrc6"/>
+	</Bind>
+	<Scope name="DCU" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@DCU_name"
+			description="@DCU_desc"
+			img="data/models/humans/camo_select/usf_camo_dcu_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_dcu.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<ConcealmentModifier add="5"/>
+		<Params/>
+	</Scope>
+
+		<Bind eqp="ACU_UCP">
+		<to name="reg1"/>
+		<to name="reg2"/>
+		<to name="reg3"/>
+		<to name="reg4"/>
+		<to name="reg5"/>
+		<to name="reg6"/>
+		<to name="reg7"/>
+		<to name="reg8"/>
+		<to name="reg9"/>
+		<to name="reg10"/>
+		<to name="reg11"/>
+		<to name="reg12"/>
+		<to name="reg13"/>
+		<to name="reg14"/>
+		<to name="reg15"/>
+		<to name="reg16"/>
+		<to name="reg17"/>
+		<to name="reg18"/>
+		<to name="reg19"/>
+		<to name="reg20"/>
+		<to name="reg21"/>
+		<to name="reg22"/>
+	</Bind>
+	<Scope name="ACU_UCP" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@ACU_UCP_Reg_name"
+			description="@ACU_UCP_Reg_desc"
+			img="data/models/humans/camo_select/usf_camo_ucp_acu_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_longsleeve_bloused.khm" diffuseTex="data/models/humans/usf_acu_ucp.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+
+		<Bind eqp="ACU_MC">
+		<to name="reg1"/>
+		<to name="reg2"/>
+		<to name="reg3"/>
+		<to name="reg4"/>
+		<to name="reg5"/>
+		<to name="reg6"/>
+		<to name="reg7"/>
+		<to name="reg8"/>
+		<to name="reg9"/>
+		<to name="reg10"/>
+		<to name="reg11"/>
+		<to name="reg12"/>
+		<to name="reg13"/>
+		<to name="reg14"/>
+		<to name="reg15"/>
+		<to name="reg16"/>
+		<to name="reg17"/>
+		<to name="reg18"/>
+		<to name="reg19"/>
+		<to name="reg20"/>
+		<to name="reg21"/>
+		<to name="reg22"/>
+	</Bind>
+	<Scope name="ACU_MC" inventoryBinding="Custom1" unlockCost="1"
+			tooltip="@ACU_MC_Reg_name"
+			description="@ACU_MC_Reg_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_acu_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_longsleeve_bloused.khm" diffuseTex="data/models/humans/usf_acu_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+
+		<Bind eqp="Crye_AC_MC">
+		<to name="Regiment"/>
+	</Bind>
+	<Scope name="Crye_AC_MC" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@Crye_AC_MC_name"
+			description="@Crye_AC_MC_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_ac_mc_combat.dds"/>
+		<Params/>
+	</Scope>
+
+
+	<Bind eqp="Crye_G3_MC">
+		<to name="Regiment"/>
+	</Bind>
+	<Scope name="Crye_G3_MC" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@Crye_G3_MC_name"
+			description="@Crye_G3_MC_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_g3_mc_combat.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="Softshell_G3_MC">
+		<to name="Regiment"/>
+	</Bind>
+	<Scope name="Softshell_G3_MC" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@Softshell_G3_MC_name"
+			description="@Softshell_G3_MC_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_jacket_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_jacket.khm" diffuseTex="data/models/humans/usf_g3_mc_softshell.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="Rugby_G3_MC">
+		<to name="Regiment"/>
+	</Bind>
+	<Scope name="Rugby_G3_MC" inventoryBinding="Custom1" unlockCostBH="1"
+			tooltip="@Rugby_G3_MC_name"
+			description="@Rugby_G3_MC_desc"
+			img="data/models/humans/camo_select/usf_camo_rugby_mc.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_tshirt.khm" diffuseTex="data/models/humans/usf_g3_mc_rugby.dds"/>
+		<Params/>
+	</Scope>
+
+        <Bind eqp="reg_Beyond_Combat">
+		<to name="Regiment"/>
+	</Bind>
+
+	<Scope name="reg_Beyond_Combat" inventoryBinding="Custom1" unlockCost="3"
+			tooltip="@NGCU_name"
+			description="@NGCU_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/jsoc_beyond_new.dds"/>
+		<ModifiableParams/>
+		<Params>
+		</Params>
+	</Scope>	
+</Equipment>

@@ -1,0 +1,12 @@
+
+<AnimationSets>
+
+
+	<AnimationSet name="hk_slap_mp5_usf" inherit="rifle">
+		<Animation handle="reload" name="hk_slap_mp5_usf" />
+	</AnimationSet>
+	
+
+
+</AnimationSets>
+

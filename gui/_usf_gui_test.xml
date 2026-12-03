@@ -1,0 +1,32 @@
+<GUIItems>
+  <Item name="usf_reg_trooperUpgrades_hider">
+
+  <!-- Really iffy, sometimes it works sometimes it doesnt, need to ask pintea about this one - Anthony -->
+
+  <!--
+    <OnOpen>
+      <Action type="Hide" target="#bh_upgrade_default"/>
+      <Action type="Hide" target="#bh1_unchecked"/>
+      <Action type="Hide" target="#bh_upgrade_1"/>
+      <Action type="Hide" target="#bh2_unchecked"/>
+      <Action type="Hide" target="#bh_upgrade_2"/>
+      <Action type="Hide" target="#bh3_unchecked"/>
+      <Action type="Hide" target="#bh_upgrade_3"/>
+      <Action type="Hide" target="#bh4_unchecked"/>
+      <Action type="Hide" target="#bh_upgrade_4"/>
+    </OnOpen>
+
+    <OnClose>
+      <Action type="Show" target="#bh_upgrade_default"/>
+      <Action type="Show" target="#bh1_unchecked"/>
+      <Action type="Show" target="#bh_upgrade_1"/>
+      <Action type="Show" target="#bh2_unchecked"/>
+      <Action type="Show" target="#bh_upgrade_2"/>
+      <Action type="Show" target="#bh3_unchecked"/>
+      <Action type="Show" target="#bh_upgrade_3"/>
+      <Action type="Show" target="#bh4_unchecked"/>
+      <Action type="Show" target="#bh_upgrade_4"/>
+    </OnClose>
+  -->
+  </Item>
+</GUIItems>

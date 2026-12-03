@@ -1,0 +1,372 @@
+<Equipment>
+<!-- SPECIAL FORCES ADVISORS -->
+	<!-- Commander -->
+	<Bind to="sfg1">
+		<eqp name="usf_Bolt Cutter"/>		
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="usf_M320_HEDP"/>
+		<eqp name="usf_M320_HE"/>	
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Flashbang Kit"/>			
+		<eqp name="TEC Torch"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>		
+  	    <eqp name="usf_mbav_commander_cb"/>
+  	    <eqp name="usf_avs_commander_mc"/>
+  	    <eqp name="usf_jpc_commander_mc"/>
+  	    <eqp name="usf_jpc_commander_rg"/>
+  	    <eqp name="usf_strandhogg_commander_mc"/>
+		<eqp name="usf_chestrig_mc"/>
+	</Bind>
+
+	<!-- Marksman -->	
+	<Bind to="sfg2">
+		<eqp name="usf_Bolt Cutter"/>		
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Flashbang Kit"/>			
+		<eqp name="TEC Torch"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>		
+  	    <eqp name="usf_mbav_pack_cb"/>
+  	    <eqp name="usf_avs_pack_mc"/>
+  	    <eqp name="usf_jpc_pack_mc"/>
+  	    <eqp name="usf_jpc_pack_rg"/>
+  	    <eqp name="usf_strandhogg_pack_mc"/>
+		<eqp name="usf_chestrig_mc"/>
+	</Bind>		
+	
+	<Bind to="sfg3">
+		<eqp name="usf_Bolt Cutter"/>		
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Flashbang Kit"/>			
+		<eqp name="TEC Torch"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>			
+  	    <eqp name="usf_mbav_mg_cb"/>
+  	    <eqp name="usf_avs_mg_mc"/>
+  	    <eqp name="usf_jpc_mg_mc"/>
+  	    <eqp name="usf_jpc_mg_rg"/>
+  	    <eqp name="usf_strandhogg_mg_mc"/>
+        <eqp name="usf_chestrig_mc"/>		
+	</Bind>			
+	
+	<!-- Operations Sergeant -->	
+	<Bind to="sfg4">
+		<eqp name="usf_Bolt Cutter"/>		
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="usf_M320_HEDP"/>
+		<eqp name="usf_M320_HE"/>	
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Flashbang Kit"/>			
+		<eqp name="TEC Torch"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>			
+  	    <eqp name="usf_mbav_gl_cb"/>
+  	    <eqp name="usf_avs_gl_mc"/>
+  	    <eqp name="usf_jpc_gl_mc"/>
+  	    <eqp name="usf_jpc_gl_rg"/>	
+  	    <eqp name="usf_strandhogg_gl_mc"/>	
+        <eqp name="usf_chestrig_mc"/>		
+	</Bind>	
+	
+	<!-- Gunner -->	
+	<Bind to="sfg5">
+		<eqp name="usf_Bolt Cutter"/>		
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Flashbang Kit"/>		
+		<eqp name="TEC Torch"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>		
+  	    <eqp name="usf_mbav_pack_cb"/>
+  	    <eqp name="usf_avs_pack_mc"/>
+  	    <eqp name="usf_jpc_pack_mc"/>
+  	    <eqp name="usf_jpc_pack_rg"/>
+  	    <eqp name="usf_strandhogg_pack_mc"/>
+        <eqp name="usf_chestrig_mc"/>		
+	</Bind>	
+
+	<Bind to="sfg6">
+		<eqp name="usf_Bolt Cutter"/>		
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Flashbang Kit"/>		
+		<eqp name="TEC Torch"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>			
+  	    <eqp name="usf_mbav_mg_cb"/>
+  	    <eqp name="usf_avs_mg_mc"/>
+  	    <eqp name="usf_jpc_mg_mc"/>
+  	    <eqp name="usf_jpc_mg_rg"/>
+  	    <eqp name="usf_strandhogg_mg_mc"/>	
+        <eqp name="usf_chestrig_mc"/>		
+	</Bind>	
+
+<!-- COMMANDOS -->	
+    <!-- Team Leader -->	
+	<Bind to="com1">
+		<eqp name="usf_Bolt Cutter"/>		
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>				
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+  	    <eqp name="usf_mbav_lead_com"/>		
+   	    <eqp name="usf_mbav_lead_blk"/>
+	    <eqp name="usf_mmac_lead_com"/>		
+   	    <eqp name="usf_mmac_lead_blk"/>		
+ 	    <eqp name="usf_halligan"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="NWS Door Charge"/>	
+		<eqp name="Slap Charge"/>
+		<eqp name="NWS RPG 26"/>
+
+	</Bind>		
+
+	<Bind to="com5">
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="usf_Bolt Cutter"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>	
+  	    <eqp name="usf_mbav_lead_com"/>		  	   
+  	    <eqp name="usf_mbav_lead_blk"/>
+	    <eqp name="usf_mmac_lead_com"/>		
+   	    <eqp name="usf_mmac_lead_blk"/>		
+		<eqp name="usf_halligan"/>		
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="NWS Door Charge"/>	
+		<eqp name="Slap Charge"/>
+		<eqp name="NWS RPG 26"/>
+
+	</Bind>		
+
+	<Bind to="com9">
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="usf_Bolt Cutter"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>	
+  	    <eqp name="usf_mbav_lead_com"/>		
+  	    <eqp name="usf_mbav_lead_blk"/>
+	    <eqp name="usf_mmac_lead_com"/>		
+   	    <eqp name="usf_mmac_lead_blk"/>		
+		<eqp name="usf_halligan"/>		
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="NWS Door Charge"/>	
+		<eqp name="Slap Charge"/>
+		<eqp name="NWS RPG 26"/>
+		
+	</Bind>		
+	
+	<!-- Machinegunner -->
+	<Bind to="com2">
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="usf_Bolt Cutter"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+  	    <eqp name="usf_mbav_mg_com"/>		
+  	    <eqp name="usf_mbav_mg_blk"/>
+	    <eqp name="usf_mmac_mg_com"/>		
+  	    <eqp name="usf_mmac_mg_blk"/>		
+		<eqp name="usf_halligan"/>				
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Slap Charge"/>
+	</Bind>	
+	
+	<Bind to="com6">
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="usf_Bolt Cutter"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>	
+  	    <eqp name="usf_mbav_mg_com"/>		
+  	    <eqp name="usf_mbav_mg_blk"/>
+	    <eqp name="usf_mmac_mg_com"/>		
+  	    <eqp name="usf_mmac_mg_blk"/>		
+		<eqp name="usf_halligan"/>				
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Slap Charge"/>
+	</Bind>	
+	
+	<Bind to="com10">
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="usf_Bolt Cutter"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+  	    <eqp name="usf_mbav_mg_com"/>		
+  	    <eqp name="usf_mbav_mg_blk"/>
+	    <eqp name="usf_mmac_mg_com"/>		
+  	    <eqp name="usf_mmac_mg_blk"/>		
+		<eqp name="usf_halligan"/>				
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Slap Charge"/>
+
+	</Bind>	
+
+    <!-- Grenadier -->
+	<Bind to="com3">
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="usf_Bolt Cutter"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>	
+  	    <eqp name="usf_mbav_gl_com"/>			
+  	    <eqp name="usf_mbav_gl_blk"/>
+	    <eqp name="usf_mmac_gl_com"/>			
+  	    <eqp name="usf_mmac_gl_blk"/>			
+		<eqp name="usf_halligan"/>			
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Slap Charge Kit"/>
+		<eqp name="NWS Demo Charge"/>	
+		<eqp name="NWS Door Charge"/>	
+		<eqp name="Molotov Single"/>	
+		<eqp name="Slap Charge"/>
+		<eqp name="NWS RPG 26"/>		
+	</Bind>	
+	
+	<Bind to="com7">
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="usf_Bolt Cutter"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>	
+  	    <eqp name="usf_mbav_gl_com"/>			
+  	    <eqp name="usf_mbav_gl_blk"/>
+	    <eqp name="usf_mmac_gl_com"/>			
+  	    <eqp name="usf_mmac_gl_blk"/>			
+		<eqp name="usf_halligan"/>			
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+	    <eqp name="Slap Charge Kit"/>
+		<eqp name="NWS Demo Charge"/>	
+		<eqp name="NWS Door Charge"/>	
+		<eqp name="Molotov Single"/>	
+		<eqp name="Slap Charge"/>
+		<eqp name="NWS RPG 26"/>		
+	</Bind>	
+	
+	<Bind to="com11">
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="usf_Bolt Cutter"/>						
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>	
+  	    <eqp name="usf_mbav_gl_com"/>			
+  	    <eqp name="usf_mbav_gl_blk"/>
+	    <eqp name="usf_mmac_gl_com"/>			
+  	    <eqp name="usf_mmac_gl_blk"/>			
+		<eqp name="usf_halligan"/>			
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+	    <eqp name="Slap Charge Kit"/>
+		<eqp name="NWS Demo Charge"/>	
+		<eqp name="NWS Door Charge"/>	
+		<eqp name="Molotov Single"/>	
+		<eqp name="Slap Charge"/>
+		<eqp name="NWS RPG 26"/>		
+	</Bind>	
+
+    <!-- Assaulter -->
+	<Bind to="com4">
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="usf_Bolt Cutter"/>						
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+  	    <eqp name="usf_mbav_assault_com"/>
+	    <eqp name="usf_mbav_assault_blk"/>
+	    <eqp name="usf_mmac_assault_com"/>
+	    <eqp name="usf_mmac_assault_blk"/>			
+		<eqp name="usf_halligan"/>			
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Slap Charge"/>
+	</Bind>		
+	
+	<Bind to="com8">
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="usf_Bolt Cutter"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+  	    <eqp name="usf_mbav_assault_com"/>			
+	    <eqp name="usf_mbav_assault_blk"/>
+	    <eqp name="usf_mmac_assault_com"/>
+	    <eqp name="usf_mmac_assault_blk"/>			
+		<eqp name="usf_halligan"/>			
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Slap Charge"/>
+	</Bind>	
+	
+	<Bind to="com12">
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>	
+		<eqp name="Flashbang"/>
+		<eqp name="usf_Bolt Cutter"/>					
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>	
+  	    <eqp name="usf_mbav_assault_com"/>			
+	    <eqp name="usf_mbav_assault_blk"/>
+	    <eqp name="usf_mmac_assault_com"/>
+	    <eqp name="usf_mmac_assault_blk"/>			
+		<eqp name="usf_halligan"/>	
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>	
+		<eqp name="Slap Charge"/>
+	</Bind>	
+
+
+</Equipment>

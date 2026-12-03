@@ -1,0 +1,507 @@
+<Equipment>
+	<!-- Rifle Squad -->
+	<!-- Commander-->
+	<Bind to="reg1">
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Mortar Strike AresRangers"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_lead_rg"/>
+  	    <eqp name="usf_mbav_lead_cb"/>
+  	    <eqp name="usf_avs_lead_mc"/>
+  	    <eqp name="usf_jpc_lead_mc"/>
+  	    <eqp name="usf_lvmbav_lead_mc"/>
+
+	</Bind>
+
+	<!-- Team Leader -->
+	<Bind to="reg2">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="Breaching Charge"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="Breacher Shotgun"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Slap Charge Kit"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="usf_M72LAW"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+  	    <eqp name="usf_mbav_assault_rg"/>
+  	    <eqp name="usf_mbav_assault_cb"/>
+  	    <eqp name="usf_avs_assault_mc"/>
+  	   	<eqp name="usf_jpc_assault_mc"/>
+  	   	<eqp name="usf_lvmbav_assault_mc"/>
+	</Bind>
+
+	<!-- SAW Gunner -->
+	<Bind to="reg3">
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_mg_rg"/>
+  	    <eqp name="usf_mbav_mg_cb"/>
+  	    <eqp name="usf_avs_mg_mc"/>
+  	    <eqp name="usf_jpc_mg_mc"/>
+  	    <eqp name="usf_lvmbav_mg_mc"/>
+	</Bind>
+
+	<!-- Grenadier -->
+	<Bind to="reg4">
+		<eqp name="Breaching Charge"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Flashbang"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Slap Charge Kit"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_gl_rg"/>
+  	    <eqp name="usf_mbav_gl_cb"/>
+  	    <eqp name="usf_avs_gl_mc"/>
+  	    <eqp name="usf_jpc_gl_mc"/>
+  	    <eqp name="usf_lvmbav_gl_mc"/>
+		<eqp name="usf_M320_HEDP"/>
+		<eqp name="usf_M320_HE"/>
+	</Bind>
+
+	<!-- Rifleman -->
+	<Bind to="reg5">
+		<eqp name="usf_Bolt Cutter"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="AT4 Rocket Launcher"/>
+		<eqp name="usf_M72LAW"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+  	    <eqp name="usf_mbav_pack_rg"/>
+  	    <eqp name="usf_mbav_pack_cb"/>
+  	    <eqp name="usf_avs_pack_mc"/>
+  	    <eqp name="usf_jpc_pack_mc"/>
+  	    <eqp name="usf_lvmbav_assault_mc"/>
+	</Bind>
+
+	<!-- Team Leader -->
+	<Bind to="reg6">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="Breaching Charge"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="Breacher Shotgun"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Slap Charge Kit"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="usf_M72LAW"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+  	    <eqp name="usf_mbav_assault_rg"/>
+  	    <eqp name="usf_mbav_assault_cb"/>
+  	    <eqp name="usf_avs_assault_mc"/>
+  	    <eqp name="usf_jpc_assault_mc"/>
+  	    <eqp name="usf_lvmbav_assault_mc"/>
+	</Bind>
+
+	<!-- SAW Gunner-->
+	<Bind to="reg7">
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_mg_rg"/>
+  	    <eqp name="usf_mbav_mg_cb"/>
+  	    <eqp name="usf_avs_mg_mc"/>
+  	    <eqp name="usf_jpc_mg_mc"/>
+  	    <eqp name="usf_lvmbav_mg_mc"/>
+	</Bind>
+
+	<!--Grenadier -->
+	<Bind to="reg8">
+		<eqp name="Breaching Charge"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Flashbang"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Slap Charge Kit"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_gl_rg"/>
+  	    <eqp name="usf_mbav_gl_cb"/>
+  	    <eqp name="usf_avs_gl_mc"/>
+  	    <eqp name="usf_jpc_gl_mc"/>
+  	    <eqp name="usf_lvmbav_gl_mc"/>
+		<eqp name="usf_M320_HEDP"/>
+		<eqp name="usf_M320_HE"/>
+
+	</Bind>
+
+	<!-- Rifleman -->
+	<Bind to="reg9">
+		<eqp name="usf_Bolt Cutter"/>
+	  	<eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="AT4 Rocket Launcher"/>
+		<eqp name="usf_M72LAW"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+      	<eqp name="usf_mbav_pack_rg"/>
+      	<eqp name="usf_mbav_pack_cb"/>
+  	   	<eqp name="usf_avs_pack_mc"/>
+  	   	<eqp name="usf_jpc_pack_mc"/>
+  	   	<eqp name="usf_lvmbav_assault_mc"/>
+
+	</Bind>
+
+	<!-- Rifle Squad -->
+	<!-- Platoon Sergeant -->
+	<Bind to="reg10">
+	   	<eqp name="Smoke Grenade"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Flashbang"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+		<eqp name="Mortar Strike AresRangers"/>
+  	   	<eqp name="usf_mbav_lead_rg"/>
+  	   	<eqp name="usf_mbav_lead_cb"/>
+  	   	<eqp name="usf_avs_lead_mc"/>
+ 	   	<eqp name="usf_jpc_lead_mc"/>
+      	<eqp name="usf_lvmbav_lead_mc"/>
+
+	</Bind>
+
+	<!-- Team Leader -->
+	<Bind to="reg11">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="Breaching Charge"/>
+	   	<eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="Breacher Shotgun"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Slap Charge Kit"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="usf_M72LAW"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+ 	   	<eqp name="usf_mbav_assault_rg"/>
+      	<eqp name="usf_mbav_assault_cb"/>
+  	   	<eqp name="usf_avs_assault_mc"/>
+  	   	<eqp name="usf_jpc_assault_mc"/>
+  	   	<eqp name="usf_lvmbav_assault_mc"/>
+
+	</Bind>
+
+	<!-- SAW Gunner -->
+	<Bind to="reg12">
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_mg_rg"/>
+  	    <eqp name="usf_mbav_mg_cb"/>
+  	    <eqp name="usf_avs_mg_mc"/>
+  	    <eqp name="usf_jpc_mg_mc"/>
+  	    <eqp name="usf_lvmbav_mg_mc"/>
+
+	</Bind>
+
+	<!-- Grenadier -->
+	<Bind to="reg13">
+		<eqp name="Breaching Charge"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Flashbang"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Slap Charge Kit"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_gl_rg"/>
+  	    <eqp name="usf_mbav_gl_cb"/>
+  	    <eqp name="usf_avs_gl_mc"/>
+  	    <eqp name="usf_jpc_gl_mc"/>
+  	    <eqp name="usf_lvmbav_gl_mc"/>
+		<eqp name="usf_M320_HEDP"/>
+		<eqp name="usf_M320_HE"/>
+
+	</Bind>
+
+	<!-- Rifleman -->
+	<Bind to="reg14">
+		<eqp name="usf_Bolt Cutter"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="AT4 Rocket Launcher"/>
+		<eqp name="usf_M72LAW"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+  	    <eqp name="usf_mbav_pack_rg"/>
+  	    <eqp name="usf_mbav_pack_cb"/>
+  	    <eqp name="usf_avs_pack_mc"/>
+  	    <eqp name="usf_jpc_pack_mc"/>
+  	    <eqp name="usf_lvmbav_assault_mc"/>
+
+	</Bind>
+
+	<!-- Team Leader -->
+	<Bind to="reg15">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="Breaching Charge"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="Breacher Shotgun"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Slap Charge Kit"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="usf_M72LAW"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+  	    <eqp name="usf_mbav_assault_rg"/>
+  	    <eqp name="usf_mbav_assault_cb"/>
+  	    <eqp name="usf_avs_assault_mc"/>
+  	    <eqp name="usf_jpc_assault_mc"/>
+  	    <eqp name="usf_lvmbav_assault_mc"/>
+	</Bind>
+
+	<!-- SAW Gunner-->
+	<Bind to="reg16">
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_mg_rg"/>
+  	    <eqp name="usf_mbav_mg_cb"/>
+  	    <eqp name="usf_avs_mg_mc"/>
+  	    <eqp name="usf_jpc_mg_mc"/>
+  	    <eqp name="usf_lvmbav_mg_mc"/>
+	</Bind>
+
+	<!--Grenadier -->
+	<Bind to="reg17">
+		<eqp name="Breaching Charge"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Slap Charge Kit"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_gl_rg"/>
+  	    <eqp name="usf_mbav_gl_cb"/>
+  	    <eqp name="usf_avs_gl_mc"/>
+  	    <eqp name="usf_jpc_gl_mc"/>
+  	    <eqp name="usf_lvmbav_gl_mc"/>
+		<eqp name="usf_M320_HEDP"/>
+		<eqp name="usf_M320_HE"/>
+	</Bind>
+
+	<!-- Rifleman -->
+	<Bind to="reg18">
+		<eqp name="usf_Bolt Cutter"/>		
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="Breacher Shotgun"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="TEC Torch"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Flashbang"/>
+		<eqp name="Flashbang Kit"/>
+		<eqp name="AT4 Rocket Launcher"/>
+		<eqp name="usf_M72LAW"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+  	    <eqp name="usf_mbav_pack_rg"/>
+  	    <eqp name="usf_mbav_pack_cb"/>
+  	    <eqp name="usf_avs_pack_mc"/>
+  	    <eqp name="usf_jpc_pack_mc"/>
+  	    <eqp name="usf_lvmbav_assault_mc"/>
+	</Bind>
+
+	<!--Weapons Squad -->
+
+	<!-- Platoon Gunner-->
+	<Bind to="reg19">
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_mg_rg"/>
+  	    <eqp name="usf_mbav_mg_cb"/>
+  	    <eqp name="usf_avs_mg_mc"/>
+  	    <eqp name="usf_jpc_mg_mc"/>
+  	    <eqp name="usf_lvmbav_mg_mc"/>
+
+	</Bind>
+
+	<!-- Platoon Gunner-->
+	<Bind to="reg20">
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_mg_rg"/>
+  	    <eqp name="usf_mbav_mg_cb"/>
+  	    <eqp name="usf_avs_mg_mc"/>
+  	    <eqp name="usf_jpc_mg_mc"/>
+  	    <eqp name="usf_lvmbav_mg_mc"/>
+
+	</Bind>
+
+	<!-- Goose Gunner-->
+	<Bind to="reg21">
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="usf_Carl_Gustaf"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_pack_rg"/>
+  	    <eqp name="usf_mbav_pack_cb"/>
+  	    <eqp name="usf_avs_pack_mc"/>
+  	    <eqp name="usf_jpc_pack_mc"/>
+  	    <eqp name="usf_lvmbav_assault_mc"/>
+	</Bind>
+
+	<!-- Goose Gunner -->
+	<Bind to="reg22">
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="usf_Carl_Gustaf"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31_2"/>
+  	    <eqp name="usf_mbav_pack_rg"/>
+  	    <eqp name="usf_mbav_pack_cb"/>
+  	    <eqp name="usf_avs_pack_mc"/>
+  	    <eqp name="usf_jpc_pack_mc"/>
+  	    <eqp name="usf_lvmbav_assault_mc"/>
+	</Bind>
+
+	<!-- TACP -->
+
+	<Bind to="jtac1">
+	    <eqp name="Airstrike A10 AresRangers"/>
+		<eqp name="Airstrike F18 AresRangers"/>
+		<eqp name="Smoke Grenade"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+  	    <eqp name="usf_mbav_lead_cb"/>
+  	    <eqp name="usf_avs_lead_mc"/>
+  	    <eqp name="usf_jpc_lead_mc"/>
+	</Bind>
+
+	<Bind to="jtac2">
+	    <eqp name="Airstrike A10 AresRangers"/>
+		<eqp name="Airstrike F18 AresRangers"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="usf_pvs14"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+  	    <eqp name="usf_mbav_lead_cb"/>
+  	    <eqp name="usf_avs_lead_mc"/>
+  	    <eqp name="usf_jpc_lead_mc"/>
+	</Bind>
+
+	  <Bind eqp="Lockpick_usf">
+	    <to name="isa1"/>
+	    <to name="isa2"/>
+	  </Bind>
+</Equipment>

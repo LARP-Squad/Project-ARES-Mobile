@@ -1,0 +1,10 @@
+@usf_rank_01=Proficiency 1
+@usf_rank_02=Proficiency 2
+@usf_rank_03=Proficiency 3
+@usf_rank_04=Proficiency 4
+@usf_rank_05=Proficiency 5
+@usf_rank_06=Proficiency 6
+@usf_rank_07=Proficiency 7
+@usf_rank_08=Proficiency 8
+@usf_rank_09=Proficiency 9
+@usf_rank_10=Proficiency 10

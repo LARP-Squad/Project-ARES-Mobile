@@ -1,0 +1,215 @@
+<Equipment>
+
+<!--Multicam-->
+
+	<!--Leader/TACP-->
+	<Armor name="usf_lvmbav_lead_mc" inventoryBinding="Armor" unlockCost="0"
+			discountedBy="usf_strandhogg_lead_mc, usf_strandhogg_assault_mc, usf_strandhogg_gl_mc, usf_strandhogg_mg_mc, usf_strandhogg_pack_mc, usf_strandhogg_commander_mc, usf_lvmbav_assault_mc, usf_lvmbav_gl_mc, usf_lvmbav_mg_mc, usf_lvmbav_lead_cb, usf_lvmbav_assault_cb, usf_lvmbav_gl_cb, usf_lvmbav_mg_cb"
+			tooltip="@vest_lvmbav_mc_name"
+		    description="@vest_lvmbav_mc_desc"
+			img="data/models/equipment/usf_lvmbav_3_mc_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_lvmbav.khm" diffuseTex="data/models/humans/attachments/usf_vest_lvmbav_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_panel_front.khm" diffuseTex="data/models/humans/attachments/usf_vest_chestrig_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-152.khm" attachSlot="vest_left" diffuseTex="data/models/humans/attachments/usf_vest_prc-152_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chest_kdu.khm" diffuseTex="data/models/humans/attachments/usf_chest_kdu.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_lanyard.khm" diffuseTex="data/models/humans/vests/jsoc_belt_lanyard_cb.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+	<!--Rifleman/Assaulter-->
+	<Armor name="usf_lvmbav_assault_mc" inventoryBinding="Armor" unlockCost="4"
+			discountedBy="usf_strandhogg_assault_mc, usf_strandhogg_assault_mc, usf_strandhogg_gl_mc, usf_strandhogg_mg_mc, usf_strandhogg_pack_mc, usf_strandhogg_commander_mc, usf_lvmbav_lead_mc, usf_lvmbav_gl_mc, usf_lvmbav_mg_mc, usf_lvmbav_lead_cb, usf_lvmbav_assault_cb, usf_lvmbav_gl_cb, usf_lvmbav_mg_cb"
+			tooltip="@vest_lvmbav_mc_name"
+		    description="@vest_lvmbav_mc_desc"
+			img="data/models/equipment/usf_lvmbav_3_mc_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_lvmbav_skel.khm" diffuseTex="data/models/humans/attachments/usf_vest_lvmbav_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_panel_front.khm" diffuseTex="data/models/humans/attachments/usf_vest_chestrig_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_battle.khm" diffuseTex="data/models/humans/vests/jsoc_belt_battle_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_lanyard.khm" diffuseTex="data/models/humans/vests/jsoc_belt_lanyard_cb.dds"/>	
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+	<!--Grenadier-->
+	<Armor name="usf_lvmbav_gl_mc" inventoryBinding="Armor" unlockCost="4"
+				discountedBy="usf_strandhogg_assault_mc, usf_strandhogg_assault_mc, usf_strandhogg_gl_mc, usf_strandhogg_mg_mc, usf_strandhogg_pack_mc, usf_strandhogg_commander_mc, usf_lvmbav_assault_mc, usf_lvmbav_lead_mc, usf_lvmbav_mg_mc, usf_lvmbav_lead_cb, usf_lvmbav_assault_cb, usf_lvmbav_gl_cb, usf_lvmbav_mg_cb"
+				tooltip="@vest_lvmbav_mc_name"
+				description="@vest_lvmbav_mc_desc"
+				img="data/models/equipment/usf_lvmbav_3_mc_ui.dds"
+				img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_lvmbav_skel.khm" diffuseTex="data/models/humans/attachments/usf_vest_lvmbav_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_panel_front.khm" diffuseTex="data/models/humans/attachments/usf_vest_chestrig_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_40mm.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_belt_40mm_mc.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+	<!--Automatic Rifleman/Machinegunner-->
+	<Armor name="usf_lvmbav_mg_mc" inventoryBinding="Armor" unlockCost="4"
+			discountedBy="usf_strandhogg_lead_mc, usf_strandhogg_assault_mc, usf_strandhogg_gl_mc, usf_strandhogg_mg_mc, usf_strandhogg_pack_mc, usf_strandhogg_commander_mc, usf_lvmbav_assault_mc, usf_lvmbav_gl_mc, usf_lvmbav_lead_mc, usf_lvmbav_lead_cb, usf_lvmbav_assault_cb, usf_lvmbav_gl_cb, usf_lvmbav_mg_cb"
+			tooltip="@vest_lvmbav_mc_name"
+		    description="@vest_lvmbav_mc_desc"
+			img="data/models/equipment/usf_lvmbav_3_mc_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_lvmbav_skel.khm" diffuseTex="data/models/humans/attachments/usf_vest_lvmbav_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-148.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-148_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouch_ammo.khm" diffuseTex="data/models/humans/attachments/usf_vest_pouch_ammo.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouch_left.khm" diffuseTex="data/models/humans/attachments/usf_vest_pouch_left.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouch_right.khm" attachSlot="vest_right" diffuseTex="data/models/humans/attachments/usf_vest_pouch_right_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_lanyard.khm" diffuseTex="data/models/humans/vests/jsoc_belt_lanyard_cb.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+
+<!--Coyote Brown-->
+
+	<!--Leader/TACP-->
+	<Armor name="usf_lvmbav_lead_cb" inventoryBinding="Armor" unlockCost="4"
+			discountedBy="usf_strandhogg_lead_mc, usf_strandhogg_assault_mc, usf_strandhogg_gl_mc, usf_strandhogg_mg_mc, usf_strandhogg_pack_mc, usf_strandhogg_commander_mc, usf_lvmbav_assault_mc, usf_lvmbav_gl_mc, usf_lvmbav_mg_mc, usf_lvmbav_lead_mc, usf_lvmbav_assault_cb, usf_lvmbav_gl_cb, usf_lvmbav_mg_cb"
+			tooltip="@vest_lvmbav_cb_name"
+		    description="@vest_lvmbav_cb_desc"
+			img="data/models/equipment/usf_lvmbav_3_cb_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_lvmbav.khm" diffuseTex="data/models/humans/attachments/usf_vest_lvmbav_cb.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_panel_front.khm" diffuseTex="data/models/humans/attachments/usf_vest_chestrig_cb.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" attachSlot="vest_left" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_prc-vest_152.khm" attachSlot="vest_left" diffuseTex="data/models/humans/attachments/usf_vest_prc-152_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_lanyard.khm" diffuseTex="data/models/humans/vests/jsoc_belt_lanyard_cb.dds"/>	
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+	<!--Rifleman/Assaulter-->
+	<Armor name="usf_lvmbav_assault_cb" inventoryBinding="Armor" unlockCost="4"
+			discountedBy="usf_strandhogg_lead_mc, usf_strandhogg_assault_mc, usf_strandhogg_gl_mc, usf_strandhogg_mg_mc, usf_strandhogg_pack_mc, usf_strandhogg_commander_mc, usf_lvmbav_assault_mc, usf_lvmbav_gl_mc, usf_lvmbav_mg_mc, usf_lvmbav_lead_cb, usf_lvmbav_lead_mc, usf_lvmbav_gl_cb, usf_lvmbav_mg_cb"
+			tooltip="@vest_lvmbav_cb_name"
+		    description="@vest_lvmbav_cb_desc"
+			img="data/models/equipment/usf_lvmbav_3_cb_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_lvmbav_skel.khm" diffuseTex="data/models/humans/attachments/usf_vest_lvmbav_cb.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_panel_front.khm" diffuseTex="data/models/humans/attachments/usf_vest_chestrig_cb.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" attachSlot="vest_left" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_battle.khm" diffuseTex="data/models/humans/vests/jsoc_belt_battle_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_lanyard.khm" diffuseTex="data/models/humans/vests/jsoc_belt_lanyard_cb.dds"/>	
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+	<!--Grenadier-->
+	<Armor name="usf_lvmbav_gl_cb" inventoryBinding="Armor" unlockCost="4"
+				discountedBy="usf_strandhogg_lead_mc, usf_strandhogg_assault_mc, usf_strandhogg_gl_mc, usf_strandhogg_mg_mc, usf_strandhogg_pack_mc, usf_strandhogg_commander_mc, usf_lvmbav_assault_mc, usf_lvmbav_gl_mc, usf_lvmbav_mg_mc, usf_lvmbav_lead_cb, usf_lvmbav_assault_cb, usf_lvmbav_lead_mc, usf_lvmbav_mg_cb"
+				tooltip="@vest_lvmbav_cb_name"
+				description="@vest_lvmbav_cb_desc"
+				img="data/models/equipment/usf_lvmbav_3_cb_ui.dds"
+				img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_lvmbav_skel.khm" diffuseTex="data/models/humans/attachments/usf_vest_lvmbav_cb.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_panel_front.khm" diffuseTex="data/models/humans/attachments/usf_vest_chestrig_cb.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" attachSlot="vest_left" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_40mm.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_belt_40mm_mc.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+	<!--Automatic Rifleman/Machinegunner-->
+	<Armor name="usf_lvmbav_mg_cb" inventoryBinding="Armor" unlockCost="4"
+			discountedBy="usf_strandhogg_lead_mc, usf_strandhogg_assault_mc, usf_strandhogg_gl_mc, usf_strandhogg_mg_mc, usf_strandhogg_pack_mc, usf_strandhogg_commander_mc, usf_lvmbav_assault_mc, usf_lvmbav_gl_mc, usf_lvmbav_mg_mc, usf_lvmbav_lead_cb, usf_lvmbav_assault_cb, usf_lvmbav_gl_cb, usf_lvmbav_lead_mc"
+			tooltip="@vest_lvmbav_cb_name"
+		    description="@vest_lvmbav_cb_desc"
+			img="data/models/equipment/usf_lvmbav_3_cb_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-4" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_lvmbav_skel.khm" diffuseTex="data/models/humans/attachments/usf_vest_lvmbav_cb.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_panel_front.khm" diffuseTex="data/models/humans/attachments/usf_vest_chestrig_cb.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-148.khm" attachSlot="vest_left" diffuseTex="data/models/humans/attachments/usf_vest_mbav_cb.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouch_ammo.khm" diffuseTex="data/models/humans/attachments/usf_vest_pouch_ammo.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouch_left.khm" diffuseTex="data/models/humans/attachments/usf_vest_pouch_left.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouch_right.khm" diffuseTex="data/models/humans/attachments/usf_vest_pouch_right_cb.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_lanyard.khm" diffuseTex="data/models/humans/vests/jsoc_belt_lanyard_cb.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="50"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="50"/>
+		</Params>
+	</Armor>
+
+
+</Equipment>

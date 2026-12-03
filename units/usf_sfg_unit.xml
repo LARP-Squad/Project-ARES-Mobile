@@ -1,0 +1,191 @@
+<Units>
+	<!--
+        'name' uniquely identifies this unit throughout the xml files (like in humans.xml)
+        'nameUI' is the localized version that shows up in the game's UI, therefore it's not unique
+		'@#squadnamebabyseals' refers to the pool of random names assigned to a new BabySeals squad,
+	defined in data/localization/seals_squadname_pool.txt
+		'supply' is how much a single trooper from that class will count in total supply allowed for a map.
+	One slot = 100 supply
+    -->
+	<Unit
+		name="SFCommandos"
+		nameUI="@usf_sfg_name"
+		description="@usf_sfg_desc"
+		flagTex="data/textures/sfg_squad_bg.dds"
+		flagColor="516a62"
+		rndNameEntry="@#squadnamesf"
+		movie="data/movies/usf_sfg_unlock.ogv"
+		incapacitationChance="80"
+		incapacitationChanceCrit="25"
+		voicePack="commander_eng"
+		unlockedBy="10 missions"
+	>
+
+		<Classes>
+			<!--
+				'name' links to a human defined in seals_humans.xml
+				'nameUI' is the localized version that shows up in the game's UI, therefore it's not unique
+			-->
+			<Class name="sfg1" nameUI="@usf_sfg_gb_dc_class_name" description="@usf_sfg_gb_dc_class"
+				numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_platoonleader.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="sfg2" nameUI="@usf_sfg_gb_os_class_name" description="@usf_sfg_gb_os_class"
+				numSlots="1" supply="100" iconTex="data/textures/gui/deploy/class_icon_marksman.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="sfg3" nameUI="@usf_sfg_gb_ws_class_name" description="@usf_sfg_gb_ws_class"
+				numSlots="1" supply="100" iconTex="data/textures/gui/deploy/class_icon_support.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="sfg4" nameUI="@usf_sfg_gb_ac_class_name" description="@usf_sfg_gb_ac_class"
+				numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_platoonsgt.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="sfg5" nameUI="@usf_sfg_gb_os_class_name" description="@usf_sfg_gb_os_class"
+				numSlots="1" supply="100" iconTex="data/textures/gui/deploy/class_icon_marksman.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="sfg6" nameUI="@usf_sfg_gb_ws_class_name" description="@usf_sfg_gb_ws_class"
+				numSlots="1" supply="100" iconTex="data/textures/gui/deploy/class_icon_support.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+
+			<Class name="com1" nameUI="@usf_sfg_com_tl_class_name"
+				description="@usf_sfg_com_tl_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_platoonleader.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="com2" nameUI="@usf_sfg_com_ar_class_name"
+				description="@usf_sfg_com_ar_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_automatic.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="com3" nameUI="@usf_sfg_com_gr_class_name"
+				description="@usf_sfg_com_gr_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_grenadier.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="com4" nameUI="@usf_sfg_com_as_class_name"
+				description="@usf_sfg_com_as_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_riflemanassaulter.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="com5" nameUI="@usf_sfg_com_el_class_name"
+				description="@usf_sfg_com_el_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_teamleader.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="com6" nameUI="@usf_sfg_com_ar_class_name"
+				description="@usf_sfg_com_ar_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_automatic.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="com7" nameUI="@usf_sfg_com_gr_class_name"
+				description="@usf_sfg_com_gr_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_grenadier.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="com8" nameUI="@usf_sfg_com_as_class_name"
+				description="@usf_sfg_com_as_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_riflemanassaulter.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="com9" nameUI="@usf_sfg_com_el_class_name"
+				description="@usf_sfg_com_el_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_teamleader.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="com10" nameUI="@usf_sfg_com_ar_class_name"
+				description="@usf_sfg_com_ar_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_automatic.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="com11" nameUI="@usf_sfg_com_gr_class_name"
+				description="@usf_sfg_com_gr_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_grenadier.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+			<Class name="com12" nameUI="@usf_sfg_com_as_class_name"
+				description="@usf_sfg_com_as_class" numSlots="1" supply="100"
+				iconTex="data/textures/gui/deploy/class_icon_riflemanassaulter.dds"
+				upgrades="usf_bh_empty, usf_bh_empty, usf_bh_empty, usf_bh_empty" maxUpgradeable="0"/>
+
+		</Classes>
+
+		<TrooperRanks>
+			<Rank name="@usf_rank_01" xpNeeded="0"
+				badgeTex="data/textures/gui/customization/usf_rank_01.dds" />
+			<Rank name="@usf_rank_02" xpNeeded="700"
+				badgeTex="data/textures/gui/customization/usf_rank_02.dds" />
+			<Rank name="@usf_rank_02" xpNeeded="2300"
+				badgeTex="data/textures/gui/customization/usf_rank_03.dds" />
+			<Rank name="@usf_rank_04" xpNeeded="5600"
+				badgeTex="data/textures/gui/customization/usf_rank_04.dds" />
+			<Rank name="@usf_rank_05" xpNeeded="11800"
+				badgeTex="data/textures/gui/customization/usf_rank_05.dds" />
+			<Rank name="@usf_rank_06" xpNeeded="22400"
+				badgeTex="data/textures/gui/customization/usf_rank_06.dds" />
+			<Rank name="@usf_rank_07" xpNeeded="38400"
+				badgeTex="data/textures/gui/customization/usf_rank_07.dds" />
+			<Rank name="@usf_rank_08" xpNeeded="60200"
+				badgeTex="data/textures/gui/customization/usf_rank_08.dds" />
+			<Rank name="@usf_rank_09" xpNeeded="86400"
+				badgeTex="data/textures/gui/customization/usf_rank_09.dds" />
+			<Rank name="@usf_rank_10" xpNeeded="126400"
+				badgeTex="data/textures/gui/customization/usf_rank_10.dds" />
+		</TrooperRanks>
+
+		<Ranks>
+			<Rank xpNeeded="0" badgeTex="" />
+			<Rank xpNeeded="4000" badgeTex="" />
+			<Rank xpNeeded="9000" badgeTex="" />
+			<Rank xpNeeded="14980" badgeTex="" />
+			<Rank xpNeeded="21920" badgeTex="" />
+			<Rank xpNeeded="29800" badgeTex="" />
+			<Rank xpNeeded="38600" badgeTex="" />
+			<Rank xpNeeded="48310" badgeTex="" />
+			<Rank xpNeeded="58900" badgeTex="" />
+			<Rank xpNeeded="70360" badgeTex="" />
+			<Rank xpNeeded="82680" badgeTex="" />
+			<Rank xpNeeded="95820" badgeTex="" />
+			<Rank xpNeeded="109790" badgeTex="" />
+			<Rank xpNeeded="124550" badgeTex="" />
+			<Rank xpNeeded="140100" badgeTex="" />
+			<Rank xpNeeded="156420" badgeTex="" />
+		</Ranks>
+
+		<Doctrine doctrinePointsPerSquadLevel="2">
+
+			<!--Cross-unit-->
+			<Node name="usf_sfg_small_unit_tactics" />
+			<Node name="usf_sfg_brothers_in_arms" />
+			<Node name="usf_sfg_persuasion" />
+			<Node name="usf_sfg_field_craft" />
+			<Node name="usf_sfg_weapons_reload_training" />
+			<Node name="usf_sfg_conflict_resolution" />
+
+			<!--Advisors-->
+			<Node name="usf_sfg_assault_saws">
+				<Node name="usf_sfg_improved_suppression" />
+			</Node>
+			<Node name="usf_sfg_m320_mastery" />
+			<Node name="usf_sfg_assault_marksmens">
+				<Node name="usf_sfg_sniper_course" />
+			</Node>
+			<Node name="usf_sfg_huminit_network" />
+
+			<!--Commandos-->
+			<Node name="usf_sfg_handguns_training">
+				<Node name="usf_sfg_failure_to_stop" />
+				<Node name="usf_sfg_double_tap" />
+			</Node>
+			<Node name="usf_sfg_combat_stance">
+				<Node name="usf_sfg_western_family">
+					<Node name="usf_sfg_close_quarters_precision">
+						<Node name="usf_sfg_close_quarters_speed" />
+					</Node>
+				</Node>
+				<Node name="usf_sfg_eastern_weapons">
+					<Node name="usf_sfg_controlled_shooting">
+						<Node name="usf_sfg_our_land_their_blood" />
+					</Node>
+				</Node>
+			</Node>
+			<Node name="usf_sfg_inspired_leadership" />
+			<Node name="usf_sfg_shoulder_munitions_training">
+				<Node name="usf_sfg_rpg_precision" />
+			</Node>
+			<Node name="usf_sfg_grenadier_training" />
+			<Node name="usf_sfg_medium_shooting_drills">
+				<Node name="usf_sfg_long_distance_shooting_drills" />
+			</Node>
+		</Doctrine>
+
+	</Unit>
+</Units>

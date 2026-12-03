@@ -1,0 +1,103 @@
+<Sounds>
+
+	<Sound ID="GlowStick_Use_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/equipment/GlowStick_Use_jsoc.wav"/>
+	</Sound>
+
+	<Sound ID="jsoc_zipper" channel="game" preload="false">
+		<Path name="data/sounds/sfx/equipment/jsoc_zipper.wav"/>
+	</Sound>
+
+	<Sound ID="jsoc_cloth_rub" channel="game" preload="false">
+		<Path name="data/sounds/sfx/equipment/jsoc_cloth_rub.wav"/>
+	</Sound>
+
+	<Sound ID="jsoc_conc_expl" Path="data/sounds/sfx/explosions/jsoc_conc_expl.wav" channel="game" preload="true"/>
+
+	<Sound ID="jsoc_9bang_start" Path="data/sounds/sfx/equipment/bang_expl_usf_01.wav" channel="game" preload="true"/>
+
+	<Sound ID="jsoc_9bang_expl" Path="data/sounds/sfx/explosions/jsoc_9bang_expl.wav" channel="game" preload="true"/>
+
+
+	<!-- Ear raping explosion -->
+
+	<Sound ID="earRaping_expl_usf" channel="game" preload="true">
+		<Path name="data/sounds/sfx/equipment/bang_expl_usf_02.wav"/>
+		<Path name="data/sounds/sfx/equipment/bang_expl_usf_03.wav"/>
+	</Sound>
+
+
+	<Sound ID="jsoc_flash_use" channel="game" preload="true">
+		<Path name="data/sounds/sfx/equipment/jsoc_flash_use.wav"/>
+	</Sound>
+
+	<!-- .45 ACP -->
+    <Sound ID="jsoc_45_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/jsoc_45_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_45_02.wav"/>
+	</Sound>
+
+<Sound ID="jsoc_m4_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_fire_03.wav"/>
+	</Sound>
+
+<Sound ID="jsoc_m4_sup_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_sup_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_sup_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_m4_sup_03.wav"/>
+	</Sound>
+
+	<Sound ID="jsoc_sr25_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/jsoc_sr25_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_sr25_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_sr25_fire_03.wav"/>
+	</Sound>
+
+<Sound ID="jsoc_ultimax_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/jsoc_ultimax_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_ultimax_fire_02.wav"/>
+	</Sound>
+
+<Sound ID="jsoc_300blk_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/jsoc_300blk_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_300blk_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_300blk_fire_03.wav"/>
+	</Sound>
+
+<Sound ID="jsoc_hk416_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_hk416_sbr_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_hk416_sbr_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_hk416_sbr_fire_03.wav"/>
+	</Sound>
+
+<Sound ID="usf_416_recce_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_416_recce_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_416_recce_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_416_recce_fire_03.wav"/>
+	</Sound>
+
+	<Sound ID="jsoc_csaw_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/jsoc_csaw_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_csaw_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_csaw_fire_03.wav"/>
+	</Sound>
+
+<Sound ID="jsoc_mp5k_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/jsoc_mp5k_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_mp5k_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/jsoc_mp5k_fire_03.wav"/>
+	</Sound>
+	
+<Sound ID="usf_mp7_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/usf_mp7_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mp7_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/usf_mp7_fire_03.wav"/>
+	</Sound>	
+	
+<Sound ID="jsoc_mp5k_rel" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/jsoc_mp5k_rel.wav"/>
+	</Sound>
+
+</Sounds>

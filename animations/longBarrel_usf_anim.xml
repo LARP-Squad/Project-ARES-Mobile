@@ -1,0 +1,36 @@
+<Animations>
+
+	<Animation name="longBarrel_aim" loop="false">
+		<File name="data/animations/longBarrel/i_longgun_aim.khm"/>
+		<IK type="gunTwoHanded" elbowHeightAdjust="-0.12" />
+	</Animation>
+
+	<Animation name="longBarrel_walk" speedSyncWithUnit="2.5" loop="true">
+		<File name="data/animations/longBarrel/i_longgun_walk.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+		<IK type="gunTwoHanded" elbowHeightAdjust="-0.12" />
+	</Animation>
+	
+	<Animation name="longBarrel_walk_L" speedSyncWithUnit="2.5" loop="true">
+		<File name="data/animations/longBarrel/i_longgun_walk_L.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+		<IK type="gunTwoHanded" elbowHeightAdjust="-0.12" />
+	</Animation>
+
+	<Animation name="longBarrel_walk_R" speedSyncWithUnit="2.5" loop="true">
+		<File name="data/animations/longBarrel/i_longgun_walk_R.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+		<IK type="gunTwoHanded" elbowHeightAdjust="-0.12" />
+	</Animation>
+
+	<Animation name="longBarrel_idle_raise" speed="-1.0f">
+		<File name="data/animations/longBarrel/i_rifle_idle_raise.khm"/>
+		<IK type="gunTwoHanded" elbowHeightAdjust="-0.12" />
+	</Animation>
+	
+	<Animation name="longBarrel_reload" speed="-1.0f">
+		<File name="data/animations/longBarrel/i_approachfire_reload.khm"/>
+	</Animation>
+
+</Animations>
+

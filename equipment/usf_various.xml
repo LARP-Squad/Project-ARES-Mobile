@@ -1,0 +1,872 @@
+<Equipment>
+	<LockpickMachine name="usf_Lockpick Machine" inventoryBinding="UtilityPouch" unlockCost="0"
+			tooltip="@utility_pouch_lockpick_machine_name"
+			description="@usf_cag_lockpic_machine"
+			img="data/models/equipment/lockpick_machine_ui.dds"
+			movie="data/movies/lockpick_machine.ogv"
+
+			animationSet="generic_device"
+			soundUse="lockpick_mach_use"
+			crouchOnUse="true"
+		>
+		<ConcealmentModifier add="-1" />
+		<ModifiableParams
+			efficiencyPercent="300"
+			changeInTime="500"
+			changeOutTime="600"
+			audibleSoundRadius="2.0"
+		/>
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="0"/>
+	</LockpickMachine>
+
+	<Bind eqp="usf_mirror">
+		<to name="door_glass"/>
+		<to name="door_glass_metal"/>
+		<to name="door_glass_narrow"/>
+		<to name="door_glass_sliding_01"/>
+		<to name="door_glass"/>
+	</Bind>
+	<SpyCamera name="usf_mirror" inventoryBinding="SupportGear1" unlockCost="3"
+			tooltip="@usf_mirror_name"
+			description="@usf_mirror_desc"
+			img="data/models/equipment/usf_mirror_wand_ui.dds"
+
+			animationSet="generic_device"
+			crouchOnUse="true"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-5" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1" />
+		<ModifiableParams
+			fovDegrees="45"
+			fovRadiusMeters="0"
+			changeInTime="500"
+			changeOutTime="600"
+			audibleSoundRadius="1.5"
+		/>
+	</SpyCamera>
+
+	<Bind eqp="usf_power_saw">
+		<to name="fence_metal_01"/>
+		<to name="fence_metal_corner_01"/>
+		<to name="fence_chainlink_01"/>
+		<to name="fence_chainlink_03"/>
+		<to name="window_single_metal_bars"/>
+		<to name="generator_small_01"/>
+
+		<to name="door_grate_01_locked"/>
+		<to name="door_metal_sheet_locked"/>
+		<to name="door_grate_02_locked"/>
+		<to name="gate_metal_sheet_locked"/>
+
+		<to name="bars_frame_metal_stone_slab"/>
+
+		<to name="trigger_lever_invisible_objective"/>
+		<to name="trigger_lever_invisible"/>
+		<to name="fusebox_small"/>
+
+		<to name="destroyable_tripod"/>
+		<to name="destroyable_grinch"/>
+
+		<to name="destroyable_rocket"/>
+		<to name="destroyable_rocket_duo"/>
+		<to name="destroyable_mortarsmall"/>
+	</Bind>
+
+	<TECTorch name="usf_power_saw" inventoryBinding="SupportGear1" unlockCost="5"
+		tooltip="@usf_utility_saw_name"
+		description="@usf_utility_saw_desc"
+		img="data/models/equipment/usf_power_saw_ui.dds"
+
+		quantity="6"
+
+		animationSet="usf_saw"
+		crouchOnUse="false"
+
+		soundUse="usf_saw_use"
+
+		>
+
+		<RenderObject3D model="data/models/equipment/usf_power_saw.khm" attachSlot="prop_back_rpg" skipGOSSAO="true" diffuseTex="data/models/equipment/usf_power_saw.dds">
+			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+
+
+		<ConcealmentModifier add="-8" />
+		<ModifiableParams
+			changeInTime="1456"
+			changeOutTime="1808"
+			efficiencyPercent="70"
+			audibleSoundRadius="12.0"
+		/>
+		<MobilityModifiers moveSpeedModifierPercent="-21" turnSpeedModifierPercent="-22"/>
+	</TECTorch>
+
+	<Lockpick name="Lockpick_usf" inventoryBinding="SupportGear2"
+			tooltip="@support_gear_lockpic_name"
+			description="@lockpick_usf"
+			img="data/models/equipment/lockpick_ui.dds"
+
+			animationSet="generic_device"
+			soundUse="lockpick_use"
+			crouchOnUse="true"
+		>
+		<!-- the efficiency percent is multiplied by the door's lockpick time to get the final lockpicking time -->
+		<ModifiableParams
+			efficiencyPercent="100"
+			changeInTime="500"
+			changeOutTime="600"
+			audibleSoundRadius="1.5"
+		/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+	</Lockpick>
+
+	<BoltCutter name="usf_Bolt Cutter" inventoryBinding="SupportGear1" unlockCost="1"
+			tooltip="@utility_bolt_cutter_name"
+			description="@bolt_cutter_usf_desc"
+			img="data/models/equipment/bolt_cutter_ui.dds"
+			movie="data/movies/bolt_cutter.ogv"
+			soundUse="bolt_cut"
+			animationSet="bolt_cutter"
+			sortId="255"
+		>
+
+		<RenderObject3D model="data/models/equipment/bolt_cutter.khm" attachSlot="prop_back_rpg" skipGOSSAO="true" diffuseTex="data/models/equipment/usf_bolt_cutter.dds">
+			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+		<MobilityModifiers moveSpeedModifierPercent="-5" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-3" />
+		<ModifiableParams
+			changeInTime="2000"
+			changeOutTime="1800"
+			efficiencyPercent="100"
+			audibleSoundRadius="4.5"
+			cutTime="1800"
+		/>
+	</BoltCutter>
+
+	<!-- Lockpick Machine -->
+
+	<LockpickMachine name="Snap Gun" inventoryBinding="UtilityPouch" unlockCost="6"
+			tooltip="Snap Gun"
+			description="A snap gun, also known as lock pick gun
+is a tool that can be used to open a mechanical pin tumbler lock without using the key"
+			img="data/models/equipment/lockpick_machine_ui.dds"
+			movie="data/movies/lockpick_machine.ogv"
+
+			animationSet="generic_device"
+			soundUse="snapgun_use"
+			crouchOnUse="true"
+		>
+		<ConcealmentModifier add="-1" />
+		<ModifiableParams
+			efficiencyPercent="300"
+			changeInTime="500"
+			changeOutTime="600"
+			audibleSoundRadius="2.0"
+		/>
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="0"/>
+	</LockpickMachine>
+
+
+
+
+	<!-- Carl Gustaf -->
+
+	<Bind eqp="usf_Carl_Gustaf">
+
+		<to name="338_SniperRifle"/> <!-- doesn't do anything, needed to avoid errors -->
+
+		<to name="IronSights"/>
+
+	</Bind>
+	<Firearm name="usf_Carl_Gustaf" inventoryBinding="SupportGear1" category="rpg" unlockCost="0"
+			tooltip="@usf_firearm_carlgustaf_name"
+			description="@usf_firearm_carlgustaf_desc"
+			img="data/models/weapons/usf_gustaf_ui.dds"
+			animationSet="rifle"
+			movie="data/movies/usf_rpg_keep.ogv"
+		>
+
+		<RenderObject3D model="data/models/weapons/usf_carl_gustaf.khm" attachSlot="prop_back_rpg" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_carl_gustaf.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_dmr10.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_dmr10.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-25" turnSpeedModifierPercent="-20"/>
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="3"
+			closedBolt="0"
+
+			projectilesPerMagazine="3"
+
+			cyclicReload="0"
+			reloadTime="2400"
+			reloadEmptyTime="2400"
+			changeInTime="2400"
+			changeOutTime="2400"
+			readyTime="800"
+			guardTime="400"
+
+			accuracyStart="0"
+			accuracyEnd="0"
+			accuracyStartDist="0"
+			accuracyEndDist="0"
+		/>
+
+		<Params
+			caliberInfoText="84mm HEDP"
+			operationInfoText="@firearm_operation_singleshot_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity=""
+			ai_rangeMin="12.0"
+			ai_rangeOptimal="20.0"
+			ai_rangeMax="400.0"
+			ai_stopWhenShooting="true"
+			hasLaser="false"
+		/>
+
+		<AttackTypes>
+		</AttackTypes>
+
+		<AttackTypesProjectile>
+			<AttackType name="usf_Recoilless_Rifle_QuickAimClose" rangeMeters="14"/>
+			<AttackType name="usf_Recoilless_Rifle_Aim" rangeMeters="25"/>
+			<AttackType name="usf_Recoilless_Rifle_AimLong" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge">
+			<Flare particles="RpgLaunch_01" />
+		</MuzzleFlash>
+
+		<Projectile
+			bodyTemplate="Rpg26RocketBody"
+			trailParticles="RpgTrail2"
+			lightTemplate="Rocket Red"
+
+			soundExplosion="rpg_expl"
+			soundVoiceOnLaunch="vox_trpr_01_gear_flash"
+			soundOnSpawn="usf_carlgustav_fire"
+			soundFollow="usf_carlgustav_fire"
+
+			ai_aimForCover="false"
+			ai_launchBlastRadius="3.0"
+
+			minVelocity="50.0"
+			maxVelocity="100.0"
+			acceleration="50.0"
+			mass="0.0"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			roundsPerSecond="0.25"
+			accuracyPercent="90"
+			physicsDetonationForce="100"
+			audibleLaunchSoundRadius="100"
+			audibleDetonationSoundRadius="100"
+			>
+
+			<FX
+				particles="LargeBombExplosion"
+				entity1="ExplosionLight"
+				entity2="Explosion Scorch Mark"
+				entity3="FX_dust_large"
+				anim2D="">
+			</FX>
+`
+			<EffectRange radiusMeters="3">
+				<DamageEffect chancePercent="100" damage="1100" damageType="2" armorPenetration="400"/>
+				<SuppressEffect amount="50"/>
+				<SmokeEffect durationMSec="1900" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="5.5">
+				<StunEffect chancePercent="50" innerRangeTimeMSec="1000" outerRangeTimeMSec="400"/>
+				<DamageEffect chancePercent="50" damage="35" damageType="1"/>
+				<ScatterEffect chancePercent="100"/>
+				<SuppressEffect amount="40"/>
+			</EffectRange>
+		</Projectile>
+
+		<Sounds> <!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+		</Sounds>
+	</Firearm>
+
+
+<!--- M72 LAW --->
+
+	<Bind eqp="usf_M72LAW">
+
+		<to name="338_SniperRifle"/>
+
+		<to name="IronSights"/>
+	</Bind>
+	<Firearm name="usf_M72LAW" inventoryBinding="SupportGear1" category="rpg" unlockCost="4"
+			tooltip="@usf_firearm_m72_name"
+			description="@usf_firearm_m72_desc"
+			img="data/models/weapons/usf_m72_law_ui.dds"
+			animationSet="rpg26"
+			movie="data/movies/rocket_launcher.ogv"
+			discardWithEntityWhenEmpty="DiscardedM72LAW"
+		>
+
+		<RenderObject3D model="data/models/weapons/usf_m72_law_trooper.khm" attachSlot="vest_back_m320" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_m72_law.dds">
+			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+		<MobilityModifiers moveSpeedModifierPercent="-6" turnSpeedModifierPercent="-2"/>
+		<ModifiableParams
+			projectilesPerMagazine="1"
+
+			reloadTime="3000"
+			reloadEmptyTime="3000"
+			changeInTime="1400"
+			changeOutTime="500"
+			readyTime="500"
+			guardTime="350"
+		/>
+
+		<Params
+			caliberInfoText="66mm HEAT"
+			operationInfoText="@firearm_operation_singleshotthrow_name"
+			ai_rangeMin="12.0"
+			ai_rangeOptimal="20.0"
+			ai_rangeMax="80.0"
+			ai_stopWhenShooting="true"
+		/>
+
+
+		<AttackTypesProjectile>
+			<AttackType name="CIA_RPG_QuickAimClose" rangeMeters="15"/>
+			<AttackType name="CIA_RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge">
+			<Flare particles="RpgLaunch_02" />
+		</MuzzleFlash>
+
+		<Projectile
+			bodyTemplate="Rpg26RocketBody"
+			trailParticles="RpgTrail2"
+			lightTemplate="Rocket Red"
+
+			soundExplosion="rpg_expl"
+			soundVoiceOnLaunch="vox_trpr_01_gear_flash"
+			soundOnSpawn="rpg26_fire"
+			soundFollow="rpg_fly_travel"
+
+			ai_aimForCover="false"
+			ai_launchBlastRadius="3.0"
+
+			minVelocity="2.0"
+			maxVelocity="20.0"
+			acceleration="4.0"
+			mass="0.0"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			roundsPerSecond="2.0"
+			accuracyPercent="82"
+			physicsDetonationForce="100"
+			audibleLaunchSoundRadius="15"
+			audibleDetonationSoundRadius="100"
+			>
+
+			<FX
+				particles="RpgExplosion"
+				entity1="ExplosionLight"
+				entity2="Explosion Scorch Mark"
+				entity3="FX_dust_large"
+				anim2D="">
+			</FX>
+			`
+			<EffectRange radiusMeters="1.5">
+				<DamageEffect chancePercent="100" damage="1000" damageType="2" armorPenetration="300"/>
+				<SuppressEffect amount="50"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.7">
+				<DamageEffect chancePercent="100" damage="100" damageType="1"/>
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1000" outerRangeTimeMSec="500"/>
+				<ScatterEffect chancePercent="100"/>
+				<SuppressEffect amount="40"/>
+				<SmokeEffect durationMSec="1900" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="3.8">
+				<StunEffect chancePercent="50" innerRangeTimeMSec="500" outerRangeTimeMSec="300"/>
+				<ScatterEffect chancePercent="100"/>
+				<SuppressEffect amount="30"/>
+			</EffectRange>
+		</Projectile>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<!-- <Reload name="rifle_reld"/> -->
+			<!-- <ReloadEmpty name="rifle_reldempt"/> -->
+			<!-- <Fire name="type56_fire"/> -->
+			<!-- <ShellDrop name="rifle_shell_drop"/> -->
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+	<Bind eqp="usf_M320_HEDP">
+		<to name="338_SniperRifle"/>
+		<to name="IronSights"/>
+	</Bind>
+
+	<Firearm name="usf_M320_HEDP" inventoryBinding="SupportGear1" category="rpg" unlockCost="0"
+			tooltip="@firearm_m320hedp_name"
+			description="@firearm_m320hedp_desc"
+			img="data/models/weapons/m320_ui.dds"
+			img_tooltip="data/textures/gui/tooltip/hud_tooltip_rpg.tga"
+			animationSet="rifle"
+			movie="data/movies/usf_GL.ogv"
+			sortId="0"
+		>
+
+		<RenderObject3D model="data/models/weapons/usf_m320.khm" attachSlot="vest_back_m320" diffuseTex="data/models/weapons/usf_m320.dds" skipGOSSAO="true">			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+
+		<MobilityModifiers moveSpeedModifierPercent="-6" turnSpeedModifierPercent="-3"/>
+		<ConcealmentModifier add="-5" />
+		<ModifiableParams
+			projectilesPerMagazine="8"
+			cyclicReload="1"
+
+			reloadTime="600"
+			reloadEmptyTime="600"
+			changeInTime="600"
+			changeOutTime="500"
+			readyTime="300"
+			guardTime="500"
+		/>
+
+		<Params
+			caliberInfoText="40mm HEDP"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ai_rangeMin="10.0"
+			ai_rangeOptimal="30.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="true"
+		/>
+
+		<AttackTypesProjectile>
+			<AttackType name="RPG_QuickAimClose" rangeMeters="18"/>
+			<AttackType name="RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Projectile
+			bodyTemplate="BarretBoolet_usf"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="grenade_launcher_expl"
+			soundOnSpawn="m203_fire"
+			soundFollow=""
+
+			minVelocity="50000.0"
+			maxVelocity="50000.0"
+			acceleration="0.0"
+			mass="0.0"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			roundsPerSecond="3.0"
+			accuracyPercent="25"
+			physicsDetonationForce="100"
+			audibleLaunchSoundRadius="2"
+			audibleDetonationSoundRadius="20"
+			>
+
+			<FX
+				particles="HEDP"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_large"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="1">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="4000" outerRangeTimeMSec="3000"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="2"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="4000" outerRangeTimeMSec="3000"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="1"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="3">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="3000" outerRangeTimeMSec="2000"/>
+				<ScatterEffect chancePercent="100"/>
+			</EffectRange>
+
+		</Projectile>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<!-- <Reload name="rifle_reld"/> -->
+			<!-- <ReloadEmpty name="rifle_reldempt"/> -->
+			<!-- <Fire name="type56_fire"/> -->
+			<!-- <ShellDrop name="rifle_shell_drop"/> -->
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+	<Bind eqp="usf_M320_HE">
+
+		<to name="338_SniperRifle"/>
+
+		<to name="IronSights"/>
+	</Bind>
+
+
+	<Firearm name="usf_M320_HE" inventoryBinding="SupportGear1" category="rpg" unlockCost="0"
+			tooltip="@firearm_m320he_name"
+			description="@firearm_m320he_desc"
+			img="data/models/weapons/m320_ui.dds"
+			img_tooltip="data/textures/gui/tooltip/hud_tooltip_rpg.tga"
+			animationSet="rifle"
+			movie="data/movies/usf_GL.ogv"
+			sortId="0"
+		>
+
+		<RenderObject3D model="data/models/weapons/usf_m320.khm" attachSlot="vest_back_m320" diffuseTex="data/models/weapons/usf_m320.dds" skipGOSSAO="true">			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+
+		<MobilityModifiers moveSpeedModifierPercent="-6" turnSpeedModifierPercent="-3"/>
+		<ConcealmentModifier add="-3" />
+		<ModifiableParams
+			projectilesPerMagazine="8"
+			cyclicReload="1"
+
+			reloadTime="600"
+			reloadEmptyTime="600"
+			changeInTime="600"
+			changeOutTime="500"
+			readyTime="300"
+			guardTime="500"
+		/>
+
+		<Params
+			caliberInfoText="40mm HE"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ai_rangeMin="10.0"
+			ai_rangeOptimal="30.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="true"
+		/>
+
+		<AttackTypesProjectile>
+			<AttackType name="RPG_QuickAimClose" rangeMeters="18"/>
+			<AttackType name="RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+
+		<Projectile
+			bodyTemplate="BarretBoolet_usf"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="grenade_launcher_expl"
+			soundOnSpawn="m203_fire"
+			soundFollow=""
+
+			minVelocity="50000.0"
+			maxVelocity="50000.0"
+			acceleration="0.0"
+			mass="0.0"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			roundsPerSecond="3.0"
+			accuracyPercent="50"
+			physicsDetonationForce="100"
+			audibleLaunchSoundRadius="2"
+			audibleDetonationSoundRadius="20"
+			>
+
+			<FX
+				particles="FragGrenade"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_large"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="1"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1000" outerRangeTimeMSec="300"/>
+				<ScatterEffect chancePercent="100"/>
+			</EffectRange>
+
+		</Projectile>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<!-- <Reload name="rifle_reld"/> -->
+			<!-- <ReloadEmpty name="rifle_reldempt"/> -->
+			<!-- <Fire name="type56_fire"/> -->
+			<!-- <ShellDrop name="rifle_shell_drop"/> -->
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+	<Bind eqp="usf_M79_HEDP">
+		<to name="338_SniperRifle"/>
+		<to name="IronSights"/>
+	</Bind>
+
+	<Firearm name="usf_M79_HEDP" inventoryBinding="SupportGear1" category="rpg" unlockCost="0"
+			tooltip="M79 HEDP"
+			description="@firearm_m79gl_hedp_desc"
+			img="data/models/weapons/m79gl_pirategun_ui.tga"
+			img_tooltip="data/textures/gui/tooltip/hud_tooltip_rpg.tga"
+			animationSet="rifle"
+		>
+
+		<RenderObject3D model="data/models/weapons/m79gl_pirategun.khm" attachSlot="prop_back_rifle" diffuseTex="data/models/weapons/m79gl_iov.dds" skipGOSSAO="true">
+			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+
+		<MobilityModifiers moveSpeedModifierPercent="-5" turnSpeedModifierPercent="-2"/>
+		<ConcealmentModifier add="-5" />
+		<ModifiableParams
+			projectilesPerMagazine="8"
+			cyclicReload="1"
+
+			reloadTime="600"
+			reloadEmptyTime="600"
+			changeInTime="600"
+			changeOutTime="500"
+			readyTime="300"
+			guardTime="500"
+		/>
+
+		<Params
+			caliberInfoText="40mm HEDP Rounds"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ai_rangeMin="10.0"
+			ai_rangeOptimal="30.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="true"
+		/>
+
+		<AttackTypesProjectile>
+			<AttackType name="RPG_QuickAimClose" rangeMeters="18"/>
+			<AttackType name="RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<AmmoTypes>
+			<Ammo name="338_SniperRifle"/>
+		</AmmoTypes>
+
+		<ScopeTypes>
+			<Scope name="IronSights"/>
+		</ScopeTypes>
+
+
+		<Projectile
+			bodyTemplate="BarretBoolet_usf"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="grenade_launcher_expl"
+			soundOnSpawn="m203_fire"
+			soundFollow=""
+
+			minVelocity="50000.0"
+			maxVelocity="50000.0"
+			acceleration="0.0"
+			mass="0.0"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			roundsPerSecond="3.0"
+			accuracyPercent="25"
+			physicsDetonationForce="100"
+			audibleLaunchSoundRadius="2"
+			audibleDetonationSoundRadius="20"
+			>
+
+			<FX
+				particles="HEDP"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_large"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="1">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="4000" outerRangeTimeMSec="3000"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="2"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="4000" outerRangeTimeMSec="3000"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="1"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="3">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="3000" outerRangeTimeMSec="2000"/>
+				<ScatterEffect chancePercent="100"/>
+			</EffectRange>
+
+		</Projectile>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<!-- <Reload name="rifle_reld"/> -->
+			<!-- <ReloadEmpty name="rifle_reldempt"/> -->
+			<!-- <Fire name="type56_fire"/> -->
+			<!-- <ShellDrop name="rifle_shell_drop"/> -->
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+	<Bind eqp="usf_M79_HE">
+		<to name="338_SniperRifle"/>
+		<to name="IronSights"/>
+	</Bind>
+
+
+	<Firearm name="usf_M79_HE" inventoryBinding="SupportGear1" category="rpg" unlockCost="0"
+			tooltip="M79 HE"
+			description="@firearm_m79_pirategun_he_desc"
+			img="data/models/weapons/m79gl_pirategun_ui.tga"
+			img_tooltip="data/textures/gui/tooltip/hud_tooltip_rpg.tga"
+			animationSet="rifle"
+		>
+
+		<RenderObject3D model="data/models/weapons/m79gl_pirategun.khm" attachSlot="prop_back_rifle" diffuseTex="data/models/weapons/m79gl_iov.dds" skipGOSSAO="true">
+		<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+
+		<MobilityModifiers moveSpeedModifierPercent="-5" turnSpeedModifierPercent="-2"/>
+		<ConcealmentModifier add="-3" />
+		<ModifiableParams
+			projectilesPerMagazine="8"
+			cyclicReload="1"
+
+			reloadTime="600"
+			reloadEmptyTime="600"
+			changeInTime="600"
+			changeOutTime="500"
+			readyTime="300"
+			guardTime="500"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_40mmHE_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ai_rangeMin="10.0"
+			ai_rangeOptimal="30.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="true"
+		/>
+
+		<AttackTypesProjectile>
+			<AttackType name="RPG_QuickAimClose" rangeMeters="18"/>
+			<AttackType name="RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+
+		<Projectile
+			bodyTemplate="BarretBoolet_usf"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="grenade_launcher_expl"
+			soundOnSpawn="m203_fire"
+			soundFollow=""
+
+			minVelocity="50000.0"
+			maxVelocity="50000.0"
+			acceleration="0.0"
+			mass="0.0"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			roundsPerSecond="3.0"
+			accuracyPercent="50"
+			physicsDetonationForce="100"
+			audibleLaunchSoundRadius="2"
+			audibleDetonationSoundRadius="20"
+			>
+
+			<FX
+				particles="FragGrenade"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_large"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="1"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1000" outerRangeTimeMSec="300"/>
+				<ScatterEffect chancePercent="100"/>
+			</EffectRange>
+
+		</Projectile>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<!-- <Reload name="rifle_reld"/> -->
+			<!-- <ReloadEmpty name="rifle_reldempt"/> -->
+			<!-- <Fire name="type56_fire"/> -->
+			<!-- <ShellDrop name="rifle_shell_drop"/> -->
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+
+
+
+</Equipment>

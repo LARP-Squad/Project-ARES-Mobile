@@ -1,0 +1,68 @@
+<!--VEST DESC-->
+
+@vest_jpc_mc_desc=Crye Precision Jumpable Plate Carrier with front and back Level IV ESAPI plates for those who favor speed and mobility over coverage.\n\nBy far the most popular piece of body armor so far in the 21st century.\nThe ultimate 1337 operator plate carrier.\n\nColor: Multicam.\nIn Service: 2011-Present.
+@vest_jpc_rg_desc=Crye Precision Jumpable Plate Carrier with front and back Level IV ESAPI plates for those who favor speed and mobility over coverage.\n\nBy far the most popular piece of body armor so far in the 21st century.\nThe ultimate 1337 operator plate carrier.\n\nColor: Ranger Green.\nIn Service: 2011-Present.
+@vest_jpc_cb_desc=Crye Precision Jumpable Plate Carrier with front and back Level IV ESAPI plates for those who favor speed and mobility over coverage.\n\nBy far the most popular piece of body armor so far in the 21st century.\nThe ultimate 1337 operator plate carrier.\n\nColor: Coyote Brown.\nIn Service: 2011-Present.
+
+@vest_avs_mc_desc=Crye Precision Adaptive Vest System with front and back Level IV ESAPI plates for those who favor speed and mobility over coverage.\n\nColor: Multicam.\nIn Service: 2013-Present.
+@vest_avs_cb_desc=Crye Precision Adaptive Vest System with front and back Level IV ESAPI plates for those who favor speed and mobility over coverage.\n\nColor: Coyote Brown.\nIn Service: 2013-Present.
+
+@vest_cpc_mc_desc=
+@vest_cpc_cb_desc=
+
+@vest_ncpc_aor1_desc=
+@vest_ncpc_aor2_desc=
+
+@vest_lvmbav_mc_desc=The Crye Precision LV-MBAV is a modern classic made famous by the Marine Raider community in the early 2010s and in the later half by the 75th Ranger Regiment and 1st SFOD-D.\n\nInstalled with Level III SAPI plates.\n\nColor: Multicam.\nIn Service: 2018-Present.
+@vest_lvmbav_cb_desc=The Crye Precision LV-MBAV is a modern classic made famous by the Marine Raider community in the early 2010s and in the later half by the 75th Ranger Regiment and 1st SFOD-D.\n\nInstalled with Level III SAPI plates.\n\nColor: Coyote Brown.\nIn Service: 2011-Present.
+
+@vest_mbav_rg_desc=Eagle Industries Modular Body Armor Vest.\n\nStill the official standard-issue SOCOM body armor, although mostly replaced by more modern systems.\n\nThe MBAV is installed with level III SAPI plates, providing all-around coverage.\n\nColor: Ranger Green.\nIn Service: 2003-Present.
+@vest_mbav_cb_desc=Eagle Industries Modular Body Armor Vest.\n\nStill the official standard-issue SOCOM body armor, although mostly replaced by more modern systems.\n\nThe MBAV is installed with level III SAPI plates, providing all-around coverage.\n\nColor: Coyote Brown.\nIn Service: 2003-Present.
+
+@vest_strandhogg_mc_desc=First Spear Strandhögg in a light Level III SAPI front and back configuration.\nIts name derives from the old Norse word for coastal raid or beach assault.\n\nColor: Multicam.\nIn Service: 2010s-Present.
+
+@vest_chestrig_mc_desc=Load Bearing chestrig for RECCE operations.\nOffers zero protection, but gives a slight boost to mobility.\n\nColor: Multicam
+@vest_chestrig_cb_desc=Load Bearing chestrig for RECCE operations.\nOffers zero protection, but gives a slight boost to mobility.\n\nColor: Multicam
+
+@vest_lbt_cb_desc=
+@vest_lbt_aor1_desc=
+
+@vest_lowvis_chestrig_desc=
+@vest_lowvis_jpc_desc=
+@vest_lowvis_lv-mbav_desc=
+
+@usf_lowvis_civilian_vest_desc=An accompany wear to go along with your low profile garments, a local bought vest that has nothing really special to speak of but should let you slip by if the case rises.\n\nJust don't expect to go all willy nilly with your loadout selection if you don't want to be noticed.
+@usf_lowvis_civilian_jacket_desc=If the vest is not right for you we also we have some jackets in store which also can be worm.\n\nThe added "flexibility" should be good enough to hide your mp7 in day time, but a trained eye can easy see straight through that
+<!--VEST NAMES-->
+
+@vest_jpc_mc_name=Crye JPC
+@vest_jpc_rg_name=Crye JPC
+@vest_jpc_cb_name=Crye JPC
+
+@vest_avs_mc_name=Crye AVS
+@vest_avs_cb_namec=AVS Coyote
+
+@vest_cpc_mc_name=
+@vest_cpc_cb_name=
+
+@vest_ncpc_aor1_name=
+@vest_ncpc_aor2_name=
+
+@vest_lvmbav_mc_name=Crye LV-MBAV
+@vest_lvmbav_cb_name=Crye LV-MBAV
+
+@vest_mbav_rg_name=Eagle MBAV
+@vest_mbav_cb_name=Eagle MBAV
+
+
+@vest_strandhogg_mc_name=FS Strandhögg
+
+@vest_chestrig_mc_name=Chestrig
+@vest_chestrig_cb_name=Chestrig
+
+@vest_lbt_cb_name=
+@vest_lbt_aor1_name=
+
+@vest_lowvis_chestrig_name=
+@vest_lowvis_jpc_name=
+@vest_lowvis_lv-mbav_name=

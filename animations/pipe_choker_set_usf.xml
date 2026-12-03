@@ -1,0 +1,17 @@
+
+<AnimationSets>
+
+	<AnimationSet name="sbr_cclamp_usf" inherit="rifle">
+		<Animation handle="idle" name="sbr_c_clamp_idle_usf" />
+
+<!-- Subpar -->
+<!--
+		<Animation handle="walk" name="sbr_c_clamp_walk_usf" />
+		<Animation handle="walk_low" name="sbr_c_clamp_walk_usf" />
+		<Animation handle="walk_b" name="sbr_c_clamp_walk_usf" />
+-->
+		<Animation handle="reload" name="point_reload_usf" />
+		<Animation handle="fire" name="sbr_c_clamp_fire_usf" />
+	</AnimationSet>
+
+</AnimationSets>

@@ -1,0 +1,10 @@
+
+<AnimationSets>
+
+	<AnimationSet name="ram_usf" inherit="rifle">
+		<Animation handle="idle" name="ram_idle_usf" />
+		<Animation handle="operate_equipment" name="ram_use_usf" />
+	</AnimationSet>
+	
+
+</AnimationSets>

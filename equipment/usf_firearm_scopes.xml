@@ -1,0 +1,3010 @@
+
+<Equipment>
+	<!-- All scope names:
+	    <to name="M4 Carry Handle"/>
+		<to name="RMR_Pistol"/>
+		<to name="Trijicon_SU237"/>
+		<to name="Aimpoint_T1"/>
+		<to name="Aimpoint_T1_Mag"/>
+		<to name="Aimpoint_T2"/>
+		<to name="Aimpoint_T2_Mag"/>
+		<to name="Eotech_SU230_Gen1"/>
+		<to name="Eotech_SU230_Gen2"/>
+		<to name="Eotech_SU230_Mag"/>
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Eotech_553_Black"/>
+		<to name="Elcan4_fde"/>
+		<to name="Elcan4_blk"/>
+		<to name="Elcan4_blem"/>
+		<to name="Elcan4_old"/>
+		<to name="Elcan6_fde"/>
+		<to name="Elcan6_blk"/>
+		<to name="LPVO_Vortex_6"/>
+		<to name="LPVO_ATACR_8"/>
+		<to name="LPVO_Vortex_10"/>
+		<to name="DMR_Nightforce_10"/>
+		<to name="DMR_Leupold_Mk4"/>
+		<to name="DMR_ECOS_18"/>
+		<to name="Sniper_S&B_25"/>
+		<to name="Comp M2"/>	-->
+
+	<!--M4 Carry Handle -->
+	<Scope name="usf_CarryHandle"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@scope_m4carryhandle_name"
+			description="@scope_m4carryhandle_desc"
+			img="data/models/weapons/attachments/usf_scope_carryhandle_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_carryhandle.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_carryhandle.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<Params/>
+	</Scope>
+
+	<!--Trijicon RMR Type 2 -->
+
+	<Scope name="RMR_Pistol" unlockCost="1"
+			inventoryBinding="SecondaryWeaponScope"
+			tooltip="Red Dot"
+			description="@scope_rmr_pistol_desc"
+		    img="data/models/weapons/attachments/rmr_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_rmr.khm" attachSlot="optics_socket_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex_rmr.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="-0.5" turnSpeedModifierPercent="0"/>
+
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					changeOutTime="+50"
+					reloadTime="+0"
+					reloadEmptyTime="+0"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="5">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-50"
+					resetTime="-20"
+					accuracyAdd="+40"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-150"
+					resetTime="-30"
+					accuracyAdd="+20"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-75"
+					maxAimTime2="-50"
+					resetTime="-20"
+					accuracyAdd="+20"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="+0"
+					accuracyAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+
+	</Scope>
+
+
+	<Scope name="JSOC_PDW_DPP" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@cag_scope_dpp_name"
+			description="@scope_pistolreddot_desc"
+			img="data/models/weapons/attachments/jsoc_scope_dpp_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/jsoc_scope_dpp.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/jsoc_scope_dpp.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					changeOutTime="+80"
+					reloadTime="+30"
+					reloadEmptyTime="+30"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-50"
+					resetTime="-20"
+					accuracyAdd="+50"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-150"
+					resetTime="-30"
+					accuracyAdd="+20"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-150"
+					maxAimTime2="-50"
+					resetTime="-20"
+					accuracyAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="+0"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+
+	</Scope>
+
+
+
+	<Scope name="JSOC_PDW_ACRO" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@cag_scope_acro_name"
+			description="@cag_scope_acro_desc"
+			img="data/models/weapons/attachments/jsoc_scope_acro_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/jsoc_scope_acro.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/jsoc_scope_acro.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					changeOutTime="+80"
+					reloadTime="+30"
+					reloadEmptyTime="+30"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-25"
+					maxAimTime2="-25"
+					resetTime="-20"
+					accuracyAdd="+75"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-25"
+					maxAimTime2="-150"
+					resetTime="-30"
+					accuracyAdd="+50"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-150"
+					maxAimTime2="-150"
+					resetTime="-20"
+					accuracyAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-150"
+					maxAimTime2="+0"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+
+	</Scope>
+
+
+
+	<Scope name="JSOC_PDW_T1" unlockCost="3"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@cag_scope_t1_name"
+			description="@cag_scope_t1_desc"
+			img="data/models/weapons/attachments/jsoc_scope_t1_pistol_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t1.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t1.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="-2"/>
+
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					changeOutTime="+160"
+					reloadTime="+90"
+					reloadEmptyTime="+90"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-50"
+					resetTime="-20"
+					accuracyAdd="+75"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-150"
+					resetTime="-30"
+					accuracyAdd="+50"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-150"
+					maxAimTime2="-150"
+					resetTime="-20"
+					accuracyAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-150"
+					maxAimTime2="+0"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+
+	</Scope>
+
+<Scope name="usf_M145" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="M145 3.4x"
+			description="@scope_rangersMGOM145_desc"
+			img="data/models/weapons/attachments/m145_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_m145.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_m145.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="-4"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+150"
+					reloadEmptyTime="+150"
+					readyTime="+50"
+					guardTime="+20"
+					changeInTime="+100"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-120"
+					resetTime="-70"
+					accuracyAdd="+15"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-120"
+					maxAimTime2="-100"
+					resetTime="-100"
+					accuracyAdd="+45"
+					critChanceAdd="+14"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-50"
+					resetTime="-90"
+					accuracyAdd="+23"
+					critChanceAdd="+4"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-30"
+					resetTime="+0"
+					accuracyAdd="+9"
+					critChanceAdd="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+<!-- ACOG ECOS-->
+
+	<Scope name="usf_ACOG_TA01" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@scope_usf_acogta01_name"
+			description="@scope_usf_acogta01_desc"
+			img="data/models/weapons/attachments/acog_4x_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_ta01.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_ta01.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="-2"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+130"
+					reloadEmptyTime="+130"
+					readyTime="+10"
+					guardTime="+10"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-120"
+					resetTime="-30"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-120"
+					maxAimTime2="-120"
+					resetTime="-50"
+					accuracyAdd="+50"
+					critChanceAdd="+20"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-120"
+					maxAimTime2="-80"
+					resetTime="-50"
+					accuracyAdd="+35"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-30"
+					resetTime="+0"
+					accuracyAdd="+15"
+					critChanceAdd="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+	<Scope name="Trijicon_SU237" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="ACOG 4X"
+			description="@scope_acog_rmr_desc"
+			img="data/models/weapons/attachments/usf_scope_acog_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_acog.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_acog_fde.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_acog_mount.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_acog_mount.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_scope_mount.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_rmr.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex_rmr.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="-2"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier target="">
+				<AddTo
+					reloadTime="+100"
+					reloadEmptyTime="+100"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-50"
+					resetTime="-20"
+					accuracyAdd="+10"
+					critChanceAdd="+2"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-80"
+					resetTime="-50"
+					accuracyAdd="+15"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-120"
+					maxAimTime2="-120"
+					resetTime="-50"
+					accuracyAdd="+75"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-120"
+					maxAimTime2="-50"
+					resetTime="-50"
+					accuracyAdd="+50"
+					critChanceAdd="+20"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-30"
+					resetTime="+0"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+<!-- Aimpoint T1 -->
+
+	<Scope name="Aimpoint_T1" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Micro Red Dot"
+			description="@scope_aimpoint_t1_desc"
+			img="data/models/weapons/attachments/usf_scope_t1_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t1_mount.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t1_mount.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t1.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t1.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-0.5" turnSpeedModifierPercent="0"/>
+
+		<Params>
+			<EquipmentModifier target="">
+				<AddTo
+					reloadTime="+20"
+					reloadEmptyTime="+20"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-90"
+					maxAimTime2="-90"
+					resetTime="-60"
+					accuracyAdd="+65"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-60"
+					maxAimTime2="-175"
+					resetTime="-100"
+					accuracyAdd="+40"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-50"
+					resetTime="-50"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+
+	</Scope>
+
+	<!-- Aimpoint T2-->
+	<Scope name="Aimpoint_T2" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Micro Red Dot"
+			description="@scope_aimpoint_t2_desc"
+		    img="data/models/weapons/attachments/usf_scope_t2_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t2_mount.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t2_mount.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t2.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t2.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-0.5" turnSpeedModifierPercent="0"/>
+
+		<Params>
+			<EquipmentModifier target="">
+				<AddTo
+					reloadTime="+20"
+					reloadEmptyTime="+20"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-90"
+					maxAimTime2="-90"
+					resetTime="-60"
+					accuracyAdd="+65"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-60"
+					maxAimTime2="-175"
+					resetTime="-100"
+					accuracyAdd="+40"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-50"
+					resetTime="-50"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+
+	</Scope>
+
+
+	<!-- Aimpoint T1 + G33 Mag-->
+	<Scope name="Aimpoint_T1_Mag" unlockCost="3"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Red Dot + 3X Magnifier"
+			description="@scope_aimpoint_t1_mag_desc"
+			img="data/models/weapons/attachments/usf_scope_t1mag_ui.dds"
+		>
+
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t1_mount.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t1_mount.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t1.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_g33.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_g33_blk.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="-1"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier target="">
+				<AddTo
+					reloadTime="+120"
+					reloadEmptyTime="+120"
+					readyTime="+10"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-80"
+					maxAimTime2="-80"
+					resetTime="-60"
+					accuracyAdd="+45"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-60"
+					maxAimTime2="-150"
+					resetTime="-100"
+					accuracyAdd="+25"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-130"
+					maxAimTime2="-110"
+					resetTime="-50"
+					accuracyAdd="+40"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-120"
+					maxAimTime2="-50"
+					resetTime="-50"
+					accuracyAdd="+25"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-25"
+					resetTime="+0"
+					accuracyAdd="+8"
+					critChanceAdd="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+	<!-- Aimpoint T2 + G45 Mag-->
+	<Scope name="Aimpoint_T2_Mag" unlockCost="3"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Red Dot + 5X Magnifier"
+			description="@scope_aimpoint_t2_mag_desc"
+			img="data/models/weapons/attachments/usf_scope_t2mag_ui.dds"
+		>
+
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t2_mount.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t2_mount.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t2.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_g45_mount.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t2_mount.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_g45.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_g33_blk.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="-1"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier target="">
+				<AddTo
+					reloadTime="+120"
+					reloadEmptyTime="+120"
+					readyTime="+10"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-90"
+					maxAimTime2="-110"
+					resetTime="-50"
+					accuracyAdd="+45"
+					critChanceAdd="+12"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-75"
+					maxAimTime2="-175"
+					resetTime="-100"
+					accuracyAdd="+25"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-130"
+					maxAimTime2="-110"
+					resetTime="-50"
+					accuracyAdd="+40"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-120"
+					maxAimTime2="-50"
+					resetTime="-50"
+					accuracyAdd="+25"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-25"
+					resetTime="+0"
+					accuracyAdd="+15"
+					critChanceAdd="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<!--Aimpoint COMP 2	-->
+
+
+	<Scope name="usf_comp2" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@scope_usf_comp2_name"
+			description="@scope_usf_comp2_desc"
+			img="data/models/weapons/attachments/usf_scope_comp2_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_comp2.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_comp2.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+80"
+					reloadEmptyTime="+80"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-50"
+					resetTime="-20"
+					accuracyAdd="+50"
+					critChanceAdd="+2"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-150"
+					resetTime="-80"
+					accuracyAdd="+10"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-150"
+					maxAimTime2="-50"
+					resetTime="-50"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<Scope name="usf_comp2_2" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@scope_usf_comp2_name"
+			description="@scope_usf_comp2_desc"
+			img="data/models/weapons/attachments/usf_scope_comp2_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_m2_ar.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_m2.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+80"
+					reloadEmptyTime="+80"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-50"
+					resetTime="-20"
+					accuracyAdd="+50"
+					critChanceAdd="+2"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-150"
+					resetTime="-80"
+					accuracyAdd="+10"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-150"
+					maxAimTime2="-50"
+					resetTime="-50"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<Scope name="usf_comp2_ak" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@scope_usf_comp2_name"
+			description="@scope_usf_comp2_desc"
+			img="data/models/weapons/attachments/usf_scope_comp2_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_comp2.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_comp2.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+80"
+					reloadEmptyTime="+80"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-50"
+					resetTime="-20"
+					accuracyAdd="+50"
+					critChanceAdd="+2"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-150"
+					resetTime="-80"
+					accuracyAdd="+10"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-150"
+					maxAimTime2="-50"
+					resetTime="-50"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+	<!-- EOTECH 553 Gen 1 -->
+
+	<Scope name="Eotech_SU230_Gen1" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Holosight"
+			description="@scope_eotech_553_desc"
+			img="data/models/weapons/attachments/usf_holosight_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_su230.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_su230_1.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+85"
+					reloadEmptyTime="+90"
+					readyTime="+5"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-65"
+					maxAimTime2="-90"
+					resetTime="-50"
+					accuracyAdd="+50"
+					critChanceAdd="+5"
+
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-90"
+					maxAimTime2="-150"
+					resetTime="-100"
+					accuracyAdd="+25"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-60"
+					maxAimTime2="-80"
+					resetTime="-50"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-30"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-30"
+					maxAimTime2="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+	<!-- EOTECH 553 Gen 1 Black -->
+
+		<Scope name="usf_Eotech_553_Black" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Holosight"
+			description="@scope_eotech_553_desc"
+			img="data/models/weapons/attachments/usf_holosight_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_su230.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_su230_3.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+85"
+					reloadEmptyTime="+90"
+					readyTime="+5"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-65"
+					maxAimTime2="-90"
+					resetTime="-50"
+					accuracyAdd="+50"
+					critChanceAdd="+5"
+
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-90"
+					maxAimTime2="-150"
+					resetTime="-100"
+					accuracyAdd="+25"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-60"
+					maxAimTime2="-80"
+					resetTime="-50"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-30"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-30"
+					maxAimTime2="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<!-- EOTECH 553 Gen 2 -->
+
+	<Scope name="Eotech_SU230_Gen2" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Holosight"
+			description="@scope_eotech_553_desc"
+			img="data/models/weapons/attachments/usf_holosight_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_su230.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_su230_2.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+85"
+					reloadEmptyTime="+90"
+					readyTime="+5"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-65"
+					maxAimTime2="-90"
+					resetTime="-50"
+					accuracyAdd="+50"
+					critChanceAdd="+5"
+
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-90"
+					maxAimTime2="-150"
+					resetTime="-100"
+					accuracyAdd="+25"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-60"
+					maxAimTime2="-80"
+					resetTime="-50"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-30"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-30"
+					maxAimTime2="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+	<!-- EoTech 553 + G33 3X MAG -->
+
+	<Scope name="Eotech_SU230_Mag" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Holosight + 3X Magnifier"
+			description="@scope_eotech_553_mag_desc"
+			img="data/models/weapons/attachments/usf_holomag1_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_su230_set.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_su230_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_g33.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_g33_blk.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="-1"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier target="">
+				<AddTo
+					reloadTime="+135"
+					reloadEmptyTime="+135"
+					readyTime="+15"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-65"
+					maxAimTime2="-75"
+					resetTime="-50"
+					accuracyAdd="+50"
+					critChanceAdd="+5"
+
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-90"
+					maxAimTime2="-150"
+					resetTime="-100"
+					accuracyAdd="+25"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-150"
+					maxAimTime2="-120"
+					resetTime="-50"
+					accuracyAdd="+35"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-120"
+					maxAimTime2="-50"
+					resetTime="-50"
+					accuracyAdd="+25"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-25"
+					resetTime="+0"
+					accuracyAdd="+8"
+					critChanceAdd="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<!-- EoTech EXPS3-0 -->
+
+	<Scope name="Eotech_EXPS3" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Holosight"
+			description="@scope_eotech_exps3_desc"
+			img="data/models/weapons/attachments/usf_scope_exps3_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_exps3.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_exps3.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-0.8" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+85"
+					reloadEmptyTime="+85"
+					readyTime="+5"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-75"
+					maxAimTime2="-75"
+					resetTime="-50"
+					accuracyAdd="+50"
+					critChanceAdd="+5"
+
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-90"
+					maxAimTime2="-150"
+					resetTime="-100"
+					accuracyAdd="+35"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-60"
+					maxAimTime2="-80"
+					resetTime="-50"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-30"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-30"
+					maxAimTime2="+0"
+				/>
+			</AttackTypeModifier>
+		</Params>
+	</Scope>
+
+
+
+	<!-- EoTech EXPS3 + G33 3X MAG -->
+
+	<Scope name="Eotech_EXPS3_Mag" unlockCost="6"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Holosight + 3X Magnifier"
+			description="@scope_eotech_exps3_mag_desc"
+			img="data/models/weapons/attachments/usf_holomag2_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_exps3.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_exps3.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_g33.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_g33_tan.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1.3" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier target="">
+				<AddTo
+					reloadTime="+120"
+					reloadEmptyTime="+120"
+					readyTime="+15"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-75"
+					maxAimTime2="-75"
+					resetTime="-50"
+					accuracyAdd="+50"
+					critChanceAdd="+5"
+
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-90"
+					maxAimTime2="-150"
+					resetTime="-100"
+					accuracyAdd="+35"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-150"
+					maxAimTime2="-120"
+					resetTime="-50"
+					accuracyAdd="+45"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-120"
+					maxAimTime2="-50"
+					resetTime="-50"
+					accuracyAdd="+25"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-25"
+					resetTime="+0"
+					accuracyAdd="+10"
+					critChanceAdd="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+
+	<!-- Elcan Specter DR 1-4 -->
+	<Scope name="Elcan4_blk" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Specter DR 1/4X"
+			description="@scope_elcan_specter_4_desc"
+		    img="data/models/weapons/attachments/specter_dr_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_elcan4.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_elcan4_blk.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="-4"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+150"
+					reloadEmptyTime="+150"
+					readyTime="+50"
+					guardTime="+20"
+					changeInTime="+100"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-40"
+					resetTime="-20"
+					accuracyAdd="+40"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-100"
+					resetTime="-25"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-100"
+					resetTime="-30"
+					accuracyAdd="+55"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-40"
+					resetTime="-30"
+					accuracyAdd="+45"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-20"
+					resetTime="+0"
+					accuracyAdd="+25"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<Scope name="Elcan4_fde" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Specter DR 1/4X"
+			description="@scope_elcan_specter_4_desc"
+			img="data/models/weapons/attachments/specter_dr_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_elcan4.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_elcan4_fde.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_doctor.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_doctor_hood.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="-4"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+150"
+					reloadEmptyTime="+150"
+					readyTime="+50"
+					guardTime="+20"
+					changeInTime="+100"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-40"
+					resetTime="-20"
+					accuracyAdd="+40"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-100"
+					resetTime="-25"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-100"
+					resetTime="-30"
+					accuracyAdd="+55"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-40"
+					resetTime="-30"
+					accuracyAdd="+45"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-20"
+					resetTime="+0"
+					accuracyAdd="+25"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<Scope name="Elcan4_blem" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Specter DR 1/4"
+			description="@scope_elcan_specter_4_desc"
+			img="data/models/weapons/attachments/specter_dr_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_elcan4.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_elcan4_blem.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="-4"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+150"
+					reloadEmptyTime="+150"
+					readyTime="+50"
+					guardTime="+20"
+					changeInTime="+100"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+		<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-40"
+					resetTime="-20"
+					accuracyAdd="+40"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-100"
+					resetTime="-25"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-100"
+					resetTime="-30"
+					accuracyAdd="+55"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-40"
+					resetTime="-30"
+					accuracyAdd="+45"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-20"
+					resetTime="+0"
+					accuracyAdd="+25"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<Scope name="Elcan4_old" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@scope_elcan_specter_4_old_name"
+			description="@scope_elcan_specter_4_old_desc"
+			img="data/models/weapons/attachments/usf_elcan4_old_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_elcan4_old.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_elcan4_old.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_doctor.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_doctor_hood.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="-4"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+150"
+					reloadEmptyTime="+150"
+					readyTime="+50"
+					guardTime="+20"
+					changeInTime="+100"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+		<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-40"
+					resetTime="-20"
+					accuracyAdd="+40"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-100"
+					resetTime="-25"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-100"
+					resetTime="-30"
+					accuracyAdd="+55"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-40"
+					resetTime="-30"
+					accuracyAdd="+45"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-20"
+					resetTime="+0"
+					accuracyAdd="+25"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+<Scope name="Elcan4_cost" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Specter DR 1/4X"
+			description="@scope_elcan_specter_4_desc"
+			img="data/models/weapons/attachments/specter_dr_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_elcan4.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_elcan4_fde.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_doctor.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_doctor_hood.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="-4"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+150"
+					reloadEmptyTime="+150"
+					readyTime="+50"
+					guardTime="+20"
+					changeInTime="+100"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-40"
+					resetTime="-20"
+					accuracyAdd="+40"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-100"
+					resetTime="-25"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-100"
+					resetTime="-30"
+					accuracyAdd="+55"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-40"
+					resetTime="-30"
+					accuracyAdd="+45"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-20"
+					resetTime="+0"
+					accuracyAdd="+25"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+	<!-- Elcan Specter DR 1.5-6X FDE -->
+	<Scope name="Elcan6_fde" unlockCost="3"
+				inventoryBinding="PrimaryWeaponScope"
+				tooltip="Specter DR 1.5/6X"
+				description="@scope_elcan_specter_6_desc"
+				img="data/models/weapons/attachments/usf_scope_elcan6_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_elcan6.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_elcan6_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_doctor.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-3" turnSpeedModifierPercent="-2"/>
+		<ConcealmentModifier add="0"/>
+	<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+150"
+					reloadEmptyTime="+175"
+					readyTime="+55"
+					guardTime="+25"
+					changeInTime="+100"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+		<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-40"
+					resetTime="-20"
+					accuracyAdd="+35"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-80"
+					resetTime="-25"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-110"
+					maxAimTime2="-100"
+					resetTime="-30"
+					accuracyAdd="+45"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-90"
+					maxAimTime2="-50"
+					resetTime="-30"
+					accuracyAdd="+50"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-30"
+					maxAimTime2="-20"
+					resetTime="+0"
+					accuracyAdd="+35"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<Scope name="Elcan6_blk" unlockCost="3"
+				inventoryBinding="PrimaryWeaponScope"
+				tooltip="Specter DR 1.5/6X"
+				description="@scope_elcan_specter_6_desc"
+				img="data/models/weapons/attachments/usf_scope_elcan6_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_elcan6.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_elcan6_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_doctor.khm" attachSlot="ReflexMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-3" turnSpeedModifierPercent="-2"/>
+		<ConcealmentModifier add="0"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+150"
+					reloadEmptyTime="+175"
+					readyTime="+55"
+					guardTime="+25"
+					changeInTime="+100"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+		<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-40"
+					resetTime="-20"
+					accuracyAdd="+35"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-80"
+					resetTime="-25"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-110"
+					maxAimTime2="-100"
+					resetTime="-30"
+					accuracyAdd="+45"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-90"
+					maxAimTime2="-50"
+					resetTime="-30"
+					accuracyAdd="+50"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-30"
+					maxAimTime2="-20"
+					resetTime="+0"
+					accuracyAdd="+35"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<!-- Vortex Razor 1-6 -->
+	<Scope name="LPVO_Vortex_6" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Vortex 1-6x"
+			description="@scope_vortex_desc"
+			img="data/models/weapons/attachments/usf_scope_lpvo6_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_lpvo6.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_lpvo6.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_scope_mount.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_rmr.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex_rmr.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="-3"/>
+		<ConcealmentModifier add="0"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+160"
+					reloadEmptyTime="+200"
+					readyTime="+50"
+					guardTime="+20"
+					changeInTime="+150"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-40"
+					resetTime="+0"
+					accuracyAdd="+40"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-80"
+					resetTime="-10"
+					accuracyAdd="+20"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-200"
+					resetTime="-80"
+					accuracyAdd="+75"
+					critChanceAdd="+20"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-200"
+					maxAimTime2="-200"
+					resetTime="-100"
+					accuracyAdd="+90"
+					critChanceAdd="+25"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-200"
+					maxAimTime2="-100"
+					resetTime="-30"
+					accuracyAdd="+60"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<Scope name="usf_tango6" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@usf_scope_tango6_name"
+			description="@usf_scope_tango6_desc"
+			img="data/models/weapons/attachments/usf_scope_tango6_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_tango6.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_tango6.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="-3"/>
+		<ConcealmentModifier add="0"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+160"
+					reloadEmptyTime="+200"
+					readyTime="+50"
+					guardTime="+20"
+					changeInTime="+150"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-40"
+					resetTime="+0"
+					accuracyAdd="+40"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-80"
+					resetTime="-10"
+					accuracyAdd="+20"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-200"
+					resetTime="-80"
+					accuracyAdd="+75"
+					critChanceAdd="+20"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-200"
+					maxAimTime2="-200"
+					resetTime="-100"
+					accuracyAdd="+90"
+					critChanceAdd="+25"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-200"
+					maxAimTime2="-100"
+					resetTime="-30"
+					accuracyAdd="+60"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<!-- NF ATACR 1-8X -->
+	<Scope name="LPVO_ATACR_8" unlockCost="3"
+		inventoryBinding="PrimaryWeaponScope"
+		tooltip="Nightforce 1-8X"
+		description="@scope_nf_atacr_desc"
+		img="data/models/weapons/attachments/usf_scope_lpvo8_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_lpvo8.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_lpvo8.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_offset_mount.khm" attachSlot="ReflexMount1" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t1.khm" attachSlot="ReflexMount1" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t1.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-2.25" turnSpeedModifierPercent="-5"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+150"
+					reloadEmptyTime="+200"
+					readyTime="+50"
+					guardTime="+20"
+					changeInTime="+100"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-30"
+					maxAimTime2="-35"
+					resetTime="+5"
+					accuracyAdd="+40"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-35"
+					maxAimTime2="-80"
+					resetTime="+0"
+					accuracyAdd="+20"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-80"
+					maxAimTime2="-250"
+					resetTime="-70"
+					accuracyAdd="+75"
+					critChanceAdd="+20"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-250"
+					maxAimTime2="-300"
+					resetTime="-100"
+					accuracyAdd="+95"
+					critChanceAdd="+25"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-300"
+					maxAimTime2="-300"
+					resetTime="-50"
+					accuracyAdd="+75"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<!-- Vortex Razor 3 1-10x -->
+	<Scope name="LPVO_Vortex_10" unlockCost="5"
+		inventoryBinding="PrimaryWeaponScope"
+		tooltip="@usf_scope_vortex_10_name"
+		description="@usf_scope_vortex_10_desc"
+		img="data/models/weapons/attachments/usf_scope_lpvo10_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_razor3.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_razor3.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_storm.khm" attachSlot="rangefinder" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_storm.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-3.25" turnSpeedModifierPercent="-6"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+150"
+					reloadEmptyTime="+200"
+					readyTime="+50"
+					guardTime="+20"
+					changeInTime="+100"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-30"
+					maxAimTime2="-35"
+					resetTime="+5"
+					accuracyAdd="+40"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-35"
+					maxAimTime2="-80"
+					resetTime="+0"
+					accuracyAdd="+20"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-80"
+					maxAimTime2="-250"
+					resetTime="-70"
+					accuracyAdd="+75"
+					critChanceAdd="+20"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-250"
+					maxAimTime2="-350"
+					resetTime="-100"
+					accuracyAdd="+100"
+					critChanceAdd="+35"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-350"
+					maxAimTime2="-300"
+					resetTime="-100"
+					accuracyAdd="+95"
+					critChanceAdd="+25"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+<!-- NightForce NXS 2.5-10x -->
+
+	<Scope name="DMR_Nightforce_10" unlockCost="3"
+		   inventoryBinding="PrimaryWeaponScope"
+			tooltip="Nightforce 2.5-10X"
+			description="@scope_nf_nxs10_desc"
+			img="data/models/weapons/attachments/usf_scope_dmr10_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_dmr10.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_dmr10.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_scope_mount.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_doctor.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-2.5" turnSpeedModifierPercent="-6"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+200"
+					reloadEmptyTime="+200"
+					readyTime="+60"
+					guardTime="+20"
+					changeInTime="+200"
+					changeOutTime="+80"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-70"
+					resetTime="-15"
+					accuracyAdd="+15"
+					critChanceAdd="+12"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-130"
+					maxAimTime2="-230"
+					resetTime="-90"
+					accuracyAdd="+75"
+					critChanceAdd="+25"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-250"
+					maxAimTime2="-350"
+					resetTime="-100"
+					accuracyAdd="+100"
+					critChanceAdd="+35"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-350"
+					maxAimTime2="-300"
+					resetTime="-100"
+					accuracyAdd="+95"
+					critChanceAdd="+25"
+				/>
+			</AttackTypeModifier>
+		</Params>
+		</Scope>
+
+
+	<!-- Leupold MK4 3.5-10x -->
+
+	<Scope name="DMR_Leupold_Mk4" unlockCost="3"
+		   inventoryBinding="PrimaryWeaponScope"
+			tooltip="Leupold 3.5-10X"
+			description="@scope_leupold_mk4_desc"
+			img="data/models/weapons/attachments/lro_mk4_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_dmr_mk4.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/scope_lromk4.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_scope_mount.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t1.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t1.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-2.5" turnSpeedModifierPercent="-6"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+200"
+					reloadEmptyTime="+200"
+					readyTime="+60"
+					guardTime="+20"
+					changeInTime="+200"
+					changeOutTime="+80"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-110"
+					resetTime="-15"
+					accuracyAdd="+15"
+					critChanceAdd="+12"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-130"
+					maxAimTime2="-230"
+					resetTime="-90"
+					accuracyAdd="+75"
+					critChanceAdd="+25"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-250"
+					maxAimTime2="-350"
+					resetTime="-100"
+					accuracyAdd="+100"
+					critChanceAdd="+35"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-350"
+					maxAimTime2="-300"
+					resetTime="-100"
+					accuracyAdd="+90"
+					critChanceAdd="+25"
+				/>
+			</AttackTypeModifier>
+		</Params>
+		</Scope>
+
+	<Scope name="DMR_Leupold_Mk4_F" unlockCost="0"
+		   inventoryBinding="PrimaryWeaponScope"
+			tooltip="Leupold 3.5-10X"
+			description="@scope_leupold_mk4_desc"
+			img="data/models/weapons/attachments/lro_mk4_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_dmr_mk4.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/scope_lromk4.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-2.5" turnSpeedModifierPercent="-6"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+200"
+					reloadEmptyTime="+200"
+					readyTime="+60"
+					guardTime="+20"
+					changeInTime="+200"
+					changeOutTime="+80"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-110"
+					resetTime="-15"
+					accuracyAdd="+15"
+					critChanceAdd="+12"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-130"
+					maxAimTime2="-230"
+					resetTime="-90"
+					accuracyAdd="+75"
+					critChanceAdd="+25"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-250"
+					maxAimTime2="-350"
+					resetTime="-100"
+					accuracyAdd="+100"
+					critChanceAdd="+35"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-350"
+					maxAimTime2="-300"
+					resetTime="-100"
+					accuracyAdd="+90"
+					critChanceAdd="+25"
+				/>
+			</AttackTypeModifier>
+		</Params>
+		</Scope>
+
+
+<!-- SU-279 ECOS-O/DAGR -->
+	<Scope name="DMR_ECOS_18" unlockCost="6"
+	   inventoryBinding="PrimaryWeaponScope"
+		tooltip="Leupold Mark 6 3-18x"
+		description="@scope_leupold_mk6_desc"
+		img="data/models/weapons/attachments/usf_scope_dmr18_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_dmr18.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/scope_lromk6_3_18.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_scope_mount.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_t1.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_t1.dds"/>
+
+		<MobilityModifiers moveSpeedModifierPercent="-3" turnSpeedModifierPercent="-6"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+190"
+					reloadEmptyTime="+190"
+					readyTime="+60"
+					guardTime="+20"
+					changeInTime="+200"
+					changeOutTime="+80"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="1" maxRange="7">
+				<AddTo
+					minAimTime2="-60"
+					maxAimTime2="-140"
+					resetTime="-15"
+					accuracyAdd="+15"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-110"
+					resetTime="-15"
+					accuracyAdd="+17"
+					critChanceAdd="+14"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-130"
+					maxAimTime2="-230"
+					resetTime="-90"
+					accuracyAdd="+85"
+					critChanceAdd="+35"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-250"
+					maxAimTime2="-350"
+					resetTime="-100"
+					accuracyAdd="+100"
+					critChanceAdd="+40"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-350"
+					maxAimTime2="-300"
+					resetTime="-100"
+					accuracyAdd="+100"
+					critChanceAdd="+40"
+				/>
+			</AttackTypeModifier>
+		</Params>
+	</Scope>
+
+
+
+	<!-- Schimdt & Bender PM 5-25x-->
+			<Scope name="Sniper_S&B_25" unlockCost="5"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Schmidt & Bender 5-25x"
+			description="@scope_sb_pm_desc"
+			img="data/models/weapons/attachments/pm_lro_5_25_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_sniper.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/scope_lropm5_25.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_doctor.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_scope_mount.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_reflex_doctor_hood.khm" attachSlot="ReflexMount2" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_reflex.dds"/>
+
+				<MobilityModifiers moveSpeedModifierPercent="-3.2" turnSpeedModifierPercent="-4"/>
+				<ConcealmentModifier add="-1"/>
+				<Params>
+					<EquipmentModifier>
+						<AddTo
+							reloadTime="+190"
+							reloadEmptyTime="+190"
+							readyTime="+60"
+							guardTime="+20"
+							changeInTime="+200"
+							changeOutTime="+80"
+				/>
+					</EquipmentModifier>
+
+					<AttackTypeModifier minRange="7" maxRange="15">
+						<AddTo
+							minAimTime2="-40"
+							maxAimTime2="-110"
+							resetTime="-15"
+							accuracyAdd="+17"
+							critChanceAdd="+14"
+				/>
+					</AttackTypeModifier>
+
+					<AttackTypeModifier minRange="15" maxRange="25">
+						<AddTo
+							minAimTime2="-130"
+							maxAimTime2="-230"
+							resetTime="-90"
+							accuracyAdd="+85"
+							critChanceAdd="+35"
+				/>
+					</AttackTypeModifier>
+
+					<AttackTypeModifier minRange="25" maxRange="50">
+						<AddTo
+							minAimTime2="-250"
+							maxAimTime2="-350"
+							resetTime="-100"
+							accuracyAdd="+100"
+							critChanceAdd="+45"
+				/>
+					</AttackTypeModifier>
+
+					<AttackTypeModifier minRange="50" maxRange="100">
+						<AddTo
+							minAimTime2="-350"
+							maxAimTime2="-300"
+							resetTime="-100"
+							accuracyAdd="+100"
+							critChanceAdd="+50"
+				/>
+					</AttackTypeModifier>
+				</Params>
+				</Scope>
+
+	<!-- Nightforce ATACR 7-35x-->
+			<Scope name="Sniper_atacr_35" unlockCost="5"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="Nightforce ATACR 7-35x"
+			description="@scope_atacr_735_desc"
+			img="data/models/weapons/attachments/usf_scope_abomination_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_sniper_2.khm" attachSlot="optics_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_sniper_2.dds"/>
+
+
+				<MobilityModifiers moveSpeedModifierPercent="-3.2" turnSpeedModifierPercent="-4"/>
+				<ConcealmentModifier add="-1"/>
+				<Params>
+					<EquipmentModifier>
+						<AddTo
+							reloadTime="+190"
+							reloadEmptyTime="+190"
+							readyTime="+60"
+							guardTime="+20"
+							changeInTime="+200"
+							changeOutTime="+80"
+				/>
+					</EquipmentModifier>
+
+					<AttackTypeModifier minRange="7" maxRange="15">
+						<AddTo
+							minAimTime2="-40"
+							maxAimTime2="-110"
+							resetTime="-15"
+							accuracyAdd="+17"
+							critChanceAdd="+14"
+				/>
+					</AttackTypeModifier>
+
+					<AttackTypeModifier minRange="15" maxRange="25">
+						<AddTo
+							minAimTime2="-130"
+							maxAimTime2="-230"
+							resetTime="-90"
+							accuracyAdd="+85"
+							critChanceAdd="+35"
+				/>
+					</AttackTypeModifier>
+
+					<AttackTypeModifier minRange="25" maxRange="50">
+						<AddTo
+							minAimTime2="-250"
+							maxAimTime2="-350"
+							resetTime="-100"
+							accuracyAdd="+100"
+							critChanceAdd="+45"
+				/>
+					</AttackTypeModifier>
+
+					<AttackTypeModifier minRange="50" maxRange="100">
+						<AddTo
+							minAimTime2="-350"
+							maxAimTime2="-300"
+							resetTime="-100"
+							accuracyAdd="+100"
+							critChanceAdd="+50"
+				/>
+					</AttackTypeModifier>
+				</Params>
+				</Scope>
+
+
+
+
+	<!-- END MOCKUPS -->
+
+
+
+
+	<!-- SOVIET OPTICS -->
+
+	<!-- Kobra red dot-->
+
+	<Scope name="usf_Kobra" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@scope_usf_kobra_name"
+			description="@scope_usf_kobra_desc"
+			img="data/models/weapons/attachments/kobra_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_kobra.khm" attachSlot="scope_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_kobra.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+50"
+					reloadEmptyTime="+50"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-40"
+					resetTime="-50"
+					accuracyAdd="+50"
+					critChanceAdd="+2"
+
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-40"
+					maxAimTime2="-130"
+					resetTime="-80"
+					accuracyAdd="+15"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-130"
+					maxAimTime2="-50"
+					resetTime="-30"
+					accuracyAdd="+15"
+					critChanceAdd="+1"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-20"
+					accuracyAdd="+7"
+					critChanceAdd="+1"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-20"
+					maxAimTime2="0"
+					accuracyAdd="+3"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+	<!-- RPG IRON SIGHT -->
+	<Scope name="usf_rpgironsight" unlockCost="0"
+		inventoryBinding="PrimaryWeaponScope"
+		tooltip="@scope_usf_rpgironsight_name"
+		description="@scope_usf_rpgironsight_desc"
+		img="data/models/weapons/attachments/iron_sights_ui.dds"
+		>
+
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+0"
+					reloadEmptyTime="+0"
+					readyTime="+0"
+					guardTime="+0"
+				/>
+			</EquipmentModifier>
+
+
+		</Params>
+	</Scope>
+
+
+	<!-- PGO-7 -->
+
+	<Scope name="usf_PGO7" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@scope_usf_pgo7_name"
+			description="@scope_usf_pgo7_desc"
+			img="data/models/weapons/attachments/usf_scope_pgo7_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_pgo7.khm" attachSlot="scope_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_pgo7.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="-2"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+110"
+					reloadEmptyTime="+110"
+					readyTime="+240"
+					guardTime="+150"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="+90"
+					maxAimTime2="+80"
+					resetTime="+45"
+					critChanceAdd="-8"
+				/>
+			</AttackTypeModifier>
+
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-50"
+					maxAimTime2="-150"
+					resetTime="-50"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-120"
+					maxAimTime2="-120"
+					resetTime="-50"
+					accuracyAdd="+40"
+					critChanceAdd="+12"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-125"
+					maxAimTime2="-80"
+					resetTime="-50"
+					accuracyAdd="+12"
+					critChanceAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="+8"
+					maxAimTime2="+11"
+					resetTime="+0"
+					accuracyAdd="-12"
+					critChanceAdd="+0"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+
+	<!--PSO-1-->
+
+	<Scope name="usf_pso1" unlockCost="0"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@scope_pso1_name"
+			description="@scope_pso1_desc"
+			img="data/models/weapons/attachments/pso_1_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/usf_scope_pso1.khm" attachSlot="scope_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_scope_pso1.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="-3"/>
+
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+100"
+					reloadEmptyTime="+150"
+					readyTime="+40"
+					guardTime="+20"
+					changeInTime="+150"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-30"
+					maxAimTime2="-110"
+					resetTime="-15"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-110"
+					maxAimTime2="-120"
+					resetTime="-40"
+					accuracyAdd="+50"
+					critChanceAdd="+15"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-120"
+					maxAimTime2="+50"
+					resetTime="-50"
+					accuracyAdd="+50"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="50"
+					maxAimTime2="100"
+					resetTime="-50"
+					accuracyAdd="+41"
+					critChanceAdd="+6"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+
+	<!--PK AS-->
+	<Scope name="usf_pkas" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@scope_pkas_name"
+			description="@scope_pkas_desc"
+			img="data/models/weapons/attachments/pk_as_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/pk_as.khm" attachSlot="scope_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/pk_as.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+100"
+					reloadEmptyTime="+150"
+					readyTime="+10"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="0" maxRange="7">
+				<AddTo
+					minAimTime2="-60"
+					maxAimTime2="-60"
+					resetTime="-60"
+					accuracyAdd="+50"
+					critChanceAdd="+2"
+
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-60"
+					maxAimTime2="-140"
+					resetTime="-100"
+					accuracyAdd="+10"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-140"
+					maxAimTime2="-100"
+					resetTime="-20"
+					accuracyAdd="+10"
+					critChanceAdd="+1"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-20"
+					accuracyAdd="+5"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="-20"
+					maxAimTime2="-10"
+					accuracyAdd="+2"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+
+<!--PO 3.5-->
+
+	<Scope name="usf_po35" unlockCost="2"
+			inventoryBinding="PrimaryWeaponScope"
+			tooltip="@scope_po35_name"
+			description="@scope_po35_desc"
+			img="data/models/weapons/attachments/po35_ui.dds"
+		>
+		<RenderObject3D model="data/models/weapons/attachments/po35.khm" attachSlot="scope_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/po35.dds"/>
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="-5"/>
+		<ConcealmentModifier add="-1"/>
+		<Params>
+			<EquipmentModifier>
+				<AddTo
+					reloadTime="+200"
+					reloadEmptyTime="+300"
+					readyTime="+50"
+					guardTime="+25"
+					changeInTime="+200"
+					changeOutTime="+100"
+				/>
+			</EquipmentModifier>
+
+			<AttackTypeModifier minRange="7" maxRange="15">
+				<AddTo
+					minAimTime2="-25"
+					maxAimTime2="-100"
+					resetTime="-60"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="15" maxRange="25">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="-100"
+					resetTime="-60"
+					accuracyAdd="+40"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="25" maxRange="50">
+				<AddTo
+					minAimTime2="-100"
+					maxAimTime2="50"
+					resetTime="-30"
+					accuracyAdd="+35"
+					critChanceAdd="+4"
+				/>
+			</AttackTypeModifier>
+
+			<AttackTypeModifier minRange="50" maxRange="100">
+				<AddTo
+					minAimTime2="50"
+					maxAimTime2="150"
+					resetTime="-20"
+					accuracyAdd="+20"
+					critChanceAdd="+10"
+				/>
+			</AttackTypeModifier>
+
+		</Params>
+	</Scope>
+
+
+</Equipment>

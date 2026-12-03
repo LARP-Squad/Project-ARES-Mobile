@@ -1,0 +1,259 @@
+<Sounds>
+
+
+	<Pack name="male_very_usf_commando_nwa"	channel="voice">
+
+		<Sound ID="VOX_TRPR_ABORT" 					Path="data/sounds/voice/usf_commando_nwa/vox_trpr_01_abort.wav" />
+		<Sound ID="VOX_TRPR_BOMB_DEFUSED" 			Path="data/sounds/voice/usf_commando_nwa/vox_commando_bombDefused_01.wav" />
+		<Sound ID="VOX_TRPR_BOMB_DEFUSING" 			Path="data/sounds/voice/usf_commando_nwa/vox_commando_bombDefusing_01.wav" />
+		<Sound ID="VOX_TRPR_BOMB_LOCATED">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_bombLocated_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_bombLocated_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_bombLocated_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_bombLocated_04.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_CANT" preload="true">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_no_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_no_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_no_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_no_04.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_CIV_DOWN" 				Path="data/sounds/voice/usf_commando_nwa/vox_commando_civDown_01.wav" />
+		<Sound ID="VOX_TRPR_CLEAR">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_clear_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_clear_02.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_COMPROMISED" 			Path="data/sounds/voice/usf_commando_nwa/vox_commando_damIt_01.wav" />
+		<Sound ID="VOX_TRPR_DOOR_LOCKED" 			Path="data/sounds/voice/usf_commando_nwa/vox_trpr_01_door_locked.wav" />
+		<Sound ID="VOX_TRPR_DOOR_UNLOCKED" 			Path="data/sounds/voice/usf_commando_nwa/vox_trpr_01_door_unlocked.wav" />
+		<Sound ID="VOX_DYING" preload="true">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_death_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_death_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_death_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_death_04.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_death_05.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_death_06.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_death_07.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_death_08.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_EVID_DESTR">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_evid_destr_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_evid_destr_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_evid_destr_03.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_EYESONTARGET" 			Path="data/sounds/voice/usf_commando_nwa/vox_commando_eyesTarget.wav" />
+		<Sound ID="VOX_TRPR_FREEZE">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_vipFlee_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_vipHandcuff_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_vipFlee_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_vipFlee_03.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_GEAR_CHARGE_PLACE" 		Path="data/sounds/voice/usf_commando_nwa/vox_commando_plantCharge_01.wav" />
+		<Sound ID="VOX_TRPR_GEAR_CHARGE_RDY">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_breach_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_breach_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_breach_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_breach_04.wav" />
+		</Sound>
+		<Sound ID="VOX_GEAR_FLASH">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_flashOut_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_flashOut_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_flashOut_03.wav" />
+		</Sound>
+		<Sound ID="VOX_GEAR_FRAG">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_fragOut_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_fragOut_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_fragOut_03.wav" />
+		</Sound>
+		<Sound ID="VOX_GEAR_SMOKE">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_smokeOut_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_smokeOut_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_smokeOut_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_smokeOut_04.wav" />
+		</Sound>
+		<Sound ID="VOX_GEAR_MOLOTOV">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_molotov_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_molotov_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_molotov_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_molotov_04.wav" />
+		</Sound>
+
+		<Sound ID="VOX_TRPR_GEAR_TAZER" 			Path="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gear_tazer.wav" />
+		<Sound ID="VOX_TRPR_GOCODE_ALFA">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_alfa_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_alfa_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_alfa_03.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_GOCODE_BRAVO">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_bravo_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_bravo_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_bravo_03.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_GOCODE_CHARLIE">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_charlie_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_charlie_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_charlie_03.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_GOCODE_DELTA">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_delta_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_delta_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_gocode_delta_03.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_HANDCUFF">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_vipHandcuff_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_yala_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_fxckOff_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_yala_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_vipHandcuff_02.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_HOLDING">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_holdin_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_holdin_02.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_HOST_DOWN" 				Path="data/sounds/voice/usf_commando_nwa/vox_commando_civDown_01.wav" />
+		<Sound ID="VOX_TRPR_HOST_GETDOWN" 			Path="data/sounds/voice/usf_commando_nwa/vox_trpr_01_host_getdown.wav" />
+		<Sound ID="VOX_TRPR_COME">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_come_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_yala_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_yala_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_stop_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_stop_02.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_WAIT">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_yala_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_vipFlee_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_no_01.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_INJURED" preload="true">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_injured_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_injured_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_injured_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_injured_04.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_injured_05.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_injured_06.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_injured_07.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_MANDOWN">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_manDown_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_manDown_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_manDown_03.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_MOVING">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/esp_vox_trooper_moving_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/esp_vox_trooper_moving_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/esp_vox_trooper_moving_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/esp_vox_trooper_moving_04.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/esp_vox_trooper_moving_05.wav" />
+		</Sound>
+
+<!--
+		<Sound ID="VOX_TRPR_NOTANGOS">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_notangos_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_notangos_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_notangos_03.wav" />
+		</Sound>
+-->
+		<Sound ID="VOX_TRPR_ONTARGET">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_ontarget_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_ontarget_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_ontarget_03.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_ORDERS">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_orders_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_orders_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_orders_03.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_POSITION" 				Path="data/sounds/voice/usf_commando_nwa/vox_trpr_01_position_01.wav" />
+		<Sound ID="VOX_TRPR_PUMP" 					Path="data/sounds/voice/usf_commando_nwa/vox_trpr_01_pump_01.wav" />
+		<Sound ID="VOX_RELOAD">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_reload_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_reload_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_reload_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_reload_04.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_ROGER">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_ok_04.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_ok_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_ok_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_ok_01.wav" />
+		</Sound>
+		<Sound ID="VOX_TANGODOWN">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_tangoDown_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_tangoDown_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_tangoDown_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_tangoDown_04.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_tangoDown_05.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_TARGET">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_target_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_target_02.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_VIP_DEAD">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_vipDown_01.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_TIME_TO_GO">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_missionEnd_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_missionEnd_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_missionEnd_03.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_GO_GO_GO">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_ready_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_thereWeGo_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_gogogo_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_gogogo_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_gogogo_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_gogogo_04.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_gogogo_05.wav" />
+
+		</Sound>
+		<Sound ID="VOX_TRPR_DONE_HERE">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_doneHere_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_doneHere_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_doneHere_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_doneHere_04.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_doneHere_05.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_doneHere_06.wav" />
+		</Sound>
+
+		<Sound ID="VOX_TRPR_SUSP_SEC">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_vipFlee_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_vipHandcuff_02.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_TARGET_SEC">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_doneHere_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_doneHere_03.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_doneHere_06.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_gogogo_05.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_ok_04.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_HOST_SEC">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_ready_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_thereWeGo_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_civSecured_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_civSecured_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_civSecured_03.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_INTEL_SEC">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_intel_sec_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_intel_sec_02.wav" />
+		</Sound>
+		<Sound ID="VOX_TRPR_CIV_SEC">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_ready_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_thereWeGo_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_civSecured_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_commando_civSecured_02.wav" />
+		</Sound>
+
+		<Sound ID="VOX_TRPR_EVID_SEC">
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_evid_sec_01.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_evid_sec_02.wav" />
+			<Path 									name="data/sounds/voice/usf_commando_nwa/vox_trpr_01_evid_sec_03.wav" />
+		</Sound>
+
+		<Sound ID="VOX_VIP_ACTIVATED">
+			<Path 									name="data/sounds/voice/others/FO_VOICE_HSTGEM_5.wav" />
+		</Sound>
+	</Pack>
+
+
+</Sounds>

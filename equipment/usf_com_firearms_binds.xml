@@ -1,0 +1,483 @@
+<Equipment>
+
+	<!--
+
+Reminder classes
+
+com1, com5, com9 -> Team Leaders
+com2, com6, com10 -> MG gunners
+com3, com7, com11 -> Grenadiers
+com4, com8, com12 -> Riflemen
+
+-->
+
+	<!-- M16A2 -->
+	<Bind eqp="com_M16">
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com11"/>
+		<to name="com12"/>
+
+
+		<to name="556FMJM855_M4A1"/>
+
+        <to name="IronSights"/>
+	</Bind>
+
+	<Bind eqp="com_M16_m203">
+		<to name="com3"/>
+		<to name="com7"/>
+		<to name="com11"/>
+
+		<to name="556FMJM855_M4A1"/>
+
+        <to name="IronSights"/>
+	</Bind>
+
+	<!-- M4A1 -->
+	<Bind eqp="com_M4">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+
+		<to name="556FMJM855_M4A1"/>
+
+        <to name="usf_CarryHandle"/>
+        <to name="usf_comp2"/>
+	<to name="usf_Eotech_553_Black"/>
+		<to name="usf_ACOG_TA01"/>
+
+
+	</Bind>
+
+	<Bind eqp="com_M4_Sup">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+
+		<to name="556FMJM855_M4GLSSCSup"/>
+
+        <to name="usf_CarryHandle"/>
+        <to name="usf_comp2"/>
+	<to name="usf_Eotech_553_Black"/>
+	<to name="usf_ACOG_TA01"/>
+
+	</Bind>
+
+	<!-- M4A1 M203 -->
+	<Bind eqp="com_M4_m203">
+		<to name="com1"/>
+		<to name="com5"/>
+		<to name="com9"/>
+
+		<to name="556FMJM855_M4A1"/>
+
+		<to name="usf_CarryHandle"/>
+                <to name="usf_comp2"/>
+	        <to name="usf_Eotech_553_Black"/>
+		<to name="usf_ACOG_TA01"/>
+
+
+	</Bind>
+
+	<Bind eqp="com_M4_m203_Sup">
+		<to name="com1"/>
+		<to name="com5"/>
+		<to name="com9"/>
+
+		<to name="556FMJM855_M4GLSSCSup"/>
+
+		<to name="usf_CarryHandle"/>
+		<to name="usf_ACOG_TA01"/>
+		<to name="usf_Eotech_553_Black"/>
+	<to name="usf_comp2"/>
+
+	</Bind>
+
+	<!-- VHS-K2 -->
+	<Bind eqp="sfg_vhsk2">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+
+		<to name="556FMJM855_M4A1"/>
+
+		<to name="IronSights"/>
+		<to name="usf_comp2"/>
+	        <to name="usf_Eotech_553_Black"/>
+		<to name="usf_ACOG_TA01"/>
+
+	</Bind>
+
+
+	<Bind eqp="sfg_vhsk2_Sup">
+		<to name="com1"/>
+		<to name="com5"/>
+		<to name="com9"/>
+
+		<to name="556FMJM855_M4GLSSCSup"/>
+
+		<to name="IronSights"/>
+                <to name="usf_comp2"/>
+	        <to name="usf_Eotech_553_Black"/>
+		<to name="usf_ACOG_TA01"/>
+
+
+
+	</Bind>
+
+
+
+
+	<!--AKM-->
+
+	<Bind eqp="com_akm">
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+
+		<to name="usf_M43SU_762x39_AKM"/>
+		<to name="usf_Type56CH_762x39_AKM"/>
+		<to name="usf_M67YU_762x39_AKM"/>
+		<to name="usf_SakoM43FN_762x39_AKM"/>
+
+		<to name="IronSightsAK"/>
+		<to name="usf_PGO7"/>
+
+	</Bind>
+
+
+	<Bind eqp="com_akm_coolKid">
+
+		<to name="com1"/>
+		<to name="com5"/>
+		<to name="com9"/>
+
+
+		<to name="usf_M43SU_762x39_AKM"/>
+		<to name="usf_Type56CH_762x39_AKM"/>
+		<to name="usf_M67YU_762x39_AKM"/>
+		<to name="usf_SakoM43FN_762x39_AKM"/>
+
+		<to name="IronSightsAK"/>
+		<to name="usf_po35"/> <!-- Vanilla optics -->
+		<to name="usf_PGO7"/>
+		<to name="usf_pso1"/>
+
+	</Bind>
+
+
+	<!--AMD65-->
+
+
+	<Bind eqp="com_AMD65M_basic">
+
+		<to name="usf_M43SU_762x39_AMD"/>
+		<to name="usf_Type56CH_762x39_AMD"/>
+		<to name="usf_M67YU_762x39_AMD"/>
+		
+
+		<to name="IronSightsAK"/>
+		<to name="usf_pkas"/>
+		<to name="usf_Kobra"/>
+
+		<to name="com1"/>
+		<to name="com5"/>
+		<to name="com9"/>
+		<to name="com4"/>
+		<to name="com8"/>
+		<to name="com12"/>
+
+	</Bind>
+
+	<Bind eqp="com_AMD65M_kit">
+
+		<to name="usf_M43SU_762x39_AMD"/>
+		<to name="usf_Type56CH_762x39_AMD"/>
+		<to name="usf_M67YU_762x39_AMD"/>
+		
+
+		<to name="IronSightsAK"/>
+		<to name="usf_comp2"/>
+		<to name="Eotech_EXPS3"/>
+		<to name="usf_Eotech_553_Black"/>
+		<to name="Eotech_EXPS3_Mag"/>
+
+
+
+	</Bind>
+
+
+
+	<!-- AR-M1 -->
+
+	<Bind eqp="com_762_arm1_kit">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+
+		<to name="usf_M43SU_762x39_AKM"/>
+		<to name="usf_Type56CH_762x39_AKM"/>
+		<to name="usf_M67YU_762x39_AKM"/>
+		<to name="usf_SakoM43FN_762x39_AKM"/>
+
+		<to name="IronSightsAK"/>
+		<to name="usf_Kobra"/> 
+		<to name="usf_pso1"/>
+		<to name="usf_comp2"/>
+	    <to name="usf_Eotech_553_Black"/>
+
+	</Bind>
+
+
+
+<!--		M70B		-->
+
+
+	<Bind eqp="com_zas_m70b">
+		<to name="com3"/>
+		<to name="com7"/>
+		<to name="com11"/>
+		<to name="com4"/>
+		<to name="com8"/>
+		<to name="com12"/>
+
+		<to name="usf_M43SU_762x39_M70"/>
+		<to name="usf_Type56CH_762x39_M70"/>
+		<to name="usf_M67YU_762x39_M70"/>
+		<to name="usf_SakoM43FN_762x39_M70"/>
+
+		<to name="IronSightsAK"/>
+	</Bind>
+
+
+
+
+
+
+
+	<!--Machine-guns-->
+
+
+	<Bind eqp="com_rpk">
+		<to name="com2"/>
+		<to name="com6"/>
+		<to name="com10"/>
+
+		<to name="762x39FMJM43_RPKNWS"/>
+		<to name="usf_Type56CH_762x39_RPK"/>
+
+		<to name="IronSights"/>
+		<to name="usf_po35"/>
+		<to name="PSO1"/>
+
+	</Bind>
+
+	<Bind eqp="com_pkm">
+		<to name="com2"/>
+		<to name="com6"/>
+		<to name="com10"/>
+
+		<to name="762R57N323_PKPCIA"/>
+		<to name="762RAP7N13_PKPCIA"/>
+		<to name="usf_762RT7T2M_PKM"/>
+
+		<to name="IronSights"/>
+		<to name="usf_pkas"/>
+		<to name="usf_po35"/>
+	</Bind>
+
+
+	<Bind eqp="com_m249_para">
+
+		<to name="com2"/>
+		<to name="com6"/>
+		<to name="com10"/>
+
+
+		<to name="556FMJM855_M249SPW"/>
+
+		<to name="IronSights"/>
+        <to name="usf_comp2"/>
+	    <to name="usf_Eotech_553_Black"/>
+		<to name="MGOM145"/>
+		<to name="usf_ACOG_TA01"/>
+
+	</Bind>
+
+
+
+	<!-- Launchers -->
+
+	<Bind eqp="usf_rpg7">
+
+		<to name="com3"/>
+		<to name="com7"/>
+		<to name="com11"/>
+
+		<to name="usf_pgl7"/>
+
+		<to name="usf_rpgironsight"/>
+		<to name="usf_PGO7"/>
+
+	</Bind>
+
+
+
+
+
+
+
+
+
+
+	<!-- Handguns -->
+
+	<Bind eqp="com_star_bm">
+
+		<to name="com1"/>
+
+
+
+		<to name="919FMJM882_M9 Pistol"/>
+		<to name="919JHPM1153_Handgun"/>
+
+		<to name="IronSights_Pistol1911"/>
+	</Bind>
+
+
+	<Bind eqp="com_M9_Pistol">
+	    <to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+
+
+
+		<to name="919FMJM1152_Handgun"/>
+		<to name="919JHPM1153_Handgun"/>
+
+
+		<to name="IronSights_Pistol"/>
+	</Bind>
+
+	<Bind eqp="com_G17Gen4_Pistol">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+
+
+
+		<to name="919FMJM882_G19X Pistol"/>
+		<to name="919JHPM1153_Handgun"/>
+
+		<to name="IronSights_Pistol"/>
+	</Bind>
+
+	<Bind eqp="usf_skorpion">
+
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+
+		<to name="usf_765x17FMJ_vz61"/>
+		<to name="usf_765x17JHP_vz61"/>
+
+		<to name="IronSights_ConcealedSMG"/>
+	</Bind>
+
+	<Bind eqp="com_TT33">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+
+
+
+		<to name="usf_762x25_TT_AKBS"/>
+		<to name="usf_762x25_TT_FMJ"/>
+
+		<to name="IronSights_Pistol"/>
+	</Bind>
+
+</Equipment>

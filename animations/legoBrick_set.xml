@@ -1,0 +1,22 @@
+<AnimationSets>
+
+
+	<AnimationSet name="bino" inherit="rifle">
+		
+		<Animation handle="change_out" name="binoAirStrike_down" />
+		<Animation handle="change_in" name="binoAirStrike_stand" />
+
+		<Animation handle="lowerweapon" name="binoAirStrike_idle" />
+		<Animation handle="raiseweapon" name="binoAirStrike_idle" />
+		
+		<Animation handle="fire" name="binoAirStrike_nod" />
+		<Animation handle="idle" name="binoAirStrike_idle" />
+	</AnimationSet>
+	
+
+
+
+
+
+
+</AnimationSets>

@@ -1,0 +1,188 @@
+@firearm_Sup_desc=Contrary to what Hollywood shows you, Suppressors aren’t meant to silence the weapon entirely; but rather to reduce your weapon signature, and make sure you still have operational ears, not hearing a flashbang in your head 24/7.
+
+@usf_Mk18Mod1_name=MK18 MOD 1
+@usf_Mk18Mod1_desc=The MK18 MOD 1 with its distinct profile has been used by everyone from SEAL teams and ODA's to larpers on the flat range.
+@usf_Mk18Mod1_sup_name=MK18 MOD 1 Suppressed
+@usf_Mk18Mod1_sup_desc=While definitely not hearing safe on a barrel this short, the suppresor does a great job at signature reduction, and is still shorter than an unsuppressed 14.5" gun.
+
+@usf_M4BlockII_name=M4A1 SOPMOD Block II
+@usf_M4BlockII_desc=An M4A1 with a DD RIS II from the SOPMOD BLOCK II program, this puppy is fairly accurate, and can even be pressed into a DMR role if you need to reach out and touch someone at 600 yards.
+@usf_M4BlockII_sup_name=M4A1 Block II Suppressed
+@usf_M4BlockII_sup_desc=If you ever thought your M4 wasn't long enough, go ahead and add a suppressor for lower signature but more weight and length.
+@usf_M4BlockII_fsp_desc=An M4A1 with the new DD RIS II FSP from the SOPMOD BLOCK II program, this puppy is more accurate than you are, and can even be pressed into a DMR role if you need to reach out and touch someone at 600 yards.
+@usf_M4BlockII_fsp_sup_desc=While other branches are all going with the non-FSP version of the Block II, SF ODA's still enjoy having the FSP version with the SOCOM profile barrel. Add a suppressor to the end, and you get yourself a  pseudo-DMR.
+
+@usf_firearm_m4_gl_name=M4A1 M203 GL
+@usf_firearm_m4_gl_desc=Hang a frickin grenade launcher under your already heavy rifle, so you can now work out while you shoot.
+
+@usf_firearm_m4_gl_sup_name=M4A1 M203 SD
+@usf_firearm_m4_gl_sup_desc=Congratulations! Your M4 is now the weight of a SAW, but nobody ever said no to having Mr. 40 mike-mike around in a firefight, and the suppressor takes a bit off the noise.
+
+@usf_firearm_m4_gl_2_name=M4A1 M320 GL
+@usf_firearm_m4_gl_2_desc=In 2006 Heckler & Koch was awarded a US Army contract for a new detachable underslung grenade launcher based on the AG36. Fielded in 2009 by the Army, and later the rest of armed forces.
+
+@usf_firearm_m4_urgi145_name=M4A1 URG-I 14.5"
+@usf_firearm_m4_urgi145_desc=The government has finally caught up with the midlength gas/free-floating M-LOK craze, and the URG-I is the final result. The URG-I has many improvements over the M4 Block II program, most notably the MK16 rail.
+
+@usf_firearm_m4_urgi145_sup_name=URG-I 14.5" Suppressed
+@usf_firearm_m4_urgi145_sup_desc=With recce rifles being all the rage these days, having a suppressed 14.5 earns you instant clout levels on Instagram.
+
+@usf_firearm_m4_urgi115_name=M4A1 URG-I 11.5"
+@usf_firearm_m4_urgi115_desc=The new 11.5" hotness from Geissele has been gradually replacing the venerable 10.3" MK18. With increased barrel length comes greater dwell time, which makes for a more reliable short barrel rifle.
+
+@usf_firearm_m4_urgi115_sup_name=URG-I 11.5" Suppressed
+@usf_firearm_m4_urgi115_sup_desc=Testing has shown that 11.5" provides a great balance between length, velocity, and reliabilty, and is still handy enough to maneuver in close quarters when suppressed.
+
+@usf_firearm_m4_urgi103_name=M4A1 URG-I 10.3"
+@usf_firearm_m4_urgi103_desc=With the release of 9.3 inch MK16 rails to the public, you are now able to clone a rifle before it's even entered service, which kind of makes these guns a clone of civilian rifles, even though some guys still prefer the DD RIS II MK18, since it won't bend and lose zero when you look at it sideways.
+
+@usf_firearm_m4_urgi103_sup_name=URG-I 10.3" Suppressed
+@usf_firearm_m4_urgi103_sup_desc=While definitely not hearing safe on a barrel this short, the suppresor does a great job at signature reduction, and is still shorter than an unsuppressed 14.5" gun.
+
+@usf_firearm_mk18_raptr_name=MK18 RAPTR
+@usf_firearm_mk18_raptr_desc=With numerous complaints about URGI rails bending, AFSOC's procurement have purchased DD RIS III uppers for their rifles instead which transformed into it's own weapon package out right, featuring all of the bell and whistles which Daniel Defense could provide.\n\n...Hey!! What happened to my irons?
+
+@usf_firearm_mk18_raptr_sup_name=MK18 RAPTR Suppressed
+@usf_firearm_mk18_raptr_sup_desc=While definitely not hearing safe on a barrel this short, the suppressor does a great job at signature reduction, and is still shorter than an unsuppressed 14.5" gun.
+
+@firearm_m4_glssc_desc=One of the lesser-known members of the SOPMOD BLOCK II program, the GL/SSC is the shortest length you can go while still retaining the ability to mount a M203. With a 12.5" upper, it strikes a happy balance between your 14.5 M4's and 10.3 MK18's, and was trialed only in small numbers by the 75th Ranger Regiment.
+
+@firearm_mk17_con556_name=MK17 L-Conversion
+@firearm_mk17_con556_desc=At one point, Regiment was convinced that the SCAR platform was the way of the future, and concocted this strange kit to convert Mk17s to shoot 5.56mm.\n\nOur platoon is currently experimenting with these in an automatic rifle role.
+
+@firearm_mk17_con556_sup_name=MK17 L Suppressed
+@firearm_mk17_con556_sup_desc=With it's smooth rate of fire and gas piston design, the SCAR platform is one of the best tools we have for suppressed full-auto work.
+
+@firearm_mk17_con556_sup_desc=Add an AAC SCAR-SD suppressor, since other suppressors will void the warranty from FN if you break it.
+
+@usf_m4_sopmod_1_name=M4A1 SOPMOD Block I
+@firearm_m4_desc=Having been in service since before the start of the GWOT, from the mountains of Tora Bora to riding on horseback with General Dostum, the M4A1 Carbine has seen it all and done it all.\n\nWhile she may seem a bit long in the tooth, the old girl's still got one good one left in her.
+@usf_m4_sopmod_1_sup_name=M4A1 Block I Suppressed
+
+@firearm_m4com_name=M4A1 Carbine
+@firearm_m4com_desc=Having been in US service since 1993 and now passed down to the Nowheraki Armed Forces, the M4A1 Carbine has seen it all and done it all. The rifle sports a heavy SOCOM profile barrel underneath the hood, adding sustainment under heavy fire, and also gets rid of the wonky 3-round burst FCG that some paper-pusher at the pentagon thought was a great idea.
+
+@firearm_m4a1_desc=A replacement for your aging M4 carbines, while she doesn't look much different, the M4A1 carbine sports a heavy SOCOM profile barrel underneath the hood, adding sustainment under heavy fire, and also gets rid of the wonky 3-round burst FCG that some paper-pusher at the pentagon thought was a great idea.
+
+@firearm_m4blk15_desc=Featuring a SOCOM profile heavy barrel for better heat dissipation under longer strings of fire, improved barrel harmonics and better accuracy (according to online myth,) and Block II accesories, the Block 1.5 or "Phased Replacement" still makes for a potent weapon, and is still kept around for its M320-mounting capability.
+
+@firearm_mk17_name=MK17 Mod 0 STD
+@firearm_mk17_desc=The MK17 is a lightweight carbine that provides decent knockdown power with its .308 NATO round.\n\nHowever it does have a mean reputation of eating optics, so don't put your cheapo Chinese scope you paid $150 for on it, and don't forget to watch your hand placement, or the charging handle might take a bite.
+
+@firearm_mk17_sup_name=MK17 STD Suppressed
+@firearm_mk17_sup_desc=Since AAC went out of business, SOCOM has been fielding the new QD-701 suppressors for its MK17 platforms. While it does take the edge of, adding a long, heavy can to the end of a 16' barrel makes it easy to bump into walls in close quarters.
+
+@usf_firearm_mk17cqc_name=MK17 Mod 0 CQC
+@usf_firearm_mk17cqc_desc=With its 13' barrel, the MK17CQC provides decent stopping power, however long range performance does suffer a bit since .308 need velocity to shine.\n\nThe shorter barrel also makes for a pretty big fireball at night, so better hang a can off of it unless you want it to pull double duty as a flashbang indoors.
+
+@firearm_mk17cqc_sup_name=MK17 CQC Suppressed
+@firearm_mk17cqc_sup_desc=Suppressing 7.62mm rifles is no easy task; to do so requires a long and heavy silencer that slows down aiming speed.
+
+@firearm_noveske_devgru_desc=As the newest rifle in use with DEVGRU doesn't even have an offical name yet, poeple have been calling it the "Noveske Navy Rifle" or "Noveske DEVGRU."
+
+@firearm_sig_lvaw_desc=The descendant of SIG's SURG program, also known as the "Black Mamba,' the LVAW (Low Visibility Assault Weapon) provides excellent performance out of a package as small as an unsuppressed MK18.
+
+@firearm_hk416d10rs_smrtano_desc=Developed by Uncle Larry Vickers, who himself was a member of CAG back in the day, the HK416 is extremely reliable because they decided to overgas the fu*k out of this thing, making it recoil slightly more than a regular MK18. Tanodized specifically for CAG with a Geissele SMR rail to match, this is the larper grail gun.
+
+@firearm_hk416d10rs_smrblk_desc=Developed by Uncle Larry Vickers in conjunction with HK, the 416 is extremely reliable because they decided to overgas the fu*k out of this thing. Comes with a black Geissele SMR for the guys that aren't as cool as CAG.
+
+@firearm_hk416d10rs_miblk_desc=Developed by Uncle Larry Vickers in conjunction with HK, the 416 is extremely reliable because they decided to overgas the fu*k out of this thing. Comes with a Midwest Industries M-Lok rail, which contrary to popular belief, has actually held up quite well, and provides a more budget-friendly option for your clone builds.
+
+@firearm_hk416d10rs_quad_desc=The HK416 is a piston-driven rifle that is overgassed as fu*k to ensure maximum reliability, with the OG quad rail so you can use the hashtag #quadrailgang on Instagram.
+
+@firearm_sigmcx_lvaw_desc=The descendant of SIG's submission to the SURG contract, the MCX LVAW provides suppressed .300 blackout power in a package as small as an  unsuppressed MK18.
+
+@firearm_sigmcx_rattler_desc=Another member of the SIG MCX family, the rattler is the smallest of the bunch. With just a mere 5.5" barrel, this little guy is extremely compact, though a bit louder suppressed.
+
+@firearm_mk17cqc_mk13eglm_desc=When you want to carry a short, lightweight hard-hitting carbine, and also want to punch above your weight, then this baby is for you. With a MK13 EGLM hanging underneath your MK17 CQC, you can now be loud and proud.
+
+@firearm_mk17cqc_sup_mk13eglm_desc=A 3-stamp NFA nightmare; it's a good thing that you can play with this baby on the job and not have to worry about that.
+
+@usf_firearm_mk46mod0_name=MK46 MOD 0
+@usf_firearm_mk46mod0_desc=The MK46 Mod 0 is an improved version of the M249 SAW, which has seen upgrades and revisions too many times to count.\n\nWith a adjustable stock and a 4-sided picatinny railed handguard, you can now add lights, lasers and a garden hose to cool it down when you burn through your 100-round ammo box.
+
+@usf_firearm_mk46mod0_sup_name=MK46 MOD 0 Suppressed
+@usf_firearm_mk46mod0_sup_desc=Add a NT4 from KAC to your SAW for quiet suppressive fire. While not the quietest, its deep tone and unbreakable inconel construction makes it at home on a belt-fed.
+
+@usf_firearm_mk46mod1_name=MK46 MOD 1
+@usf_firearm_mk46mod1_desc=An improved model of the MK46 Mod 0 with feedback from operators, the Mod 1 removes the top rail and replaces it with a removable heat shield, and 200-round box magazine.
+
+@firearm_mk46mod1_sup_name=MK46 MOD 1 Suppressed"
+@firearm_mk46mod1_sup_desc=Attach a Surefire RC2 556 suppressor to the front of your SAW when you want to enjoy quiet strings of fire.
+
+@firearm_mk48mod0_name=MK48 MOD 0
+@firearm_mk48mod0_desc=Since US SOF were reluctant to give up their beloved M60's over the big, heavy M240 Bravo, FN came out with the MK48, which is basically an M249 scaled-up to fire the big .308 round.\n\nComes with a quad rail so you can mount all the gadgets you want and a fixed stock for better stability and accuracy.
+
+@firearm_mk48mod1_name=MK48 MOD 1
+@firearm_mk48mod1_desc=Like its little brother the MK46 Mod 1, the MK48 Mod 1 replaces the fixed stock of the mod 0 with an adjustable stock, and removes the top rail so you can change out your barrels if they melt.
+
+@usf_firearm_lamg_name=LAMG
+@usf_firearm_lamg_desc=The latest evolution of Eugene Stoner's "Stoner's Light Machine Gun Concept,"\n\nThe Light Assault Machine Gun is extremely lightweight, coming in at a mere 11 pounds, and was the culmination of years of partnership between Stoner and Reed Knight.
+de
+
+@firearm_lamg_sup_name=LAMG/556 RC2
+@firearm_lamg_sup_desc=While not officially issued by any branch of the military, it has seen limited use within USASOC, most notably by both the 75th Ranger Regiment and the Green Berets.
+
+@usf_firearm_M240_name=M240
+@usf_firearm_M240_desc=Thankfully your invisible assistant gunner has tagged along to help manage this beast.\n\nLinking ammo belts together straight out of the can and utilizing the gun's quick-change barrel, a company gun team can keep the 240 chugging away all day.
+
+@firearm_m72law_desc=Having seen service from the jungles of Vietnam to the mountains of Afghanistan, the M72 LAW packs a 66mm High-Explosive Anti-Tank warhead that can punch holes in walls and thin-skinned technicals alike.
+
+@firearm_m110_sass_name=M110 SASS
+@firearm_m110_sass_desc=Fielded as a replacement to the bolt-action M24 SWS, the M110 designed and built by the famed Knight's Armament Company provides quick semi-auto fire with astonishing accuracy.
+
+@firearm_m110_sass_sup_name=M110 Suppressed
+@firearm_m110_sass_sup_desc=Using the iconic MK11 suppressor from Knight's Armament, this combination will permit you to take a few shots without being discovered by bad guys.
+
+@firearm_mk11mod0_desc=Derived from the SR25 made by KAC, the MK11 Mod 0 was a long-time favorite of special operations units, most notably Delta in the early 2000's and Navy SEAL's on the Captain Phillips raid.
+
+@firearms_m240l_gpmg_desc=Responsible for the immediate fire support of a ranger platoon, the updated Lima version of the M240 sports titanium receivers and hardware, lightening the load, and allowing you to carry more ammo.
+
+@usf_M107_name=M107A1
+@usf_M107_desc=With the world-famous 'light fifty' and a full magazine of multipurpose ammo, cover is a thing of the past; get those rounds on target no matter what stands in the way.\n\nBe advised that your men won't fire a weapon like this without explicit orders, and it's not exactly a room cleaner.
+@menu_game_barrett_ttip=Clear to engage
+@menu_game_barrett_ttip_none=Out of ammo
+
+@silencer_aac_scarsd_desc=With AAC's SCAR-SD suppressor listed as the official suppressor for the FN-SCAR family, you don't have to worry about voiding your warranty just because you added a can to your rifle even though it comes standard with a suppressor mount for a flash hider.
+
+@silencer_kac_nt4_desc=The original suppressor of the GWOT, the KAC NT4 may not be the quietest suppressor, but its low tone makes for a pleasant shooting experience. Also, what's not to like about hanging an iconic inconel corn cob of the front of your rifle?
+
+@silencer_sf_rc2_desc= The Surefire SOCOM RC2 suppressor has been proven to significantly cut down on muzzle flash. While not the quietest can, it does make it harder for Terry the Taliban to pin down your position.
+
+@silencer_sf_762rc2_desc=The 7.62 version of the rugged SureFire RC2 suppressor may not be the quietest, but it can definitely handle everything from sniper rifles to machine guns.
+
+@silencer_da_sandmans_desc=Chosen by DEVGRU along with the Noveske rifle, Dead Air has made a name for itself with the extremely versatile 7.62mm Sandman Suppressor.
+
+@silencer_sig_762qd_desc=Paired together with the SIG MCX Rattler, the 762QD can from SIG does an amazing job of taming the noise and flash signature.
+
+@firearm_m320he_name=M320 HE
+@firearm_m320he_desc=Underbarrels are not kosher for High Speed Low Drag action and raise too many eyebrows, but sometimes you just gotta thump some dude in distant cover without bringing the house down on him.\n\nWhatever primary you're carrying, you can always use the launcher slung on your back to lob deadly 40mm frags as needed.
+@firearm_m320hedp_name=M320 HEDP
+@firearm_m320hedp_desc=Underbarrels are not kosher for High Speed Low Drag action and raise too many eyebrows, but sometimes you just gotta thump some dude in distant cover without bringing the house down on him.\n\nWhatever primary you're carrying, you can always use the launcher slung on your back to lob deadly 40mm frags as needed.
+
+@usf_firearm_mp7_name=MP7A1 PDW
+@usf_firearm_mp7_desc=Popular among RRC and DEVGRU operators for extreme CQB work and for its compact form.\n\nThe Mp7 is a short and concealable PDW that shoots a tiny rifle-like bullet, which means recoil is minimal and it can group quick and accurate bursts even at medium range.
+@usf_firearm_mp7sup_name=MP7A1 Suppressed
+@usf_firearm_mp7sup_desc=Popular among RRC and DEVGRU operators for extreme CQB work and for its compact form\n\nThe Mp7 is a short and concealable PDW that shoots a tiny rifle-like bullet, which means recoil is minimal and it can group quick and accurate bursts even at medium range.
+
+@usf_firearm_m590_desc=need desc
+
+@usf_firarms_m9_name=M9
+@usf_firarms_m9_desc="Pistols don't win wars, but they save the lives of the men who do"\n\nOne of the original Wonder Nine that pushed 9mm Autos into world dominance, The M9 will serve well as a backup and close range weapon, and even has the accuracy to pull off decent long range shots.
+"Pistols doesn't win wars, but they save the lives of the men who do"\n\nOne of the original Wonder Nine that pushed 9mm Autos into world dominance, the M9 soldiers on doggedly
+
+@usf_firearm_m17_name=M17
+@usf_firearm_m17_desc=Big Army's newest service pistol, this fullsize nine mil shoots accurately and sports great controls, which make coming up on target, mag reloads and general operation very quick and precise.\n\nIt suffers, however, from a bit of slowness when aiming at long range, due to its fat iron sights.
+
+@usf_M1911A1_pistol_name=M1911A1
+@usf_sfg_M1911A1_pistol_desc=With the dislike for the Beretta and general lack of confidence in the 9mm round within the team at the time, it was requested to reissue the good old "Forty-Five" within SF.\n\nIn the Summer of '03 our prayers was answered when we got rebuild 60 year old guns with new warstock parts to fix our problem.
+
+@usf_firearm_mk27_mod2_name=MK27 MOD 2
+@usf_firearm_mk27_mod2_desc=With SOCOM disliking the regular Army's Beretta M9s mainly due to lack of accessory mounts and other issues, they decided to buy G19 pistols for its operators instead, subsequently known as the MK27 pistol.\n\nThe Mod 2 is in essence a Gen 4 G19 MOS model with a modified threaded barrel for suppressor work.
+@usf_firearm_mk27_mod2_sup_name=MK27 MOD 2 Suppressed
+@usf_firearm_mk27_mod2_sup_desc=Mount a short suppressor to your Mod 2. Its not the quietest 9mm out there, but it makes up for it by great maneuverability, and it works well enough to keep the enemy confused, if not oblivious.\n\nUse subsonic rounds for extra stealth effect.\n\nSound Travel Range: 7.5m
+
+@usf_flux_raider_name=P320 Flux Raider
+@usf_flux_raider_desc=Pistol-caliber carbines may not be the best choice for a warfighter, but for undercover operatives this compact package is the perfect balance of concealability and offensive firepower.
+@usf_flux_raider_sup_name=Flux Raider Suppressed
+@usf_flux_raider_sup_desc=Suppressed 9mm carbines are exceptional infiltrator tools, especially when used with subsonic ammo.

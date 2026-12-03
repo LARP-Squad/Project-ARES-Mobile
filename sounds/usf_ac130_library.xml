@@ -1,0 +1,111 @@
+<Sounds>
+
+
+<!-- ENGINE FAR -->
+
+	<Sound ID="ac130_egineFar_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_farEngine_usf_01.wav"/>
+	</Sound>
+	
+	
+	
+	<Sound ID="ac130_jtacRequest_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_jtac_request_usf_01.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_jtac_request_usf_02.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_jtac_request_usf_03.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_jtac_request_usf_04.wav"/>
+	</Sound>
+	
+	
+	<Sound ID="ac130_pilot_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_pilot_usf_01.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_pilot_usf_02.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_pilot_usf_03.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_pilot_usf_04.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_pilot_usf_05.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_pilot_usf_06.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_pilot_usf_07.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_pilot_usf_08.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_pilot_usf_09.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_pilot_usf_10.wav"/>
+	</Sound>
+	
+	
+	<Sound ID="ac130_cctv_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_cctv_usf_01.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_cctv_usf_02.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_cctv_usf_03.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_cctv_usf_04.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_cctv_usf_05.wav"/>
+	</Sound>
+	
+	
+	<Sound ID="ac130_bofors1_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_bofors_usf_01.wav"/>
+	</Sound>
+
+
+	<Sound ID="ac130_boforsInco_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsInco_usf_01.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsInco_usf_02.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsInco_usf_03.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsInco_usf_04.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsInco_usf_05.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsInco_usf_06.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsInco_usf_07.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsInco_usf_08.wav"/>
+	</Sound>
+	
+	<Sound ID="ac130_boforsImpact_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsImpact_usf_01.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsImpact_usf_02.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsImpact_usf_03.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_boforsImpact_usf_04.wav"/>
+	</Sound>
+	
+	<Sound ID="ac130_105Loader_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/.wav"/>
+	</Sound>
+	
+	<Sound ID="ac130_105Gunner_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_105gunner_usf_01.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_105gunner_usf_02.wav"/>
+	</Sound>
+	
+	<Sound ID="ac130_105Gunner2_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_105gunner_usf_01_2.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_105gunner_usf_02_2.wav"/>
+	</Sound>	
+	
+	<Sound ID="ac130_105Rdy_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_105ready_usf_01.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_105ready_usf_02.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_105ready_usf_03.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_105ready_usf_04.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_105ready_usf_05.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_105ready_usf_06.wav"/>
+	</Sound>	
+	
+	<Sound ID="ac130_105Inco_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_105Inco_usf_01.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_105Inco_usf_02.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_105Inco_usf_03.wav"/>
+	</Sound>
+	
+	
+	<Sound ID="ac130_secondary_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_secondary_usf_01.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_secondary_usf_02.wav"/>
+	</Sound>
+
+	
+	<Sound ID="ac130_cctvTracking_jsoc" channel="game" preload="false" overlap="true">
+		<Path name="data/sounds/sfx/ac130_support/ac130_cctv_usf_01.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_cctv_usf_02.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_cctv_usf_03.wav"/>
+		<Path name="data/sounds/sfx/ac130_support/ac130_cctv_usf_05.wav"/>
+	</Sound>
+	
+
+
+</Sounds>

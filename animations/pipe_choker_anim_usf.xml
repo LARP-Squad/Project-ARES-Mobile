@@ -1,0 +1,25 @@
+<Animations>
+
+
+	<Animation name="sbr_c_clamp_fire_usf" loop="false">
+		<File name="data/animations/clamp/sbr_c_clamp_fire_usf.khm"/>
+	</Animation>
+
+	<Animation name="sbr_c_clamp_walk_usf" speedSyncWithUnit="0.6f" loop="true">
+		<File name="data/animations/clamp/sbr_c_clamp_walk_usf.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+	</Animation>
+	
+	<Animation name="sbr_c_clamp_idle_usf" speedSyncWithUnit="0.5" loop="true">
+		<File name="data/animations/clamp/sbr_c_clamp_fire_usf.khm"/>
+	</Animation>	
+	
+	<Animation name="point_reload_usf" speed="0.9" >
+		<File name="data/animations/clamp/point_reload_usf.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+		<Event frame="7"/>
+	</Animation>
+
+
+
+</Animations>

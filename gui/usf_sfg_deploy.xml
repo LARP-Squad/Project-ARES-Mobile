@@ -1,0 +1,247 @@
+<GUIItems>
+
+<!--
+	This EventActionBatch is here to trigger an OnOpen event on the 'BABY SEALS' item, to make it call its OnOpen action, which will add it at startup to deploy.xml
+
+	When adding a new unit, do the same with yours:ee
+	<EventActionBatch name="GAME_GUI_LOADTIME_ACTIONS">
+		<Action type="Show" target="YOUR NEW UNIT NAME"/>
+	</EventActionBatch>
+-->
+	<EventActionBatch name="GAME_GUI_LOADTIME_ACTIONS">
+		<Action type="Show" target="SFCommandos"/>
+	</EventActionBatch>
+
+	<Item name="SFCommandos" origin="0 -334" hidden="true" align="rt" sizeX="406">
+		<OnOpen>
+			<Action type="AddMeToParent" target="#unit_header"/>
+			<Action type="Hide" target="usf_sfg_doctrine_button_wrap"/> <!-- JDT: Address wrapper not button -->
+			<Action type="Show" target="usf_sfg_doctrine_button"/> <!-- JDT: Showing button replacer -->
+		</OnOpen>
+		<OnClose>
+			<Action type="Show" target="usf_sfg_doctrine_button_wrap"/> <!-- JDT: Address wrapper not button -->
+			<Action type="Hide" target="usf_sfg_doctrine_button"/> <!-- JDT: Hiding button replacer -->
+		</OnClose>
+
+		<Item origin="0 -125"  name="SF Advisor Cell" align="b">
+			<StaticImage origin="0 0">
+				<RenderObject2D texture="data/textures/gui/square.tga" sizeX="406" sizeY="253" color="211e1dcc" align="t"/>
+
+				<StaticImage name="#ClassBackgroundLeftBar" origin="-16 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8.56" sizeY="253" color="f97b0380"/>
+				</StaticImage>
+
+				<!-- header: color will change depending on unit -->
+				<StaticImage name="#ClassHeader" origin="0 0" align="t" tooltip="@usf_sfg_gb_section">
+					<RenderObject2D texture="data/textures/gui/square.tga" sizeX="380" sizeY="46" scale="1.07" color="cb893e"/>
+
+					<StaticImage origin="0 0" align="l">
+						<RenderObject2D texture="data/textures/gui/deploy/deploy_class_diagonalbars.dds" scale="1.07" color="0c0b0b33"/>
+					</StaticImage>
+
+					<StaticText name="#ClassName" origin="-16 0" text="@usf_sfg_gb_section_name" align="l" sizeX="360" font="header_4" textColor="f0e4cc" fontAutoDownsize="true"/>
+
+					<StaticImage name="#ClassIcon" origin="-8 0" align="r">
+						<RenderObject2D texture="data/textures/gui/deploy/alpha_deploy.dds" scale="1.07"/>
+					</StaticImage>
+				</StaticImage>
+
+
+				<Item origin="39 -105" align="ct">
+					<Item name="sfg1"  origin="-136 0">
+							<StaticImage name="#slot0" origin="0 0">
+								<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+							</StaticImage>
+							<StaticImage origin="37 -31">
+								<RenderObject2D texture="data/textures/gui/deploy/class_icon_platoonleader.dds"/>
+							</StaticImage>
+					</Item>
+
+					<Item name="sfg2" origin="-40 0">
+						<StaticImage name="#slot1" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_marksman.dds"/>
+						</StaticImage>
+					</Item>
+
+					<Item name="sfg3" origin="56 0">
+						<StaticImage name="#slot2" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_support.dds"/>
+						</StaticImage>
+					</Item>
+
+					<Item name="sfg4" origin="-136 -94">
+						<StaticImage name="#slot3" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_platoonsgt.dds"/>
+						</StaticImage>
+					</Item>
+
+					<Item name="sfg5"  origin="-40 -94">
+							<StaticImage name="#slot4" origin="0 0">
+								<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+							</StaticImage>
+							<StaticImage origin="37 -31">
+								<RenderObject2D texture="data/textures/gui/deploy/class_icon_marksman.dds"/>
+							</StaticImage>
+					</Item>
+
+					<Item name="sfg6" origin="56 -94">
+						<StaticImage name="#slot5" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_support.dds"/>
+						</StaticImage>
+					</Item>
+				</Item>
+			</StaticImage>
+		</Item>
+
+
+		<Item origin="0 -433"  name="Commandos Platoon" align="b">
+			<StaticImage origin="0 0">
+				<RenderObject2D texture="data/textures/gui/square.tga" sizeX="406" sizeY="345" color="211e1dcc" align="t"/>
+
+				<StaticImage name="#ClassBackgroundLeftBar" origin="-16 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8.56" sizeY="345" color="f97b0380"/>
+				</StaticImage>
+
+				<!-- header: color will change depending on unit -->
+				<StaticImage name="#ClassHeader" origin="0 0" align="t" tooltip="@usf_sfg_com_section">
+					<RenderObject2D texture="data/textures/gui/square.tga" sizeX="380" sizeY="46" scale="1.07" color="cb893e"/>
+
+					<StaticImage origin="0 0" align="l">
+						<RenderObject2D texture="data/textures/gui/deploy/deploy_class_diagonalbars.dds" scale="1.07" color="0c0b0b33"/>
+					</StaticImage>
+
+					<StaticText name="#ClassName" origin="-16 0" text="@usf_sfg_com_section_name" align="l" sizeX="360" font="header_4" textColor="f0e4cc" fontAutoDownsize="true"/>
+
+					<StaticImage name="#ClassIcon" origin="-8 0" align="r">
+						<RenderObject2D texture="data/textures/gui/deploy/bravo_deploy.dds" scale="1.07"/>
+					</StaticImage>
+				</StaticImage>
+
+
+				<Item origin="-13 -105" align="t">
+					<Item name="com1"  origin="-136 0">
+							<StaticImage name="#slot0" origin="0 0">
+								<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+							</StaticImage>
+							<StaticImage origin="37 -31">
+								<RenderObject2D texture="data/textures/gui/deploy/class_icon_platoonleader.dds"/>
+							</StaticImage>
+					</Item>
+
+					<Item name="com2" origin="-40 0">
+						<StaticImage name="#slot1" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_automatic.dds"/>
+						</StaticImage>
+					</Item>
+
+					<Item name="com3" origin="56 0">
+						<StaticImage name="#slot2" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_grenadier.dds"/>
+						</StaticImage>
+					</Item>
+
+					<Item name="com4" origin="152 0">
+						<StaticImage name="#slot3" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_riflemanassaulter.dds"/>
+						</StaticImage>
+					</Item>
+
+					<Item name="com5"  origin="-136 -94">
+							<StaticImage name="#slot0" origin="0 0">
+								<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+							</StaticImage>
+							<StaticImage origin="37 -31">
+								<RenderObject2D texture="data/textures/gui/deploy/class_icon_teamleader.dds"/>
+							</StaticImage>
+					</Item>
+
+					<Item name="com6" origin="-40 -94">
+						<StaticImage name="#slot1" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_automatic.dds"/>
+						</StaticImage>
+					</Item>
+
+					<Item name="com7" origin="56 -94">
+						<StaticImage name="#slot2" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_grenadier.dds"/>
+						</StaticImage>
+					</Item>
+
+					<Item name="com8" origin="152 -94">
+						<StaticImage name="#slot3" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_riflemanassaulter.dds"/>
+						</StaticImage>
+					</Item>
+
+					<Item name="com9"  origin="-136 -188">
+							<StaticImage name="#slot0" origin="0 0">
+								<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+							</StaticImage>
+							<StaticImage origin="37 -31">
+								<RenderObject2D texture="data/textures/gui/deploy/class_icon_teamleader.dds"/>
+							</StaticImage>
+					</Item>
+
+					<Item name="com10" origin="-40 -188">
+						<StaticImage name="#slot1" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_automatic.dds"/>
+						</StaticImage>
+					</Item>
+
+					<Item name="com11" origin="56 -188">
+						<StaticImage name="#slot2" origin="0 0">
+							<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+						</StaticImage>
+						<StaticImage origin="37 -31">
+							<RenderObject2D texture="data/textures/gui/deploy/class_icon_grenadier.dds"/>
+						</StaticImage>
+					</Item>
+
+				<Item name="com12" origin="152 -188">
+					<StaticImage name="#slot2" origin="0 0">
+						<RenderObject2D texture="data/textures/gui/deploy/deploy_trooperbackground_01.tga"/>
+					</StaticImage>
+					<StaticImage origin="37 -31">
+						<RenderObject2D texture="data/textures/gui/deploy/class_icon_riflemanassaulter.dds"/>
+					</StaticImage>
+				</Item>
+			</Item>
+			</StaticImage>
+		</Item>
+
+
+	</Item>
+</GUIItems>

@@ -1,0 +1,806 @@
+
+<Equipment>
+
+
+<!--	Not-so friendly 9-bang		-->
+
+<!--
+	Objectives:
+
+		- Posibility of creating a small fire when thrown						(done, although in a "creative" way)
+		- Ability to affect friendly units, at least on the first explosion		(done)
+		- Gradually loses its effect											(done)
+		- Moderate dispersion around the room									(done, although dependent on luck)
+		- Random explosions size												(done)
+		- Multiple and random sounds											(done, beware, a little ear raping)
+
+-->
+
+
+
+
+	<!-- Price set to 0 for testing purposes -->
+
+		<Grenade name="notFriendly_9bang_usf" inventoryBinding="UtilityPouch"
+			quantity="2"
+
+			unlockCost="0"
+
+			tooltip="@usf_9bang_name"
+			description="@usf_9bang_desc"
+			img="data/models/equipment/jsoc_9bang_ui.dds"
+			movie="data/movies/usf_9banger.mp4"
+
+			animationSet="grenade"
+			soundUse="jsoc_flash_use"
+			soundUseVoice="VOX_GEAR_FLASH"
+
+		>
+		<RenderObject3D model="data/models/equipment/flashbang.khm" skipGOSSAO="true" diffuseTex="data/models/equipment/flashbang.dds"/>
+		<ConcealmentModifier add="-0.5"/>
+		<MobilityModifiers moveSpeedModifierPercent="-0.5" turnSpeedModifierPercent="0"/>
+
+		<!--
+		- throwTime is the full time required to throw it, it is split in half between when the hand starts moving and the grenade launches and the recovery
+		- the effectRange Radius contains the previous one, but the effects do not concatenate
+		- explosion time is adjusted automatically depending on the distance to target, but have a minimum explosion time
+		-->
+		<ModifiableParams
+			changeInTime="0"
+			changeOutTime="0"
+			throwTime="1480"
+			throwTimeCorner="1480"
+		/>
+
+		<Projectile
+			bodyTemplate="FlashbangGrenade"
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="jsoc_9bang_start"
+			soundHitFloor="grenade_hit_floor"
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="340"
+
+			physicsDetonationForce="0.5"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25">
+
+			<!-- burn marks are randomly rotated/scaled for diversity -->
+			<FX
+				particles="Flashbang"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<Shrapnel projectileSource="fireBang usf" min="1" max="1" spreadRadius="1.5"/>
+
+
+			<EffectRange radiusMeters="2.5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="3500" outerRangeTimeMSec="3500"/>
+				<DamageEffect chancePercent="100" damage="1" damageType="1"/>
+				<SuppressEffect amount="20"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="60" innerRangeTimeMSec="3500" outerRangeTimeMSec="1750"/>
+				<SuppressEffect amount="20"/>
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+
+			<!-- Price set to 0 for testing purposes -->
+
+		<Grenade name="notFriendly_9bang_usf_kit" inventoryBinding="SupportGear1"
+			quantity="3"
+
+			unlockCost="0"
+
+			tooltip="@usf_9bang_kit_name"
+			description="@usf_9bang_desc"
+			img="data/models/equipment/flashbang_kit_ui.dds"
+			movie="data/movies/usf_9banger.mp4"
+
+			animationSet="grenade"
+			soundUse="jsoc_flash_use"
+			soundUseVoice="VOX_GEAR_FLASH"
+
+		>
+		<RenderObject3D model="data/models/equipment/flashbang.khm" skipGOSSAO="true" diffuseTex="data/models/equipment/flashbang.dds"/>
+		<ConcealmentModifier add="-0.5"/>
+		<MobilityModifiers moveSpeedModifierPercent="-0.5" turnSpeedModifierPercent="0"/>
+
+		<!--
+		- throwTime is the full time required to throw it, it is split in half between when the hand starts moving and the grenade launches and the recovery
+		- the effectRange Radius contains the previous one, but the effects do not concatenate
+		- explosion time is adjusted automatically depending on the distance to target, but have a minimum explosion time
+		-->
+		<ModifiableParams
+			changeInTime="0"
+			changeOutTime="0"
+			throwTime="1480"
+			throwTimeCorner="1480"
+		/>
+
+		<Projectile
+			bodyTemplate="FlashbangGrenade"
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="jsoc_9bang_start"
+			soundHitFloor="grenade_hit_floor"
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="340"
+
+			physicsDetonationForce="0.5"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25">
+
+			<!-- burn marks are randomly rotated/scaled for diversity -->
+			<FX
+				particles="Flashbang"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<Shrapnel projectileSource="fireBang usf" min="1" max="1" spreadRadius="1.5"/>
+
+
+			<EffectRange radiusMeters="2.5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="3500" outerRangeTimeMSec="3500"/>
+				<DamageEffect chancePercent="100" damage="1" damageType="1"/>
+				<SuppressEffect amount="20"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="60" innerRangeTimeMSec="3500" outerRangeTimeMSec="1750"/>
+				<SuppressEffect amount="20"/>
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+	<!--Shrapnel-->
+
+	<!-- Fire effect -->
+
+	<Grenade name="fireBang usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="blank"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			friendlyFire="true"
+			triggerOnImpact="true"
+			triggerTimeAfterTargetHitMsec="0"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+
+			mass="7" >
+
+			<EffectRange radiusMeters="0.5">
+				<DamageEffect damage="21" chancePercent="12" damageType="0"  armorPenetration="0"/>
+				<FireEffect durationMSec="8000"/>
+				<DOTEffect durationMSec="2900" dps="10.0"/>
+			</EffectRange>
+
+			<Shrapnel projectileSource="2-9 bang usf" min="1" max="1" spreadRadius="0.4"/>
+
+		</Projectile>
+	</Grenade>
+
+
+	<Grenade name="2-9 bang usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="earRaping_expl_usf"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="143"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25"
+
+			mass="999" >
+
+
+			<FX
+				particles="jsoc_9bang_fx"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="3">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="3700" outerRangeTimeMSec="3700"/>
+				<DamageEffect chancePercent="100" damage="1" damageType="1"/>
+				<SuppressEffect amount="15"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="29" innerRangeTimeMSec="1350" outerRangeTimeMSec="750"/>
+				<SuppressEffect amount="17"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="0.7">
+					<SmokeEffect durationMSec="630" />
+			</EffectRange>
+
+			<Shrapnel projectileSource="3-9 bang usf" min="1" max="1" spreadRadius="0.6"/>
+
+		</Projectile>
+	</Grenade>
+
+
+
+	<Grenade name="3-9 bang usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="earRaping_expl_usf"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="136"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25"
+
+			mass="5" >
+
+
+			<FX
+				particles="jsoc_9bang_fx"
+				entity1="usf_bangExpl_Large"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="3">
+				<StunEffect chancePercent="25" innerRangeTimeMSec="1050" outerRangeTimeMSec="1000"/>
+				<DamageEffect chancePercent="100" damage="1" damageType="1"/>
+				<SuppressEffect amount="15"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="17" innerRangeTimeMSec="704" outerRangeTimeMSec="512"/>
+				<SuppressEffect amount="14"/>
+			</EffectRange>
+
+			<Shrapnel projectileSource="4-9 bang usf" min="1" max="1" spreadRadius="0.2"/>
+
+		</Projectile>
+	</Grenade>
+
+
+
+	<Grenade name="4-9 bang usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="earRaping_expl_usf"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="127"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25"
+
+			mass="5" >
+
+
+			<FX
+				particles="jsoc_9bang_fx"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="15" innerRangeTimeMSec="1050" outerRangeTimeMSec="1000"/>
+				<DamageEffect chancePercent="100" damage="1" damageType="1"/>
+				<SuppressEffect amount="15"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="3">
+				<StunEffect chancePercent="13" innerRangeTimeMSec="704" outerRangeTimeMSec="512"/>
+				<SuppressEffect amount="10"/>
+			</EffectRange>
+
+
+			<EffectRange radiusMeters="1">
+					<SmokeEffect durationMSec="390" />
+			</EffectRange>
+
+			<Shrapnel projectileSource="5-9 bang usf" min="1" max="1" spreadRadius="0.5"/>
+
+		</Projectile>
+	</Grenade>
+
+
+	<Grenade name="5-9 bang usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="earRaping_expl_usf"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="142"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25"
+
+			mass="5" >
+
+
+			<FX
+				particles="jsoc_9bang_fx"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="1.5">
+				<StunEffect chancePercent="20" innerRangeTimeMSec="516" outerRangeTimeMSec="505"/>
+				<DamageEffect chancePercent="100" damage="1" damageType="1"/>
+				<SuppressEffect amount="15"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="3">
+				<StunEffect chancePercent="9" innerRangeTimeMSec="505" outerRangeTimeMSec="404"/>
+				<SuppressEffect amount="10"/>
+			</EffectRange>
+
+			<Shrapnel projectileSource="6-9 bang usf" min="1" max="1" spreadRadius="0.8"/>
+
+
+		</Projectile>
+	</Grenade>
+
+
+	<Grenade name="6-9 bang usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="earRaping_expl_usf"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="135"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25"
+
+			mass="5" >
+
+
+			<FX
+				particles="jsoc_9bang_fx"
+				entity1="usf_bangExpl_Small"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="40" innerRangeTimeMSec="433" outerRangeTimeMSec="430"/>
+				<DamageEffect chancePercent="100" damage="1" damageType="1"/>
+				<SuppressEffect amount="15"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="16" innerRangeTimeMSec="715" outerRangeTimeMSec="128"/>
+				<SuppressEffect amount="10"/>
+			</EffectRange>
+
+			<Shrapnel projectileSource="7-9 bang usf" min="1" max="1" spreadRadius="0.6"/>
+
+
+		</Projectile>
+	</Grenade>
+
+
+
+	<Grenade name="7-9 bang usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="earRaping_expl_usf"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="146"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25"
+
+			mass="5" >
+
+
+			<FX
+				particles="jsoc_9bang_fx"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="20" innerRangeTimeMSec="516" outerRangeTimeMSec="505"/>
+				<DamageEffect chancePercent="100" damage="1" damageType="1"/>
+				<SuppressEffect amount="15"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="14" innerRangeTimeMSec="505" outerRangeTimeMSec="404"/>
+				<SuppressEffect amount="10"/>
+			</EffectRange>
+
+			<Shrapnel projectileSource="8-9 bang usf" min="1" max="1" spreadRadius="0.3"/>
+
+
+		</Projectile>
+	</Grenade>
+
+
+	<Grenade name="8-9 bang usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="earRaping_expl_usf"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="147"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25"
+
+			mass="5" >
+
+
+			<FX
+				particles="jsoc_9bang_fx"
+				entity1="usf_bangExpl_Large"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="20" innerRangeTimeMSec="516" outerRangeTimeMSec="505"/>
+				<DamageEffect chancePercent="100" damage="1" damageType="1"/>
+				<SuppressEffect amount="15"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="17" innerRangeTimeMSec="505" outerRangeTimeMSec="404"/>
+				<SuppressEffect amount="10"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="0.5">
+					<SmokeEffect durationMSec="405" />
+			</EffectRange>
+
+			<Shrapnel projectileSource="9-9 bang usf" min="1" max="1" spreadRadius="0.7"/>
+
+
+		</Projectile>
+	</Grenade>
+
+
+	<Grenade name="9-9 bang usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="earRaping_expl_usf"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="136"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25"
+
+			mass="5" >
+
+
+			<FX
+				particles="jsoc_9bang_fx"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="20" innerRangeTimeMSec="516" outerRangeTimeMSec="505"/>
+				<DamageEffect chancePercent="100" damage="1" damageType="1"/>
+				<SuppressEffect amount="15"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="6">
+				<StunEffect chancePercent="6" innerRangeTimeMSec="505" outerRangeTimeMSec="404"/>
+				<SuppressEffect amount="10"/>
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!---------------Thermobaric Grenade---------------------->
+
+
+
+	<Grenade name="JSOC_Mk21_Grenade" inventoryBinding="UtilityPouch" unlockCost="0"
+			quantity="2"
+
+			tooltip="@jsoc_mk21_name"
+			description="@jsoc_mk21_desc"
+			img="data/models/equipment/jsoc_concussion_ui.dds"
+			movie="data/movies/jsoc_hedp_grenade.mp4"
+
+			animationSet="grenade"
+			soundUse="grenade_use"
+			sortId="0"
+		>
+		<RenderObject3D model="data/models/equipment/jsoc_mk21_grenade.khm" skipGOSSAO="true" diffuseTex="data/models/equipment/jsoc_mk21_grenade.dds"/>
+		<ConcealmentModifier add="-1"/>
+		<MobilityModifiers moveSpeedModifierPercent="-0.5" turnSpeedModifierPercent="0"/>
+
+		<ModifiableParams
+			changeInTime="0"
+			changeOutTime="0"
+			throwTime="900"
+			throwTimeCorner="1200"
+		/>
+
+		<Projectile
+			bodyTemplate="jsoc_Mk21Grenade"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			soundExplosion="jsoc_conc_expl"
+			soundHitFloor="grenade_hit_floor"
+			soundVoiceOnLaunch="VOX_TRPR_GEAR_FRAG"
+
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="150"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="30">
+
+			<!-- spawn these when exploding -->
+			<FX
+				particles="JSOC_Concussion_Grenade"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="0.55">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="3500" outerRangeTimeMSec="2500"/>
+				<DamageEffect chancePercent="100" damage="120" damageType="2"  armorPenetration="0"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+				<SuppressEffect amount="100"/>
+			</EffectRange>
+			<EffectRange radiusMeters="1.25">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="3000" outerRangeTimeMSec="2000"/>
+				<DamageEffect chancePercent="100" damage="120" damageType="1"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+				<SuppressEffect amount="60"/>
+			</EffectRange>
+			<EffectRange radiusMeters="2.125">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="2250" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="30" damage="10" damageType="1"/>
+				<ScatterEffect chancePercent="100" armorPenetration="0"/>
+				<SuppressEffect amount="30"/>
+			</EffectRange>
+			<EffectRange radiusMeters="1.1">
+                		<SmokeEffect durationMSec="1200" />
+            		</EffectRange>
+		</Projectile>
+	</Grenade>
+
+
+
+	<Grenade name="JSOC_Mk21_Stack" inventoryBinding="SupportGear1" unlockCost="0"
+			quantity="1"
+
+			tooltip="@jsoc_mk21_stack_name"
+			description="@jsoc_mk21_stack_desc"
+			img="data/models/equipment/jsoc_concussion_kit_ui.dds"
+			movie="data/movies/jsoc_hedp_stack.mp4"
+
+			animationSet="grenade"
+			soundUse="grenade_use"
+			sortId="0"
+		>
+		<RenderObject3D model="data/models/equipment/jsoc_mk21_stack.khm" attachSlot="vest_back_right" skipGOSSAO="true" diffuseTex="data/models/equipment/jsoc_mk21_grenade.dds"/>
+		<ConcealmentModifier add="-2"/>
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="0"/>
+
+		<ModifiableParams
+			changeInTime="120"
+			changeOutTime="0"
+			throwTime="1500"
+			throwTimeCorner="1800"
+		/>
+
+		<Projectile
+			bodyTemplate="jsoc_Mk21Stack"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			soundExplosion="rpg26_expl"
+			soundHitFloor="grenade_hit_floor"
+			soundVoiceOnLaunch="VOX_TRPR_GEAR_FRAG"
+
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="150"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="30">
+
+			<!-- spawn these when exploding -->
+			<FX
+				particles="JSOC_Concussion_Stack"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="0.925">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="3500" outerRangeTimeMSec="2500"/>
+				<DamageEffect chancePercent="100" damage="120" damageType="2"  armorPenetration="0"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+				<SuppressEffect amount="100"/>
+			</EffectRange>
+			<EffectRange radiusMeters="2.35">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="3000" outerRangeTimeMSec="2000"/>
+				<DamageEffect chancePercent="100" damage="120" damageType="1"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+				<SuppressEffect amount="60"/>
+			</EffectRange>
+			<EffectRange radiusMeters="3.475">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="2250" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="30" damage="10" damageType="1"/>
+				<ScatterEffect chancePercent="100" armorPenetration="0"/>
+				<SuppressEffect amount="30"/>
+			</EffectRange>
+			<EffectRange radiusMeters="3.2">
+                		<SmokeEffect durationMSec="2750" />
+            		</EffectRange>
+		</Projectile>
+	</Grenade>
+
+
+
+
+
+
+
+</Equipment>

@@ -1,0 +1,263 @@
+<Particles>
+    <!-- MOD -->
+
+<ParticleSystem name="JSOC_Concussion_Grenade" poolSize="7">
+        <Emitter name="radial dust" duration="0.100" emitDelay="1.000" spawnOffsetY="0.100">
+            <Particle lifetime="0.500"/>
+            <Initial scale="1.000" orient="0.000" orientMax="360.000"/>
+            <Movement scaleStart="2.000" scaleEnd="3.000"/>
+            <Material fadeIn="0.100" fadeOut="0.500" blendMode="add_masked" mainTex="data/textures/fx/radialdust1.dds" colorize="EDB564DE">
+                <TextureAnimation frameWidth="256" frameHeight="256"/>
+            </Material>
+        </Emitter>
+	<Emitter name="centerpuff">
+            <Particle lifetime="1.000"/>
+            <Initial sizeX="2.000" sizeZ="2.000"/>
+            <Movement scaleEnd="2.000"/>
+            <Material mainTex="data/textures/fx/explosion_stinger.dds" colorize="403C3CD9">
+                <TextureAnimation frameWidth="128" frameHeight="128" startFrame="-1" endFrame="15"/>
+            </Material>
+        </Emitter>
+	<Emitter name="debris" startDelay="0.010" duration="0.100" emitDelay="0.005">
+            <Particle lifetime="3.810" lifetimeMax="8.410"/>
+            <Initial scale="0.300" scaleMax="0.800" sizeX="0.400" sizeZ="0.400" orient="0.000" orientMax="360.000"/>
+            <Movement speedY="3.500" speedYMax="4.000" speedZ="15.000" speedZMax="45.000" friction="15.390" scaleStart="0.500" scaleEnd="1.000" direction="orient" gravity="true" bounce="0.300"/>
+            <Material fadeIn="0.040" fadeOut="0.700" lit="vert" randomAnimFrame="1" mainTex="data/textures/fx/rocks.dds" colorize="473C2BFF">
+                <TextureAnimation frameWidth="32" frameHeight="32" animSpeed="3"/>
+            </Material>
+        </Emitter>
+	<Emitter name="smoke puff" shape="rect" startDelay="0.057" duration="0.030" emitDelay="0.005" emitCount="2" spawnOffsetY="1.500" spawnBoxSizeY="0.500">
+            <Particle lifetime="1.600" lifetimeMax="2.300" mesh="data/models/fx/plane_tessellated_16.khm"/>
+            <Initial scaleMax="1.540" sizeX="0.670" sizeZ="0.670" orient="-180.000" orientMax="180.000"/>
+            <Movement speedYMax="2.000" speedZ="10.490" speedZMax="25.000" friction="150.000" scaleStart="2.000" scaleEnd="3.100" rotationPerSec="10.000" direction="orient"/>
+            <Material softThickness="0.240" fadeIn="0.001" fadeOut="0.500" lit="vert" depthSorted="1" mainTex="data/textures/fx/smokepuff1.dds" colorize="72727292">
+                <TextureAnimation frameWidth="64" frameHeight="64"/>
+            </Material>
+        </Emitter>
+        <Emitter name="distort" emitDelay="1.000" spawnOffsetY="0.100">
+            <Particle lifetime="0.300"/>
+            <Initial scale="1.200" sizeX="1.000" sizeY="1.000" sizeZ="1.200"/>
+            <Movement scaleStart="2.000" scaleEnd="3.000"/>
+            <Material fadeIn="0.300" fadeOut="0.700" distortPostProcess="1" distortAmount="70.000" mainTex="data/textures/fx/distort_ring.tga" colorize="FFFFFFFF">
+                <Distorted distortTex="data/textures/fx/distort_3octaves.tga" uvScrollH1="0.100" uvScrollV1="0.100" uvDistortX="0.020" uvDistortY="0.020"/>
+            </Material>
+        </Emitter>
+        <Emitter name="lingering dust" duration="0.100" emitCount="4" spawnOffsetY="1.000">
+            <Particle lifetime="1.000"/>
+            <Initial scaleMax="0.700" orient="0.000" orientMax="360.000"/>
+            <Movement speedX="-0.200" speedXMax="0.400" speedY="3.000" speedZ="0.200" speedZMax="0.300" scaleStart="1.300" scaleEnd="1.600" rotationPerSec="10.000" direction="orient"/>
+            <Material softThickness="0.100" fadeIn="0.400" fadeOut="0.800" mainTex="data/textures/fx/smokepuff1.dds" colorize="2222223B">
+                <TextureAnimation frameWidth="64" frameHeight="64"/>
+            </Material>
+        </Emitter>
+        <Emitter name="debris" startDelay="0.010" duration="0.100" emitDelay="0.050" emitCount="2" spawnOffsetY="1.000">
+            <Particle lifetime="1.000" lifetimeMax="2.000"/>
+            <Initial scale="0.200" scaleMax="0.500" sizeX="0.300" sizeZ="0.300" orient="0.000" orientMax="360.000"/>
+            <Movement speedY="3.500" speedYMax="4.000" speedZ="5.000" speedZMax="15.000" friction="0.700" scaleStart="0.500" scaleEnd="1.000" rotationPerSec="15.000" direction="orient" gravity="true" bounce="1.000"/>
+            <Material fadeIn="0.040" fadeOut="0.700" randomAnimFrame="1" mainTex="data/textures/fx/rocks.dds" colorize="B78C4AFF">
+                <TextureAnimation frameWidth="32" frameHeight="32" animSpeed="3"/>
+            </Material>
+        </Emitter>
+        <Emitter name="sparks" startDelay="0.010" duration="0.100" emitDelay="1.000" emitCount="24" spawnOffsetY="0.500">
+            <Particle lifetime="0.200" lifetimeMax="0.250"/>
+            <Initial scale="0.300" scaleMax="0.600" sizeX="1.200" sizeZ="0.120" orient="0.000" orientMax="360.000"/>
+            <Movement speedX="5.000" speedXMax="20.000" friction="0.500" scaleStart="3.000" scaleEnd="0.200" direction="orient"/>
+            <Material fadeIn="0.300" fadeOut="0.700" blendMode="add_masked" mainTex="data/textures/fx/flamespark.dds" colorize="FF3800FF"/>
+        </Emitter>
+        <Emitter name="fire_outer" shape="sphere" startDelay="0.300" duration="0.600" emitDelay="0.050" spawnBoxSizeX="1.500" spawnBoxSizeZ="1.500">
+            <Particle lifetime="0.500" lifetimeMax="0.800" mesh="data/models/fx/fire_mesh_01.khm"/>
+            <Initial scale="0.400" scaleMax="0.800" sizeX="0.500" orient="-15.000" orientMax="-60.000"/>
+            <Movement speedY="0.100" speedYMax="0.400" scaleEnd="0.010"/>
+            <Material softThickness="0.100" fadeIn="0.300" fadeOut="0.300" blendMode="screen" mainTex="data/textures/fx/fire_01.dds" colorize="FFFFFFFF">
+                <TextureAnimation frameWidth="64" frameHeight="128" animSpeed="3"/>
+            </Material>
+        </Emitter>
+        <Emitter name="glow" shape="sphere" startDelay="0.200" duration="0.500" spawnBoxSizeX="0.600" spawnBoxSizeY="0.020" spawnBoxSizeZ="0.600">
+            <Particle lifetime="0.600" lifetimeMax="1.000"/>
+            <Initial scale="2.000" scaleMax="3.000" sizeZ="1.400"/>
+            <Movement scaleStart="2.000" scaleEnd="0.500" direction="orient"/>
+            <Material softThickness="0.100" fadeIn="0.100" fadeOut="0.600" blendMode="screen" depthSorted="1" mainTex="data/textures/fx/glow_close.dds" colorize="FFB9001E"/>
+        </Emitter>
+        <Emitter name="extra explo" shape="rect" duration="0.100" emitDelay="1.000" emitCount="4" spawnOffsetY="0.800" spawnBoxSizeX="1.000" spawnBoxSizeY="0.400" spawnBoxSizeZ="1.000">
+            <Particle lifetime="1.000"/>
+            <Initial scale="0.900" scaleMax="1.200" orient="0.000" orientMax="360.000"/>
+            <Movement scaleEnd="3.000" rotationPerSec="15.500" direction="orient"/>
+            <Material softThickness="0.100" fadeIn="0.001" fadeOut="0.300" lit="vert" mainTex="data/textures/fx/explosion_01.dds" colorize="FFFEFEFF">
+                <TextureAnimation frameWidth="512" frameHeight="512"/>
+            </Material>
+        </Emitter>
+        <Emitter name="sparks_radial" duration="0.100" emitDelay="1.000" spawnOffsetY="1.000">
+            <Particle lifetime="0.300" lifetimeMax="0.400"/>
+            <Initial scale="0.600" sizeX="1.000" sizeZ="1.000" orient="0.000" orientMax="360.000"/>
+            <Movement scaleStart="0.800" scaleEnd="1.800"/>
+            <Material softThickness="0.100" fadeIn="0.001" fadeOut="0.800" blendMode="add_masked" mainTex="data/textures/fx/sparks_radial.dds" colorize="FFFEFEFF">
+                <TextureAnimation frameWidth="256" frameHeight="256"/>
+            </Material>
+        </Emitter>
+    </ParticleSystem>
+
+
+<!---Concussion Stack--->
+ <ParticleSystem name="JSOC_Concussion_Stack" poolSize="8">
+       <Emitter name="distort" emitDelay="1.000" spawnOffsetY="0.500">
+            <Particle lifetime="0.500"/>
+            <Initial scale="2.000"/>
+            <Movement scaleEnd="5.560"/>
+            <Material fadeIn="0.100" fadeOut="0.700" distortPostProcess="1" distortAmount="25.760" mainTex="data/textures/fx/distort_ring.tga" colorize="FFFEFEFF">
+                <Distorted distortTex="data/textures/fx/distort_3octaves.tga" uvScrollH1="0.600" uvScrollV1="0.020" uvDistortX="0.200" uvDistortY="0.260"/>
+            </Material>
+        </Emitter>
+        <Emitter name="debris" startDelay="0.010" duration="0.100" emitDelay="0.005">
+            <Particle lifetime="3.810" lifetimeMax="8.410"/>
+            <Initial scale="0.300" scaleMax="0.800" sizeX="0.400" sizeZ="0.400" orient="0.000" orientMax="360.000"/>
+            <Movement speedY="3.500" speedYMax="4.000" speedZ="15.000" speedZMax="45.000" friction="15.390" scaleStart="0.500" scaleEnd="1.000" direction="orient" gravity="true" bounce="0.300"/>
+            <Material fadeIn="0.040" fadeOut="0.700" lit="vert" randomAnimFrame="1" mainTex="data/textures/fx/rocks.dds" colorize="473C2BFF">
+                <TextureAnimation frameWidth="32" frameHeight="32" animSpeed="3"/>
+            </Material>
+        </Emitter>
+        <Emitter name="radial dust" emitDelay="1.000">
+            <Particle lifetime="0.300"/>
+            <Initial scale="3.000" orient="0.000" orientMax="360.000"/>
+            <Movement scaleStart="2.000" scaleEnd="3.000"/>
+            <Material softThickness="0.100" fadeIn="0.100" fadeOut="0.800" blendMode="add_masked" mainTex="data/textures/fx/radialdust1.dds" colorize="FFB64DFF">
+                <TextureAnimation frameWidth="256" frameHeight="256"/>
+            </Material>
+        </Emitter>
+        <Emitter name="lingering dust" duration="0.100" emitCount="4">
+            <Particle lifetime="2.000"/>
+            <Initial scaleMax="1.200" orient="0.000" orientMax="360.000"/>
+            <Movement speedX="-0.200" speedXMax="0.400" speedZ="0.200" speedZMax="0.300" scaleStart="1.300" scaleEnd="1.600" rotationPerSec="10.000" direction="orient"/>
+            <Material softThickness="0.100" fadeIn="0.400" fadeOut="0.800" mainTex="data/textures/fx/smokepuff1.dds" colorize="2222223B">
+                <TextureAnimation frameWidth="64" frameHeight="64"/>
+            </Material>
+        </Emitter>
+        <Emitter name="smoke puff" shape="rect" startDelay="0.057" duration="0.030" emitDelay="0.005" emitCount="2" spawnOffsetY="1.500" spawnBoxSizeY="0.500">
+            <Particle lifetime="3.000" lifetimeMax="4.400" mesh="data/models/fx/plane_tessellated_16.khm"/>
+            <Initial scaleMax="1.540" sizeX="2.000" sizeZ="2.000" orient="-180.000" orientMax="180.000"/>
+            <Movement speedYMax="2.000" speedZ="10.490" speedZMax="25.000" friction="150.000" scaleStart="2.000" scaleEnd="3.100" rotationPerSec="10.000" direction="orient"/>
+            <Material softThickness="0.240" fadeIn="0.001" fadeOut="0.500" lit="vert" depthSorted="1" mainTex="data/textures/fx/smokepuff1.dds" colorize="72727292">
+                <TextureAnimation frameWidth="64" frameHeight="64"/>
+            </Material>
+        </Emitter>
+        <Emitter name="fire_outer" shape="sphere" startDelay="0.300" duration="1.300" emitDelay="0.050" spawnBoxSizeX="2.000" spawnBoxSizeZ="2.000">
+            <Particle lifetime="1.500" lifetimeMax="3.000" mesh="data/models/fx/fire_mesh_01.khm"/>
+            <Initial scale="0.500" scaleMax="1.500" sizeX="0.800" orient="-15.000" orientMax="-60.000"/>
+            <Movement speedY="0.100" speedYMax="0.400" scaleEnd="0.010"/>
+            <Material softThickness="0.100" fadeIn="0.300" fadeOut="0.300" blendMode="screen" mainTex="data/textures/fx/fire_01.dds" colorize="FFFFFFFF">
+                <TextureAnimation frameWidth="64" frameHeight="128" animSpeed="3"/>
+            </Material>
+        </Emitter>
+        <Emitter name="fire_core" shape="sphere" startDelay="1.000" duration="0.200" emitDelay="0.020" spawnBoxSizeX="1.000" spawnBoxSizeZ="1.000">
+            <Particle lifetime="2.000" lifetimeMax="4.000" mesh="data/models/fx/fire_mesh_01.khm"/>
+            <Initial scale="0.500" scaleMax="1.500" sizeX="1.200" sizeZ="1.500" orient="-15.000" orientMax="-60.000"/>
+            <Movement speedY="0.100" speedYMax="0.400" scaleEnd="0.010"/>
+            <Material softThickness="0.100" fadeIn="0.100" fadeOut="0.300" blendMode="screen" mainTex="data/textures/fx/fire_01.dds" colorize="FFFFFFFF">
+                <TextureAnimation frameWidth="64" frameHeight="128" animSpeed="3"/>
+            </Material>
+        </Emitter>
+        <Emitter name="glow" shape="sphere" startDelay="0.200" duration="0.800" emitCount="2" spawnBoxSizeX="1.000" spawnBoxSizeY="0.020" spawnBoxSizeZ="1.000">
+            <Particle lifetime="1.000" lifetimeMax="1.500"/>
+            <Initial scale="2.000" scaleMax="3.000" sizeZ="1.400"/>
+            <Movement scaleStart="2.000" scaleEnd="0.500" direction="orient"/>
+            <Material softThickness="0.100" fadeIn="0.100" fadeOut="0.600" blendMode="screen" depthSorted="1" mainTex="data/textures/fx/glow_close.dds" colorize="FFB9001E"/>
+        </Emitter>
+        <Emitter name="sparks" startDelay="0.010" duration="0.100" emitDelay="1.000" emitCount="24" spawnOffsetY="1.000">
+            <Particle lifetime="0.200" lifetimeMax="0.500"/>
+            <Initial scale="0.800" scaleMax="1.000" sizeZ="0.100" orient="0.000" orientMax="360.000"/>
+            <Movement speedX="40.000" speedXMax="50.000" friction="15000.000" scaleStart="3.000" scaleEnd="0.200" direction="orient"/>
+            <Material fadeIn="0.300" fadeOut="0.700" blendMode="add_masked" mainTex="data/textures/fx/flamespark.dds" colorize="FF3800FF"/>
+        </Emitter>
+        <Emitter name="smoke_streak" duration="0.100" emitDelay="0.020" spawnOffsetY="1.000">
+            <Particle lifetime="1.800" lifetimeMax="2.500" mesh="data/models/fx/plane_tessellated_16.khm"/>
+            <Initial scaleMax="1.500" orient="0.000" orientMax="360.000"/>
+            <Movement speedY="5.000" speedYMax="10.000" speedZ="30.000" speedZMax="46.000" friction="150000.000" scaleStart="2.800" scaleEnd="3.000" direction="orient"/>
+            <Material softThickness="0.130" fadeIn="0.001" fadeOut="0.620" lit="vert" mainTex="data/textures/fx/smoke_streak_01.dds" colorize="141414E3">
+                <TextureAnimation frameWidth="256" frameHeight="256"/>
+            </Material>
+        </Emitter>
+        <Emitter name="sparks_radial" duration="0.100" emitDelay="1.000" spawnOffsetY="1.000">
+            <Particle lifetime="0.500" lifetimeMax="0.600"/>
+            <Initial scale="1.500" sizeX="2.000" sizeZ="2.000" orient="0.000" orientMax="360.000"/>
+            <Movement scaleEnd="2.000"/>
+            <Material softThickness="0.100" fadeIn="0.001" fadeOut="0.800" blendMode="add_masked" mainTex="data/textures/fx/sparks_radial.dds" colorize="FFFEFEFF">
+                <TextureAnimation frameWidth="256" frameHeight="256"/>
+            </Material>
+        </Emitter>
+        <Emitter name="extra explo" shape="rect" duration="0.100" emitDelay="1.000" emitCount="4" spawnOffsetY="0.800" spawnBoxSizeX="1.200" spawnBoxSizeY="0.400" spawnBoxSizeZ="1.200">
+            <Particle lifetime="1.800"/>
+            <Initial scale="1.300" scaleMax="2.000" orient="0.000" orientMax="360.000"/>
+            <Movement scaleStart="2.010" scaleEnd="3.000" rotationPerSec="15.500" direction="orient"/>
+            <Material softThickness="0.100" fadeIn="0.001" fadeOut="0.990" lit="vert" mainTex="data/textures/fx/explosion_01.dds" colorize="FFFEFEFF">
+                <TextureAnimation frameWidth="512" frameHeight="512"/>
+            </Material>
+        </Emitter>
+        <Emitter name="explosion_fire" duration="0.100" emitDelay="1.000" spawnOffsetY="1.000">
+            <Particle lifetime="1.800" mesh="data/models/fx/plane_tessellated_16.khm"/>
+            <Initial scaleMax="1.200" sizeX="3.000" sizeY="3.000" sizeZ="3.000" orient="0.000" orientMax="360.000"/>
+            <Movement speedY="0.500" scaleEnd="3.000"/>
+            <Material softThickness="0.160" fadeIn="0.001" fadeOut="0.990" lit="vert" mainTex="data/textures/fx/explosion_01.dds" colorize="C6C6C6FF">
+                <TextureAnimation frameWidth="512" frameHeight="512"/>
+            </Material>
+        </Emitter>
+        <Emitter name="flash1" duration="0.100" emitDelay="1.000" spawnOffsetY="1.800">
+            <Particle lifetime="0.200"/>
+            <Initial scale="3.000" scaleMax="4.000" sizeX="3.000" sizeY="2.000" sizeZ="3.000"/>
+            <Movement scaleStart="0.300" scaleEnd="0.600"/>
+            <Material fadeIn="0.001" fadeOut="0.500" blendMode="add_masked" depthTested="0" mainTex="data/textures/fx/glow_close.dds" colorize="FFB400FF"/>
+        </Emitter>
+        <Emitter name="flash2" duration="0.100" emitDelay="1.000" spawnOffsetY="1.800">
+            <Particle lifetime="0.500"/>
+            <Initial sizeX="6.000" sizeZ="6.000"/>
+            <Movement scaleStart="2.000" scaleEnd="1.000"/>
+            <Material fadeIn="0.100" fadeOut="0.400" blendMode="add_masked" depthTested="0" mainTex="data/textures/fx/glow_far.dds" colorize="D94716FF"/>
+        </Emitter>
+    </ParticleSystem>
+
+
+
+	<!-- Rheinnmetall Mk.13 9-Banger -->
+
+	<ParticleSystem name="jsoc_9bang_fx" poolSize="3">
+		<Emitter name="radial dust" duration="0.100" emitDelay="1.000" spawnOffsetY="0.300">
+            <Particle lifetime="0.200"/>
+            <Initial scale="2.000" sizeX="2.000" sizeZ="2.000" orient="0.000" orientMax="360.000"/>
+            <Movement scaleStart="0.600" scaleEnd="1.200"/>
+            <Material fadeIn="0.100" fadeOut="0.200" blendMode="add_masked" mainTex="data/textures/fx/radialdust1.dds" colorize="ECCCBC89">
+                <TextureAnimation frameWidth="256" frameHeight="256"/>
+            </Material>
+        </Emitter>
+	<Emitter name="smoke puff" shape="rect" startDelay="0.057" duration="0.030" emitDelay="0.005" emitCount="1" spawnOffsetY="0.200" spawnBoxSizeY="0.500">
+            <Particle lifetime="0.400" lifetimeMax="0.600" mesh="data/models/fx/plane_tessellated_16.khm"/>
+            <Initial scaleMax="0.90" sizeX="0.570" sizeZ="0.570" orient="-180.000" orientMax="180.000"/>
+            <Movement speedYMax="2.000" speedZ="10.490" speedZMax="25.000" friction="300.000" scaleStart="2.000" scaleEnd="3.100" rotationPerSec="10.000" direction="orient"/>
+            <Material softThickness="0.240" fadeIn="0.001" fadeOut="0.500" lit="vert" depthSorted="1" mainTex="data/textures/fx/smokepuff1.dds" colorize="FFFFFF6B">
+                <TextureAnimation frameWidth="64" frameHeight="64"/>
+            </Material>
+        </Emitter>
+        <Emitter name="distort" emitDelay="0.400" emitCount="0" spawnOffsetY="0.200">
+            <Particle lifetime="0.300"/>
+            <Initial scale="2.000"/>
+            <Movement scaleStart="1.500" scaleEnd="2.500"/>
+            <Material fadeIn="0.100" fadeOut="0.500" distortPostProcess="1" distortAmount="12.454" mainTex="data/textures/fx/distort_ring.tga" colorize="FFFFFFFF">
+                <Distorted distortTex="data/textures/fx/distort_3octaves.tga" uvScrollH1="0.100" uvScrollV1="0.100" uvDistortX="-0.050" uvDistortY="0.040"/>
+            </Material>
+        </Emitter>
+        <Emitter name="lingering dust" shape="rect" duration="0.100" emitDelay="0.020" emitCount="2" spawnOffsetY="1.500" spawnBoxSizeX="0.100" spawnBoxSizeY="0.200" spawnBoxSizeZ="0.100">
+            <Particle lifetime="0.500" lifetimeMax="1.000"/>
+            <Initial scaleMax="1.200" orient="0.000" orientMax="360.000"/>
+            <Movement speedX="-0.500" speedXMax="0.900" speedY="0.500" speedYMax="0.900" speedZ="0.200" speedZMax="0.300" scaleStart="0.800" scaleEnd="0.500" rotationPerSec="10.000" direction="orient"/>
+            <Material softThickness="0.100" fadeIn="0.400" fadeOut="0.800" lit="vert" mainTex="data/textures/fx/smokepuff1.dds" colorize="A0A0A056">
+                <TextureAnimation frameWidth="64" frameHeight="64"/>
+            </Material>
+        </Emitter>
+        <Emitter name="sparks_radial" duration="0.125" emitDelay="1.000" emitCount="1" spawnOffsetY="1.500">
+            <Particle lifetime="0.150"/>
+            <Initial scale="1.500" orient="0.000" orientMax="360.000"/>
+            <Movement scaleStart="0.800" scaleEnd="2.800"/>
+            <Material softThickness="0.100" fadeIn="0.001" fadeOut="0.800" blendMode="add_masked" mainTex="data/textures/fx/sparks_radial.dds" colorize="FFCCCCFF">
+                <TextureAnimation frameWidth="256" frameHeight="256"/>
+            </Material>
+        </Emitter>
+    </ParticleSystem>
+
+</Particles>

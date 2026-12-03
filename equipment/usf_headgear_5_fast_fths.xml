@@ -1,0 +1,80 @@
+<Equipment>
+
+	<!-- FAST FTHS TAN -->
+
+	<Helmet name="FTHS_tan" inventoryBinding="Helmet" unlockCostBH="2"
+		  tooltip="@fastfths_tan_name"
+		  description="@fastfths_tan_desc"
+		  img="data/models/humans/attachments/usf_helmet_fths_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_fths_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_rail_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_rail_fths.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_fths.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_amps.khm" diffuseTex="data/models/humans/attachments/usf_headset_amps_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_ferro.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_battery.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_manta2.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_led.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt_patch.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_black.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_3"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_charge.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_charge.dds" attachSlot="LightMount_4"/>
+		<ConcealmentModifier add="-20"/>
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="10" piercingProtectionLevel="30"/>
+		</Params>
+	</Helmet>
+
+	<Helmet name="FTHS_tancov" inventoryBinding="Helmet" unlockCostBH="3"
+		  tooltip="@fastfths_covered_name"
+		  description="@fastfths_tancovered_desc"
+		  img="data/models/humans/attachments/usf_helmet_fths_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_fths_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_rail_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_rail_fths.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_fths.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt_cover.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_cover_fths.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_amps.khm" diffuseTex="data/models/humans/attachments/usf_headset_amps_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_ferro.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_battery.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_manta2.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_3"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_charge.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_charge.dds" attachSlot="LightMount_4"/>
+		<ConcealmentModifier add="-20"/>
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="10" piercingProtectionLevel="30"/>
+		</Params>
+	</Helmet>
+
+	<Helmet name="FTHS_snakeskin" inventoryBinding="Helmet" unlockCostBH="3"
+		  tooltip="@fastfths_snakeskin_name"
+		  description="@fastfths_snakeskin_desc"
+		  img="data/models/humans/attachments/usf_helmet_fths_ui.dds"
+        >
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_mt.khm" diffuseTex="data/models/humans/attachments/usf_helmet_mt_fths_black.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_rail_fths.khm" diffuseTex="data/models/humans/attachments/usf_helmet_rail_mt_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_shroud_tw.khm" diffuseTex="data/models/humans/attachments/usf_helmet_shroud_tw.dds" attachSlot="nvg"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_headset_amps.khm" diffuseTex="data/models/humans/attachments/usf_headset_amps_3.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chinstrap.khm" diffuseTex="data/models/humans/attachments/usf_chinstrap_tan.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_batt_aglite.khm" diffuseTex="data/models/humans/attachments/usf_helmet_batt_aglite_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_battery.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_2.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_misc_helstar.khm" diffuseTex="data/models/humans/attachments/usf_helmet_misc_1.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_sf.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_sf.dds" attachSlot="LightMount_3"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_light_charge.khm" diffuseTex="data/models/humans/attachments/usf_helmet_light_charge.dds" attachSlot="LightMount_4"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_helmet_camera.khm" diffuseTex="data/models/humans/attachments/usf_helmet_camera.dds" attachSlot="Bip001 Head"/>
+		<ConcealmentModifier add="-20"/>
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="360" coveragePercent="10" piercingProtectionLevel="30"/>
+		</Params>
+	</Helmet>
+
+
+
+</Equipment>

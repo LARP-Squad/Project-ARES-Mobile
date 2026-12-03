@@ -1,0 +1,57 @@
+<!--7.62x51-->
+@ammo_762FMJMk319_name=Mk319 130gr SOST Ball
+@ammo_762FMJMk319_desc=Designed as a barrier defeating round with superior penetration and better ballistic stability when shooting through glass, car doors and other barriers where other rounds simply bounce off. It utilizes a 130 grain open tip boattail match bullet with a lead core and reverse copper jacket creating the open tip.
+
+@ammo_762FMJM80A1_desc=Intended to replace the lead-based projectile contained in the current M80 ball cartridge with a projectile utilizing environmentally-friendly materials. It is designed to provide improved lethality compared to the current M80 ball cartridge.
+
+<!--5.56x45-->
+@ammo_556APM995_name=M995 52gr AP
+@ammo_556APM995_desc=A sleek, black-tipped armor-piercing round, the M995 features a tungsten carbide core designed for optimal penetration. Fiercely debated over its effectiveness in short-barreled rifles, it was ultimately reserved for longer-barreled platforms to maximize its performance.
+
+<!--300 Win Magnum-->
+@firearm_caliber_300_wm_usf_name=.300 WinMag
+
+@ammo_usf_300_wm_name=MK248 MOD 1 .300 WM
+
+@ammo_usf_300_wm_desc=220 gr SMK HPBT .300 WinMag variant
+
+#7.62x39
+@ammo_usf_type56_762_name=Type-56 125gr Soft-point
+@ammo_usf_type56_762_desc=Mild steel Norinco M43-style cartridge, purchased in bulk to replace dwindling supplies of surplus M43 ammo.\n\nProvides superior performance against non-armored enemies and soft armor.
+
+
+@ammo_usf_m67_762_name=M67 124gr FMJ
+@ammo_usf_m67_762_desc=Yugoslavian AK lead core round design.\n\nDeveloped in the '60s, the M67 has far better terminal ballistics than regular M43.
+
+@ammo_usf_sakoAP_762_name=JVA0316 123gr AP
+@ammo_usf_sakoAP_762_desc=Finnish Armor Piercing round, capable of piercing through Level IIIA vests.\n\nThe smaller powder load and heavy weight will make it lose effectivity at shorter ranges than lighter ammunitions like 5.56x45 rounds.
+@ammo_usf_sakoAP_762_amd_desc=Finnish Armor Piercing round, capable of piercing through Level IIIA vests.\n\nThe short barrel will prevent the bullet to reach its optimal muzzle velocity, making it lose perfomance at even shorter ranges than regular ammunition.
+
+
+#7.62x54R
+
+#Tracer
+@ammo_usf_762RT7T2M_name=7T2M 148gr Tracer
+@ammo_usf_762RT7T2M_desc=A variant of the Soviet T-46 tracer round, designed for fire control and targeting, accquired from purchase. Increases accuracy and suppression, thanks to whole beltful of tracers putting heads down. Lacks a steel penerator though, so you lose some damage.
+
+<!--338 Lapua Magnum-->
+@firearm_caliber_338usf_name=.338 Lapua
+
+@ammo_usf_338_otm_name=.338 Lapua GB528 OTM
+
+@ammo_usf_338_otm_desc=300 gr open tip match bullet with boat tail design. Designed for competitive shooting.
+
+@ammo_usf_338_ap_name=.338 Lapua AP529
+
+@ammo_usf_338_ap_desc=300 gr armor piercing round perfect for long range sniper applications at over 1000m.
+
+@ammo_usf_338_api_name=.338 Lapua API526
+
+@ammo_usf_338_api_desc=253 gr armor piercing incendiary round.
+
+#45 ACP
+@usf_ammo_TZZ_name=TZZ 230gr FMJ
+@usf_ammo_TZZ_desc=Imported Israeli surplus 45ACP ammo almost at plus P pressures.\n\nMany might find it ironic that we were using good old American made m1911's but we had to import our ammo in.
+
+#50 caliber
+@firearm_caliber_50bmg_name=.50 BMG

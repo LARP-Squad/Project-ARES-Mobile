@@ -1,0 +1,79 @@
+<Entities>
+
+<Entity name="JSOC_GlowstickBody" type="Projectile" hideInEditor="true">
+		<PhysicalParams solid="false"/>
+		<RenderObject3D model="data/models/equipment/jsoc_glowstick.khm" skipGOSSAO="true" disableDecals="true" diffuseTex="data/models/equipment/jsoc_glowstick.dds"/>
+		<RenderObject2D texture="data/textures/fx/light_radial.dds" blendMode="add" color="52E000" sizeX="3.0" sizeY="3.0" disableDepthTest="true" billboard="true"/>
+	</Entity>
+
+	<Entity name="JSOC_Light_Flare" type="Light" editorAutoHeight="false" initialHeight="0.5">
+		<PhysicalParams solid="false"/>
+		<RenderObject2D texture="data/textures/editor/light_point.tga" sizeX="0.5" sizeY="0.5" hideInGame="true" disableDepthTest="true"/>
+		<Light type="Point" colorMultiplier="6" color="52E000FF" radiusMeters="1.75" animation="flicker" animRate="1.0" animAmount="0.1" animRandomStart="true"/>
+	</Entity>
+	
+	<Entity name="JSOC_Flare" type="EnvParticles" editorAutoHeight="false" initialHeight="0.2" editorTags="fx">
+		<PhysicalParams solid="false"/>
+		<RenderObject2D texture="data/textures/editor/vfx_icon.dds" blendMode="normal" sizeX="0.5" sizeY="0.33" hideInGame="true" disableDepthTest="true"/>
+		<EnvParticles particles="DustSpecs1" sizeX="3.0" sizeZ="3.0" />
+	</Entity>
+
+	<Entity name="jsoc_Mk21Grenade" type="Projectile" hideInEditor="true">
+		<PhysicalParams solid="false"/>
+		<RenderObject3D model="data/models/equipment/jsoc_mk21_grenade.khm" skipGOSSAO="true" disableDecals="true" diffuseTex="data/models/equipment/jsoc_mk21_grenade.dds"/>
+		<RenderObject2D texture="data/textures/fx/police_light.tga" blendMode="add" color="ff0000" sizeX="1.0" sizeY="1.0" disableDepthTest="true" billboard="true">
+			<TextureAnimation frameWidth="128" frameHeight="128" startFrame="0" endFrame="11" animationTimeMS="350" numLoops="-1" randomizeStartTime="false"/>
+		</RenderObject2D>
+	</Entity>
+
+	<Entity name="jsoc_Mk21Stack" type="Projectile" hideInEditor="true">
+		<PhysicalParams solid="false"/>
+		<RenderObject3D model="data/models/equipment/jsoc_mk21_stack.khm" skipGOSSAO="true" disableDecals="true" diffuseTex="data/models/equipment/jsoc_mk21_grenade.dds"/>
+		<RenderObject2D texture="data/textures/fx/police_light.tga" blendMode="add" color="ff0000" sizeX="1.0" sizeY="1.0" disableDepthTest="true" billboard="true">
+			<TextureAnimation frameWidth="128" frameHeight="128" startFrame="0" endFrame="11" animationTimeMS="350" numLoops="-1" randomizeStartTime="false"/>
+		</RenderObject2D>
+	</Entity>
+
+	<Entity name="JSOC_StripChargeBody" type="ExplosiveCharge" hideInEditor="false">
+		<PhysicalParams solid="false"/>
+		<RenderObject3D model="data/models/equipment/jsoc_strip_charge.khm" diffuseTex="data/models/equipment/jsoc_c4_pouch.dds" coverFOVPreview="true"/>
+		<RenderObject2D texture="data/textures/fx/police_light.tga" blendMode="add" color="ff0000" sizeX="1" sizeY="1" disableDepthTest="true" billboard="true">
+			<TextureAnimation frameWidth="128" frameHeight="128" startFrame="0" endFrame="11" animationTimeMS="650" numLoops="-1" randomizeStartTime="false"/>
+		</RenderObject2D>
+	</Entity>
+
+	<Entity name="Jsoc_Proximity_Dummy" type="BasicEntity" hideInEditor="true">
+		<PhysicalParams blocksMovement="false" usableCover="false"/>
+		<RenderObject3D model="data/models/equipment/jsoc_m86_mine.khm" diffuseTex="data/models/equipment/jsoc_m86_mine.dds"/>
+		<RenderObject2D texture="data/textures/fx/police_light.tga" blendMode="add" color="ff0000" sizeX="1" sizeY="1" disableDepthTest="true" billboard="true">
+			<TextureAnimation frameWidth="128" frameHeight="128" startFrame="0" endFrame="11" animationTimeMS="650" numLoops="-1" randomizeStartTime="false"/>
+		</RenderObject2D>
+	</Entity>
+
+	<Entity name="Jsoc_unknown_chad" type="Projectile" hideInEditor="true">
+		<PhysicalParams solid="false"/>
+		<RenderObject3D model="data/models/various/jsoc_unknown_chad.khm" diffuseTex=""/>
+	</Entity>
+
+
+	<Entity name="usf_bangExpl_Small" type="Light" editorAutoHeight="false" initialHeight="1">
+		<PhysicalParams solid="false"/>
+		<RenderObject2D texture="data/textures/editor/light_point.tga" sizeX="0.3" sizeY="0.3" hideInGame="true" disableDepthTest="true"/>
+		<Light type="Point" colorMultiplier="5" color="BF7E13FF" radiusMeters="1.0" animation="pulse" animRate="4" animAmount="9" dontLoop="true" deleteWhenAnimStops="true"/>
+	</Entity>
+
+
+	<Entity name="usf_bangExpl_Large" type="Light" editorAutoHeight="false" initialHeight="1">
+		<PhysicalParams solid="false"/>
+		<RenderObject2D texture="data/textures/editor/light_point.tga" sizeX="0.8" sizeY="0.8" hideInGame="true" disableDepthTest="true"/>
+		<Light type="Point" colorMultiplier="5" color="BF7E13FF" radiusMeters="1.0" animation="pulse" animRate="4" animAmount="9" dontLoop="true" deleteWhenAnimStops="true"/>
+	</Entity>
+
+	<Entity name="usf_discardEq" type="BasicEntity" hideInEditor="true">
+		<PhysicalParams physicsEnabled="true" solid="false" density="32" />
+		<RenderObject3D model="data/models/equipment/blank_khm.khm" />
+	</Entity>
+
+
+
+</Entities>

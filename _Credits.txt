@@ -1,0 +1,25 @@
+Project ARES Team:
+Olem/Olemguy
+Briz/Briz61
+Levan/Levantera
+Anthony/AnthonyDNB
+Rosh/hunterrosh
+BrianThePenguin/Coolpenguin1234
+Rake/Rake5000
+
+Outside Contributors:
+JDT
+Fluffy
+
+Special Thanks:
+Eladorn: for the work that laid the foundation for this project
+Jacob: FAST XP helmet (Legacy)
+Sly: JPC rigging
+Fluffy: Crouch animations
+DBoy: Permission to use and modify assets
+MSFMiller: Permission to use and modify assets
+Überchad: Permission to use and modify assets
+Panguino: Beret UI
+PolishTrooper: Commissioned Unit Mod Images "https://www.deviantart.com/polishtrooper"
+Snowzap: Voice Actor for the AC130 voice lines
+Mr. Napalm: For the Nowheraki flag

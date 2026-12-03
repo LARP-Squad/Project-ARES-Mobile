@@ -1,0 +1,28 @@
+<AnimationSets>
+
+	<AnimationSet name="longAK_rifle" inherit="rifle">
+		<Animation handle="idle" name="longBarrel_aim" />
+		<Animation handle="idle_low" name="longBarrel_idle_raise" />
+
+		<Animation handle="walk" name="longBarrel_walk" />
+		<Animation handle="walk_low" name="longBarrel_walk" />
+		<Animation handle="walk_b" name="longBarrel_walk" />
+
+<!-- Currently sliding rather than straffing, waiting for fix to re-implement-->
+<!--		
+		<Animation handle="strafe_l" name="longBarrel_walk_L" />
+		<Animation handle="strafe_r" name="longBarrel_walk_R" />
+-->
+		<Animation handle="fire" name="longBarrel_aim" />
+		<Animation handle="reload" name="AK_reload" />
+
+		<Animation handle="lowerweapon" name="longBarrel_aim" />
+		<Animation handle="raiseweapon" name="longBarrel_aim" />
+	</AnimationSet>
+
+	<AnimationSet name="AK_rifle" inherit="rifle">
+		<Animation handle="reload" name="AK_reload" />
+	</AnimationSet>
+
+</AnimationSets>
+

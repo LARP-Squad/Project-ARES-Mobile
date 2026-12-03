@@ -1,0 +1,3671 @@
+<Equipment>
+
+
+
+<!-------------------------Table of Contents
+M4A1 Classic
+M4A1 Classic + M320
+M4A1 Block 2
+Mk18 Mod 1
+M110 SASS
+Mk17 5.56 Conversion
+Mk17 STD
+Mk17 CQC
+Mk46 Mod 0
+Mk46 Mod 1
+Mk17 5.56 Conversion
+Mk17 STD
+Mk17 CQC
+LAMG
+M240L
+Mk48 Mod 0
+Mk48 Mod 1
+URGI 14
+URGI 11
+URGI 10 - Unused
+Mk18 Raptr
+Glock 17
+M17
+Glock 19
+--------------------------------------->
+
+
+
+
+<!----------M4A1 Classic - RANGERS---------->
+
+		<Firearm name="reg_M4block1" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="0"
+			tooltip="@usf_m4_sopmod_1_name"
+			description="@firearm_m4_desc"
+			img="data/models/weapons/usf_m4_block1_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2.5" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_m4.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_usgi.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_usgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_m4.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_m4_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_kac.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_kac_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq2.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_952.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_952.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_kac.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_kac_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_14-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_gasblock_fsp.khm" attachSlot="Gas_Block" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_muzzle_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_muzzle_kac.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2000"
+			reloadEmptyTime="2500"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="325"
+			guardTime="180"
+
+			accuracyStart="250"
+			accuracyEnd="230"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.5"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4block1_Sup"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="40.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_CarbineRapidFireClose" rangeMeters="2"/>
+			<AttackType name="75Rangers_CarbineClose" rangeMeters="10"/>
+			<AttackType name="75Rangers_CarbineMid" inCoverOverride="75Rangers_CarbineMidMounted" rangeMeters="20"/>
+			<AttackType name="75Rangers_CarbineLong" inCoverOverride="75Rangers_CarbineLongMounted" rangeMeters="50"/>
+			<AttackType name="75Rangers_CarbineLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<Firearm name="reg_M4block1_Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@usf_m4_sopmod_1_sup_name"
+			description="@usf_M4BlockII_sup_desc"
+			img="data/models/weapons/usf_m4_block1_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2.5" turnSpeedModifierPercent="-1"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_m4.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_usgi.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_usgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_m4.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_m4_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_kac.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_kac_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq2.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_952.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_952.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_kac.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_kac_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_14-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_gasblock_fsp.khm" attachSlot="Gas_Block" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_kac_1.dds"/>
+
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2100"
+			reloadEmptyTime="2600"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="375"
+			guardTime="200"
+
+			accuracyStart="250"
+			accuracyEnd="230"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.5"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4block1"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_kac_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="40.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_CarbineRapidFireClose" rangeMeters="2"/>
+			<AttackType name="75Rangers_CarbineClose" rangeMeters="10"/>
+			<AttackType name="75Rangers_CarbineMid" inCoverOverride="75Rangers_CarbineMidMounted" rangeMeters="20"/>
+			<AttackType name="75Rangers_CarbineLong" inCoverOverride="75Rangers_CarbineLongMounted" rangeMeters="50"/>
+			<AttackType name="75Rangers_CarbineLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+<!------------M4A1 Classic + M203 GL - RANGERS-------------------->
+
+
+	<Firearm name="reg_M4_m203" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="0"
+			tooltip="@usf_firearm_m4_gl_name"
+			description="@usf_firearm_m4_gl_desc"
+			img="data/models/weapons/usf_m4_m203_2_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-10" turnSpeedModifierPercent="-7"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_m4_gl.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_usgi.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_usgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_m4.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_m4_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_kac.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_kac_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq2.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_952.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_952.dds"/>
+	    <RenderObject3D model="data/models/weapons/attachments/usf_m203.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_m203.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_14-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_gasblock_fsp.khm" attachSlot="Gas_Block" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_muzzle_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_muzzle_kac.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			projectilesPerMagazine="8"
+
+		cyclicReload="0"
+			reloadTime="2500"
+			reloadEmptyTime="2900"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="425"
+			guardTime="250"
+
+			accuracyStart="210"
+			accuracyEnd="190"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.5"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556GL40_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4block1_Sup_m203"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="40.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_CarbineGLRapidFireClose" rangeMeters="1.5"/>
+			<AttackType name="75Rangers_CarbineGLClose" rangeMeters="14"/>
+			<AttackType name="75Rangers_CarbineGLMid" inCoverOverride="75Rangers_CarbineGLMidMounted" rangeMeters="25"/>
+			<AttackType name="75Rangers_CarbineGLLong" inCoverOverride="75Rangers_CarbineGLLongMounted" rangeMeters="50"/>
+			<AttackType name="75Rangers_CarbineLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+		<AttackTypesProjectile>
+			<AttackType name="RPG_QuickAimClose" rangeMeters="18"/>
+			<AttackType name="RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+
+		<Projectile
+			bodyTemplate="M203GrenadeBody"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="grenade_launcher_expl"
+			soundOnSpawn="m203_fire"
+			soundFollow=""
+
+			minVelocity="50000.0"
+			maxVelocity="50000.0"
+			acceleration="0.0"
+			mass="0.0"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			roundsPerSecond="0.4"
+			accuracyPercent="75"
+			physicsDetonationForce="100"
+			audibleLaunchSoundRadius="2"
+			audibleDetonationSoundRadius="20"
+			>
+
+			<FX
+				particles="FragGrenade"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_large"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="1"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1000" outerRangeTimeMSec="300"/>
+				<ScatterEffect chancePercent="100"/>
+			</EffectRange>
+
+		</Projectile>
+	</Firearm>
+
+	<Firearm name="reg_M4block1_Sup_m203" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@usf_firearm_m4_gl_sup_name"
+			description="@usf_firearm_m4_gl_sup_desc"
+			img="data/models/weapons/usf_m4_m203_2_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-10" turnSpeedModifierPercent="-8"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_m4_gl.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_usgi.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_usgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_m4.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_m4_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_kac.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_kac_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq2.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_952.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_952.dds"/>
+	    <RenderObject3D model="data/models/weapons/attachments/usf_m203.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_m203.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_14-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_gasblock_fsp.khm" attachSlot="Gas_Block" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_kac_1.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			projectilesPerMagazine="8"
+
+			cyclicReload="0"
+			reloadTime="2600"
+			reloadEmptyTime="3100"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="425"
+			guardTime="250"
+
+			accuracyStart="200"
+			accuracyEnd="190"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.5"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556GL40_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4_m203"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_kac_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="40.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_CarbineGLRapidFireClose" rangeMeters="1.5"/>
+			<AttackType name="75Rangers_CarbineGLClose" rangeMeters="14"/>
+			<AttackType name="75Rangers_CarbineGLMid" inCoverOverride="75Rangers_CarbineGLMidMounted" rangeMeters="25"/>
+			<AttackType name="75Rangers_CarbineGLLong" inCoverOverride="75Rangers_CarbineGLLongMounted" rangeMeters="50"/>
+			<AttackType name="75Rangers_CarbineLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<AttackTypesProjectile>
+			<AttackType name="RPG_QuickAimClose" rangeMeters="18"/>
+			<AttackType name="RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+
+
+		<Projectile
+			bodyTemplate="M203GrenadeBody"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="grenade_launcher_expl"
+			soundOnSpawn="m203_fire"
+			soundFollow=""
+
+			minVelocity="50000.0"
+			maxVelocity="50000.0"
+			acceleration="0.0"
+			mass="0.0"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			roundsPerSecond="0.4"
+			accuracyPercent="75"
+			physicsDetonationForce="100"
+			audibleLaunchSoundRadius="2"
+			audibleDetonationSoundRadius="20"
+			>
+
+			<FX
+				particles="FragGrenade"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_large"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="1"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1000" outerRangeTimeMSec="300"/>
+				<ScatterEffect chancePercent="100"/>
+			</EffectRange>
+
+		</Projectile>
+	</Firearm>
+
+
+<!------------M4A1 Classic + M320 GL - RANGERS-------------------->
+
+
+	<Firearm name="reg_M4_m320" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="4"
+			tooltip="@usf_firearm_m4_gl_2_name"
+			description="@usf_firearm_m4_gl_2_desc"
+			img="data/models/weapons/usf_m4_m320_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-10" turnSpeedModifierPercent="-7"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_m4_gl.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_usgi.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_usgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_m4.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_m4_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_kac.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_kac_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_4.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m320_ubgl.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_m320.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_14-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_gasblock_fsp.khm" attachSlot="Gas_Block" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_muzzle_4prong.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_muzzle_4prong.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			projectilesPerMagazine="8"
+
+		cyclicReload="0"
+			reloadTime="2500"
+			reloadEmptyTime="2900"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="425"
+			guardTime="250"
+
+			accuracyStart="210"
+			accuracyEnd="190"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.5"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556GL40_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4block15_Sup_m320"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="40.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_CarbineGLRapidFireClose" rangeMeters="1.5"/>
+			<AttackType name="75Rangers_CarbineGLClose" rangeMeters="14"/>
+			<AttackType name="75Rangers_CarbineGLMid" inCoverOverride="75Rangers_CarbineGLMidMounted" rangeMeters="25"/>
+			<AttackType name="75Rangers_CarbineGLLong" inCoverOverride="75Rangers_CarbineGLLongMounted" rangeMeters="50"/>
+			<AttackType name="75Rangers_CarbineLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+		<AttackTypesProjectile>
+			<AttackType name="RPG_QuickAimClose" rangeMeters="18"/>
+			<AttackType name="RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+
+		<Projectile
+			bodyTemplate="M203GrenadeBody"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="grenade_launcher_expl"
+			soundOnSpawn="m203_fire"
+			soundFollow=""
+
+			minVelocity="50000.0"
+			maxVelocity="50000.0"
+			acceleration="0.0"
+			mass="0.0"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			roundsPerSecond="0.4"
+			accuracyPercent="75"
+			physicsDetonationForce="100"
+			audibleLaunchSoundRadius="2"
+			audibleDetonationSoundRadius="20"
+			>
+
+			<FX
+				particles="FragGrenade"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_large"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="1"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1000" outerRangeTimeMSec="300"/>
+				<ScatterEffect chancePercent="100"/>
+			</EffectRange>
+
+		</Projectile>
+	</Firearm>
+
+
+	<Firearm name="reg_M4block15_Sup_m320" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@usf_firearm_m4_gl_sup_name"
+			description="@usf_firearm_m4_gl_sup_desc"
+			img="data/models/weapons/usf_m4_m320_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-10" turnSpeedModifierPercent="-8"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_m4_gl.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_usgi.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_usgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_m4.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_m4_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_kac.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_kac_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_4.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m320_ubgl.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_m320.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_14-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_gasblock_fsp.khm" attachSlot="Gas_Block" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_kac_1.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			projectilesPerMagazine="8"
+
+			cyclicReload="0"
+			reloadTime="2600"
+			reloadEmptyTime="3100"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="425"
+			guardTime="250"
+
+			accuracyStart="200"
+			accuracyEnd="190"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.5"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556GL40_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4_m320"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_kac_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="40.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_CarbineGLRapidFireClose" rangeMeters="1.5"/>
+			<AttackType name="75Rangers_CarbineGLClose" rangeMeters="14"/>
+			<AttackType name="75Rangers_CarbineGLMid" inCoverOverride="75Rangers_CarbineGLMidMounted" rangeMeters="25"/>
+			<AttackType name="75Rangers_CarbineGLLong" inCoverOverride="75Rangers_CarbineGLLongMounted" rangeMeters="50"/>
+			<AttackType name="75Rangers_CarbineLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<AttackTypesProjectile>
+			<AttackType name="RPG_QuickAimClose" rangeMeters="18"/>
+			<AttackType name="RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+
+
+		<Projectile
+			bodyTemplate="M203GrenadeBody"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="grenade_launcher_expl"
+			soundOnSpawn="m203_fire"
+			soundFollow=""
+
+			minVelocity="50000.0"
+			maxVelocity="50000.0"
+			acceleration="0.0"
+			mass="0.0"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			roundsPerSecond="0.4"
+			accuracyPercent="75"
+			physicsDetonationForce="100"
+			audibleLaunchSoundRadius="2"
+			audibleDetonationSoundRadius="20"
+			>
+
+			<FX
+				particles="FragGrenade"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_large"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="1"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1000" outerRangeTimeMSec="300"/>
+				<ScatterEffect chancePercent="100"/>
+			</EffectRange>
+
+		</Projectile>
+	</Firearm>
+
+
+<!-----------M4A1 Block 2 - RANGERS------------------>
+
+	<Firearm name="reg_M4SOPMOD" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="4"
+			tooltip="@usf_M4BlockII_name"
+			description="@usf_M4BlockII_desc"
+			img="data/models/weapons/usf_m4_block2_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-3" turnSpeedModifierPercent="-1"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_m4a1.khm" attachSlot="prop_front_rifle" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_2.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_usgi.khm" skipGOSSAO="true" attachSlot="Mag_Well" diffuseTex="data/models/weapons/parts/usf_mag_usgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_sopmod.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_sopmod_3.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_ris_long.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_ris_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_railcover_wrap.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_ris_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_su233.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_su233_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_insight_1.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_14-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_muzzle_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_muzzle_kac.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2100"
+			reloadEmptyTime="2600"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="355"
+			guardTime="200"
+
+			accuracyStart="250"
+			accuracyEnd="230"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.5"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4SOPMOD_Sup"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="40.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_CarbineRapidFireClose" rangeMeters="2.5"/>
+			<AttackType name="75Rangers_CarbineClose" rangeMeters="9"/>
+			<AttackType name="75Rangers_CarbineMid" inCoverOverride="75Rangers_CarbineMidMounted" rangeMeters="25"/>
+			<AttackType name="75Rangers_CarbineLong" inCoverOverride="75Rangers_CarbineLongMounted" rangeMeters="75"/>
+			<AttackType name="75Rangers_CarbineLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<Firearm name="reg_M4SOPMOD_Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@usf_M4BlockII_sup_name"
+			description="@usf_M4BlockII_sup_desc"
+			img="data/models/weapons/usf_m4_block2_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-3" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_m4a1.khm" attachSlot="prop_front_rifle" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_2.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_usgi.khm" skipGOSSAO="true" attachSlot="Mag_Well" diffuseTex="data/models/weapons/parts/usf_mag_usgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_sopmod.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_sopmod_3.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_ris_long.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_ris_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_railcover_wrap.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_ris_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_su233.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_su233_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_insight_1.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_14-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_kac_1.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2200"
+			reloadEmptyTime="2700"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="375"
+			guardTime="200"
+
+			accuracyStart="250"
+			accuracyEnd="230"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.5"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4SOPMOD"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_kac_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="40.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_CarbineRapidFireClose" rangeMeters="2.5"/>
+			<AttackType name="75Rangers_CarbineClose" rangeMeters="9"/>
+			<AttackType name="75Rangers_CarbineMid" inCoverOverride="75Rangers_CarbineMidMounted" rangeMeters="25"/>
+			<AttackType name="75Rangers_CarbineLong" inCoverOverride="75Rangers_CarbineLongMounted" rangeMeters="75"/>
+			<AttackType name="75Rangers_CarbineLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+
+
+
+<!----------Mk18 Mod 1-------------->
+
+
+	<Firearm name="reg_MK_18" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="4"
+			tooltip="@usf_Mk18Mod1_name"
+			description="@usf_Mk18Mod1_desc"
+			img="data/models/weapons/usf_mk18_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_mk18.khm" attachSlot="prop_front_rifle" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_4.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_usgi.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_usgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_car15.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_car15_2.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_ris_short.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_ris_3.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_insight_2.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_4.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_stubby.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_tango_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_10-3.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_4.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_muzzle_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_muzzle_kac.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1800"
+			reloadEmptyTime="2500"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="325"
+			guardTime="160"
+
+			accuracyStart="240"
+			accuracyEnd="200"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.3"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_MK_18Sup"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="10.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_SBRRapidFireClose" rangeMeters="3.5"/>
+			<AttackType name="75Rangers_SBRClose" rangeMeters="10"/>
+			<AttackType name="75Rangers_SBRMid" inCoverOverride="75Rangers_SBRMidMounted" rangeMeters="18"/>
+			<AttackType name="75Rangers_SBRLong" inCoverOverride="75Rangers_SBRLongMounted" rangeMeters="35"/>
+			<AttackType name="75Rangers_SBRLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_mk18_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<Firearm name="reg_MK_18Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@usf_Mk18Mod1_sup_name"
+			description="@usf_Mk18Mod1_sup_desc"
+			img="data/models/weapons/usf_mk18_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="-1"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_mk18.khm" attachSlot="prop_front_rifle" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_4.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_usgi.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_usgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_car15.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_car15_2.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_ris_short.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_ris_3.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_insight_2.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_4.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_stubby.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_tango_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_10-3.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_4.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_kac_2.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1900"
+			reloadEmptyTime="2600"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="355"
+			guardTime="190"
+
+			accuracyStart="240"
+			accuracyEnd="200"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.3"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_MK_18"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_kac_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="10.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_SBRRapidFireClose" rangeMeters="3.5"/>
+			<AttackType name="75Rangers_SBRClose" rangeMeters="10"/>
+			<AttackType name="75Rangers_SBRMid" inCoverOverride="75Rangers_SBRMidMounted" rangeMeters="18"/>
+			<AttackType name="75Rangers_SBRLong" inCoverOverride="75Rangers_SBRLongMounted" rangeMeters="35"/>
+			<AttackType name="75Rangers_SBRLongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+<!-------------Mk46 Mod 0--------------->
+
+
+
+<Firearm name="reg_MK46_mod0" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="0"
+			tooltip="@usf_firearm_mk46mod0_name"
+			description="@usf_firearm_mk46mod0_desc"
+			img="data/models/weapons/usf_mk46_mod0_ui.dds"
+			animationSet="rifle"
+			>
+
+		<MobilityModifiers moveSpeedModifierPercent="-8" turnSpeedModifierPercent="-7"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk46_mod0.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk46_mod0_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_mg_sack.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk46_mod1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_952.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_952.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_kac.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_kac_2.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="100"
+			closedBolt="0"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="4000"
+			reloadEmptyTime="4600"
+			changeInTime="800"
+			changeOutTime="700"
+			readyTime="500"
+			guardTime="270"
+
+			accuracyStart="120"
+			accuracyEnd="70"
+			accuracyStartDist="0"
+			accuracyEndDist="60"
+
+			suppressionScale="1.2"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_fullauto_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m249_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+			suppressedSwitch="reg_MK46_mod0_Sup"
+		/>
+
+		<AttackTypes>
+			<AttackType name="Rangers_LMGStrafeShort" inCoverOverride="Rangers_LMGStrafeShortMounted" rangeMeters="3"/>
+			<AttackType name="USFoperator_LMGStrafe" inCoverOverride="USFoperator_LMGStrafeMounted" rangeMeters="7"/>
+			<AttackType name="USFoperator_LMGStrafeMed" inCoverOverride="USFoperator_LMGStrafeMedMounted" rangeMeters="25"/>
+			<AttackType name="USFoperator_LMGStrafeLong" inCoverOverride="USFoperator_LMGStrafeLongMounted" rangeMeters="60"/>
+			<AttackType name="Rangers_LMGStrafeLongXX" inCoverOverride="Rangers_LMGStrafeLongXXMounted" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_LMG">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="rifle_reld"/>
+			<ReloadEmpty name="rifle_reldempt"/>
+			<Fire name="usf_mk46_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+
+	<Firearm name="reg_MK46_mod0_Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@usf_firearm_mk46mod0_sup_name"
+			 description="@usf_firearm_mk46mod0_sup_desc"
+			img="data/models/weapons/usf_mk46_mod0_ui.dds"
+			animationSet="rifle"
+			>
+		<MobilityModifiers moveSpeedModifierPercent="-8" turnSpeedModifierPercent="-9"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk46_mod0.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk46_mod0_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_mg_sack.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk46_mod1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_952.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_952.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_kac.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_kac_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_kac_2.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="100"
+			closedBolt="0"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="4100"
+			reloadEmptyTime="4700"
+			changeInTime="800"
+			changeOutTime="700"
+			readyTime="500"
+			guardTime="270"
+
+			accuracyStart="120"
+			accuracyEnd="70"
+			accuracyStartDist="0"
+			accuracyEndDist="60"
+
+			suppressionScale="1.2"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_fullauto_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m249_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+			suppressedSwitch="reg_MK46_mod0"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_kac_ui.dds"
+		/>
+
+		<AttackTypes>
+			<AttackType name="Rangers_LMGStrafeShort" inCoverOverride="Rangers_LMGStrafeShortMounted" rangeMeters="3"/>
+			<AttackType name="USFoperator_LMGStrafe" inCoverOverride="USFoperator_LMGStrafeMounted" rangeMeters="7"/>
+			<AttackType name="USFoperator_LMGStrafeMed" inCoverOverride="USFoperator_LMGStrafeMedMounted" rangeMeters="25"/>
+			<AttackType name="USFoperator_LMGStrafeLong" inCoverOverride="USFoperator_LMGStrafeLongMounted" rangeMeters="60"/>
+			<AttackType name="Rangers_LMGStrafeLongXX" inCoverOverride="Rangers_LMGStrafeLongXXMounted" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_LMG">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="rifle_reld"/>
+			<ReloadEmpty name="rifle_reldempt"/>
+			<Fire name="usf_mk46sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+<!-------------Mk46 Mod 1--------------->
+
+
+
+	<Firearm name="reg_MK46_mod1" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="4"
+			tooltip="@usf_firearm_mk46mod1_name"
+			description="@usf_firearm_mk46mod1_desc"
+			img="data/models/weapons/usf_mk46_mod1_ui.dds"
+			animationSet="rifle"
+			>
+
+		<MobilityModifiers moveSpeedModifierPercent="-10" turnSpeedModifierPercent="-9"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk46_mod1.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk46_mod1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_mg_box.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons//usf_mk46_mod0_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_scout.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_scout_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_tape_3.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="200"
+			closedBolt="0"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="4400"
+			reloadEmptyTime="4900"
+			changeInTime="800"
+			changeOutTime="700"
+			readyTime="500"
+			guardTime="270"
+
+			accuracyStart="120"
+			accuracyEnd="70"
+			accuracyStartDist="0"
+			accuracyEndDist="60"
+
+			suppressionScale="1.2"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_fullauto_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m249_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+			suppressedSwitch="reg_MK46_mod1_Sup"
+		/>
+
+		<AttackTypes>
+			<AttackType name="Rangers_LMGStrafeShort" inCoverOverride="Rangers_LMGStrafeShortMounted" rangeMeters="3"/>
+			<AttackType name="USFoperator_LMGStrafe" inCoverOverride="USFoperator_LMGStrafeMounted" rangeMeters="7"/>
+			<AttackType name="USFoperator_LMGStrafeMed" inCoverOverride="USFoperator_LMGStrafeMedMounted" rangeMeters="25"/>
+			<AttackType name="USFoperator_LMGStrafeLong" inCoverOverride="USFoperator_LMGStrafeLongMounted" rangeMeters="60"/>
+			<AttackType name="Rangers_LMGStrafeLongXX" inCoverOverride="Rangers_LMGStrafeLongXXMounted" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_LMG">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="rifle_reld"/>
+			<ReloadEmpty name="rifle_reldempt"/>
+			<Fire name="usf_mk46_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<Firearm name="reg_MK46_mod1_Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@firearm_mk46mod1_sup_name"
+			description="@firearm_mk46mod1_sup_desc"
+			img="data/models/weapons/usf_mk46_mod1_ui.dds"
+			animationSet="rifle"
+			>
+		<MobilityModifiers moveSpeedModifierPercent="-10" turnSpeedModifierPercent="-11"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk46_mod1.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk46_mod1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_mg_box.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons//usf_mk46_mod0_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_scout.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_scout_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_tape_3.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_kac_2.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="200"
+			closedBolt="0"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="4400"
+			reloadEmptyTime="4900"
+			changeInTime="800"
+			changeOutTime="700"
+			readyTime="500"
+			guardTime="270"
+
+			accuracyStart="120"
+			accuracyEnd="70"
+			accuracyStartDist="0"
+			accuracyEndDist="60"
+
+			suppressionScale="1.2"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_fullauto_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m249_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+			suppressedSwitch="reg_MK46_mod1"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_surefire_ui.dds"
+		/>
+
+		<AttackTypes>
+			<AttackType name="Rangers_LMGStrafeShort" inCoverOverride="Rangers_LMGStrafeShortMounted" rangeMeters="3"/>
+			<AttackType name="USFoperator_LMGStrafe" inCoverOverride="USFoperator_LMGStrafeMounted" rangeMeters="7"/>
+			<AttackType name="USFoperator_LMGStrafeMed" inCoverOverride="USFoperator_LMGStrafeMedMounted" rangeMeters="25"/>
+			<AttackType name="USFoperator_LMGStrafeLong" inCoverOverride="USFoperator_LMGStrafeLongMounted" rangeMeters="60"/>
+			<AttackType name="Rangers_LMGStrafeLongXX" inCoverOverride="Rangers_LMGStrafeLongXXMounted" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_LMG">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="rifle_reld"/>
+			<ReloadEmpty name="rifle_reldempt"/>
+			<Fire name="usf_mk46sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+<!--------------KAC LAMG------------------->
+
+
+<Firearm name="reg_LAMG" inventoryBinding="PrimaryWeapon" category="rifle" unlockCostBH="2"
+			tooltip="@usf_firearm_lamg_name"
+			description="@usf_firearm_lamg_desc"
+			img="data/models/weapons/usf_lamg_ui.dds"
+			animationSet="rifle"
+			>
+
+		<MobilityModifiers moveSpeedModifierPercent="-8" turnSpeedModifierPercent="-5.5"/>
+
+		<RenderObject3D model="data/models/weapons/usf_lamg.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_lamg.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_ngal.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_ngal_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_sls.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_sls_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200_flip.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_ngal_2.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_tape_2.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_stubby.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_tango_2.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_muzzle_4prong.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_muzzle_4prong.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="100"
+			closedBolt="0"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="3900"
+			reloadEmptyTime="4500"
+			changeInTime="750"
+			changeOutTime="650"
+			readyTime="450"
+			guardTime="220"
+
+			accuracyStart="160"
+			accuracyEnd="120"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.2"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_fullauto_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m249_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+			suppressedSwitch="reg_LAMG_Sup"
+		/>
+
+		<AttackTypes>
+			<AttackType name="Rangers_LMGStrafeShort" inCoverOverride="Rangers_LMGStrafeShortMounted" rangeMeters="4"/>
+			<AttackType name="USFoperator_LMGStrafe" inCoverOverride="USFoperator_LMGStrafeMounted" rangeMeters="12"/>
+			<AttackType name="USFoperator_LMGStrafeMed" inCoverOverride="USFoperator_LMGStrafeMedMounted" rangeMeters="25"/>
+			<AttackType name="USFoperator_LMGStrafeLong" inCoverOverride="USFoperator_LMGStrafeLongMounted" rangeMeters="60"/>
+			<AttackType name="Rangers_LMGStrafeLongXX" inCoverOverride="Rangers_LMGStrafeLongXXMounted" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_LMG">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="rifle_reld"/>
+			<ReloadEmpty name="rifle_reldempt"/>
+			<Fire name="usf_lamg_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<Firearm name="reg_LAMG_Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@firearm_lamg_sup_name"
+			 description="@firearm_lamg_sup_desc"
+			img="data/models/weapons/usf_lamg_ui.dds"
+			animationSet="rifle"
+			>
+		<MobilityModifiers moveSpeedModifierPercent="-8" turnSpeedModifierPercent="-6.5"/>
+
+		<RenderObject3D model="data/models/weapons/usf_lamg.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_lamg.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_ngal.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_ngal_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_sls.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_sls_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200_flip.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_ngal_2.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_tape_2.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_stubby.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_tango_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_surefire.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_surefire.dds"/>
+
+		<ModifiableParams
+
+
+			numPellets="1"
+			roundsPerMagazine="100"
+			closedBolt="0"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="3900"
+			reloadEmptyTime="4500"
+			changeInTime="750"
+			changeOutTime="650"
+			readyTime="450"
+			guardTime="220"
+
+			accuracyStart="160"
+			accuracyEnd="120"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.2"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_fullauto_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m249_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+			suppressedSwitch="reg_LAMG"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_surefire_ui.dds"
+		/>
+
+		<AttackTypes>
+			<AttackType name="Rangers_LMGStrafeShort" inCoverOverride="Rangers_LMGStrafeShortMounted" rangeMeters="4"/>
+			<AttackType name="USFoperator_LMGStrafe" inCoverOverride="USFoperator_LMGStrafeMounted" rangeMeters="12"/>
+			<AttackType name="USFoperator_LMGStrafeMed" inCoverOverride="USFoperator_LMGStrafeMedMounted" rangeMeters="25"/>
+			<AttackType name="USFoperator_LMGStrafeLong" inCoverOverride="USFoperator_LMGStrafeLongMounted" rangeMeters="60"/>
+			<AttackType name="Rangers_LMGStrafeLongXX" inCoverOverride="Rangers_LMGStrafeLongXXMounted" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_LMG">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="rifle_reld"/>
+			<ReloadEmpty name="rifle_reldempt"/>
+			<Fire name="usf_mk46sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+<!------------------M240L---------------------->
+
+
+
+<Firearm name="reg_M240" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="0"
+			tooltip="@usf_firearm_M240_name"
+			description="@usf_firearm_M240_desc"
+			img="data/models/weapons/usf_m240l_ui.dds"
+
+			animationSet="universal_crouch"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-18" turnSpeedModifierPercent="-22"/>
+
+		<RenderObject3D model="data/models/weapons/usf_m240.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_m240.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_1.dds"/>
+
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="999"
+			closedBolt="0"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="10000"
+			reloadEmptyTime="10000"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="610"
+			guardTime="270"
+
+			accuracyStart="120"
+			accuracyEnd="70"
+			accuracyStartDist="0"
+			accuracyEndDist="60"
+
+			suppressionScale="1.3"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_762x51_name"
+			operationInfoText="@firearm_operation_fullauto_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m240l_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="Rangers_LMGStrafeShort" inCoverOverride="Rangers_LMGStrafeShortMounted" rangeMeters="3"/>
+			<AttackType name="Rangers_LMGStrafe" inCoverOverride="Rangers_LMGStrafeMounted" rangeMeters="7"/>
+			<AttackType name="Rangers_LMGStrafeMed" inCoverOverride="Rangers_LMGStrafeMedMounted" rangeMeters="25"/>
+			<AttackType name="Rangers_LMGStrafeLong" inCoverOverride="Rangers_LMGStrafeLongMounted" rangeMeters="60"/>
+			<AttackType name="Rangers_LMGStrafeLongXX" inCoverOverride="Rangers_LMGStrafeLongXXMounted" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_LMG">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds> <!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="rifle_reld"/>
+			<ReloadEmpty name="rifle_reldempt"/>
+			<Fire name="usf_mk48_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+<!--------------------Mk48 Mod 0------------------------>
+
+
+
+	<Firearm name="reg_MK48_mod0" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="0"
+			tooltip="@firearm_mk48mod0_name"
+			description="@firearm_mk48mod0_desc"
+			img="data/models/weapons/usf_mk48_mod0_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-14" turnSpeedModifierPercent="-7"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk48_mod0.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk48_mod0.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_2.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="50"
+			closedBolt="0"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2900"
+			reloadEmptyTime="3000"
+			changeInTime="1000"
+			changeOutTime="900"
+			readyTime="610"
+			guardTime="270"
+
+			accuracyStart="120"
+			accuracyEnd="70"
+			accuracyStartDist="0"
+			accuracyEndDist="60"
+
+			suppressionScale="1.3"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_762x51_name"
+			operationInfoText="@firearm_operation_fullauto_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m240l_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="Rangers_LMGStrafeShort" inCoverOverride="Rangers_LMGStrafeShortMounted" rangeMeters="3"/>
+			<AttackType name="USFoperator_LMGStrafe" inCoverOverride="USFoperator_LMGStrafeMounted" rangeMeters="7"/>
+			<AttackType name="USFoperator_LMGStrafeMed" inCoverOverride="USFoperator_LMGStrafeMedMounted" rangeMeters="25"/>
+			<AttackType name="USFoperator_LMGStrafeLong" inCoverOverride="USFoperator_LMGStrafeLongMounted" rangeMeters="60"/>
+			<AttackType name="Rangers_LMGStrafeLongXX" inCoverOverride="Rangers_LMGStrafeLongXXMounted" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_LMG">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="rifle_reld"/>
+			<ReloadEmpty name="rifle_reldempt"/>
+			<Fire name="usf_mk48_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+<!------------Mk48 Mod 1----------------->
+
+
+	<Firearm name="reg_MK48_mod1" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="4"
+			tooltip="@firearm_mk48mod1_name"
+			description="@firearm_mk48mod1_desc"
+			img="data/models/weapons/usf_mk48_mod1_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-14" turnSpeedModifierPercent="-7"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk48_mod1.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk48_mod1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_rvg.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_rvg.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_su233.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_su233_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_4.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="100"
+			closedBolt="0"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="5200"
+			reloadEmptyTime="5500"
+			changeInTime="1000"
+			changeOutTime="900"
+			readyTime="610"
+			guardTime="270"
+
+			accuracyStart="120"
+			accuracyEnd="70"
+			accuracyStartDist="0"
+			accuracyEndDist="60"
+
+			suppressionScale="1.3"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_762x51_name"
+			operationInfoText="@firearm_operation_fullauto_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m240l_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="Rangers_LMGStrafeShort" inCoverOverride="Rangers_LMGStrafeShortMounted" rangeMeters="3"/>
+			<AttackType name="USFoperator_LMGStrafe" inCoverOverride="USFoperator_LMGStrafeMounted" rangeMeters="7"/>
+			<AttackType name="USFoperator_LMGStrafeMed" inCoverOverride="USFoperator_LMGStrafeMedMounted" rangeMeters="25"/>
+			<AttackType name="USFoperator_LMGStrafeLong" inCoverOverride="USFoperator_LMGStrafeLongMounted" rangeMeters="60"/>
+			<AttackType name="Rangers_LMGStrafeLongXX" inCoverOverride="Rangers_LMGStrafeLongXXMounted" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_LMG">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="rifle_reld"/>
+			<ReloadEmpty name="rifle_reldempt"/>
+			<Fire name="usf_mk48_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+
+<!----------------URGI 14------------------->
+
+	<Firearm name="reg_M4URGI" inventoryBinding="PrimaryWeapon" category="rifle" unlockCostBH="3" discountedBy="reg_M4_URGI_115"
+			tooltip="@usf_firearm_m4_urgi145_name"
+			description="@usf_firearm_m4_urgi145_desc"
+			img="data/models/weapons/usf_m4_urgi_14_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2.8" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_m4a1.khm" attachSlot="prop_front_rifle" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_pmag30.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_pmag30_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_ctr.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_ctr_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_urgi_long.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_ngal.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_ngal_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200_flip.khm" attachSlot="LightMount"skipGOSSAO="true"  diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_ngal_1.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_tape_1.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_14-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_muzzle_4prong.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_muzzle_4prong.dds"/>
+
+		<ModifiableParams
+
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2000"
+			reloadEmptyTime="2500"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="325"
+			guardTime="180"
+
+			accuracyStart="250"
+			accuracyEnd="230"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.5"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4URGI_Sup"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="40.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_CarbineRapidFireClose" rangeMeters="3.5"/>
+			<AttackType name="75Rangers_CarbineClose" rangeMeters="10"/>
+			<AttackType name="75Rangers_CarbineMid" inCoverOverride="75Rangers_CarbineMidMounted" rangeMeters="35"/>
+			<AttackType name="75Rangers_CarbineLong" inCoverOverride="75Rangers_CarbineLongMounted" rangeMeters="75"/>
+			<AttackType name="75Rangers_CarbineLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<Firearm name="reg_M4URGI_Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@usf_firearm_m4_urgi145_sup_name"
+			description="@usf_firearm_m4_urgi145_sup_desc"
+			img="data/models/weapons/usf_m4_urgi_14_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2.8" turnSpeedModifierPercent="-1"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_m4a1.khm" attachSlot="prop_front_rifle" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_pmag30.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_pmag30_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_ctr.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_ctr_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_urgi_long.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_ngal.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_ngal_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200_flip.khm" attachSlot="LightMount"skipGOSSAO="true"  diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_ngal_1.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_tape_1.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_14-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_surefire.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_surefire.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2100"
+			reloadEmptyTime="2600"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="375"
+			guardTime="200"
+
+			accuracyStart="250"
+			accuracyEnd="230"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.5"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4URGI"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_surefire_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="40.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_CarbineRapidFireClose" rangeMeters="3.5"/>
+			<AttackType name="75Rangers_CarbineClose" rangeMeters="10"/>
+			<AttackType name="75Rangers_CarbineMid" inCoverOverride="75Rangers_CarbineMidMounted" rangeMeters="35"/>
+			<AttackType name="75Rangers_CarbineLong" inCoverOverride="75Rangers_CarbineLongMounted" rangeMeters="75"/>
+			<AttackType name="75Rangers_CarbineLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+<!---------------URGI 11.5------------------>
+
+
+	<Firearm name="reg_M4_URGI_115" inventoryBinding="PrimaryWeapon" category="rifle" unlockCostBH="3" discountedBy="reg_M4URGI"
+			tooltip="@usf_firearm_m4_urgi115_name"
+			description="@usf_firearm_m4_urgi115_desc"
+			img="data/models/weapons/usf_m4_urgi_11_2_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_urgi10.khm" attachSlot="prop_front_rifle" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_pmag30.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_pmag30_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_sls.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_sls_2.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_urgi_mid.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_ngal.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_ngal_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_scout.khm" attachSlot="LightMount" skipGOSSAO="true"  diffuseTex="data/models/weapons/attachments/usf_light_scout_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_surefire_1.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_afg2.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_afg2.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_11-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_muzzle_4prong.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_muzzle_4prong.dds"/>
+
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1800"
+			reloadEmptyTime="2500"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="325"
+			guardTime="160"
+
+			accuracyStart="240"
+			accuracyEnd="230"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.3"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4_URGI_115_Sup"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="10.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_SBRRapidFireClose" rangeMeters="3.5"/>
+			<AttackType name="75Rangers_SBRClose" rangeMeters="10"/>
+			<AttackType name="75Rangers_SBRMid" inCoverOverride="75Rangers_SBRMidMounted" rangeMeters="18"/>
+			<AttackType name="75Rangers_SBRLong" inCoverOverride="75Rangers_SBRLongMounted" rangeMeters="35"/>
+			<AttackType name="75Rangers_SBRLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_mk18_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<Firearm name="reg_M4_URGI_115_Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@usf_firearm_m4_urgi115_sup_name"
+			description="@usf_firearm_m4_urgi115_sup_desc"
+			img="data/models/weapons/usf_m4_urgi_11_2_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="-1"/>
+
+		<RenderObject3D model="data/models/weapons/usf_cube_urgi10.khm" attachSlot="prop_front_rifle" diffuseTex=""/>
+		<RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_pmag30.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_pmag30_1.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_stock_sls.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_sls_2.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_rail_urgi_mid.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_ngal.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_ngal_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_scout.khm" attachSlot="LightMount" skipGOSSAO="true"  diffuseTex="data/models/weapons/attachments/usf_light_scout_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_surefire_1.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_afg2.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_afg2.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_11-5.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_surefire.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_surefire.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="30"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1900"
+			reloadEmptyTime="2600"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="355"
+			guardTime="190"
+
+			accuracyStart="240"
+			accuracyEnd="230"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+
+			suppressionScale="1.3"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_M4_URGI_115"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_surefire_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="10.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_SBRRapidFireClose" rangeMeters="3.5"/>
+			<AttackType name="75Rangers_SBRClose" rangeMeters="10"/>
+			<AttackType name="75Rangers_SBRMid" inCoverOverride="75Rangers_SBRMidMounted" rangeMeters="18"/>
+			<AttackType name="75Rangers_SBRLong" inCoverOverride="75Rangers_SBRLongMounted" rangeMeters="35"/>
+			<AttackType name="75Rangers_SBRLongXX" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+<!---------------URGI 10.3 - Unused ------------------>
+
+
+<Firearm name="usf_reg_M4_URGI_103" inventoryBinding="PrimaryWeapon" category="rifle" unlockCostBH="3"
+    tooltip="@usf_firearm_m4_urgi103_name"
+    description="@usf_firearm_m4_urgi103_desc"
+    img="data/models/weapons/usf_m4_urgi_10_ui.dds"
+
+    animationSet="rifle"
+  >
+  <MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="0"/>
+
+  <RenderObject3D model="data/models/weapons/usf_cube_urgi10.khm" attachSlot="prop_front_rifle" diffuseTex=""/>
+  <RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+  <RenderObject3D model="data/models/weapons/parts/usf_mag_pmag30.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_pmag30_1.dds"/>
+  <RenderObject3D model="data/models/weapons/parts/usf_stock_sls.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_sls_2.dds"/>
+  <RenderObject3D model="data/models/weapons/parts/usf_rail_urgi_short.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_ngal.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_ngal_1.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_light_scout.khm" attachSlot="LightMount" skipGOSSAO="true"  diffuseTex="data/models/weapons/attachments/usf_light_scout_1.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_switch_ngal_1.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_switch_tape_2.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_2.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_grip_afg2.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_afg2.dds"/>
+  <RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_10-3.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+  <RenderObject3D model="data/models/weapons/parts/usf_muzzle_4prong.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_muzzle_4prong.dds"/>
+
+
+  <ModifiableParams
+    numPellets="1"
+    roundsPerMagazine="30"
+    closedBolt="1"
+    suppressArea="1"
+
+    cyclicReload="0"
+    reloadTime="1800"
+    reloadEmptyTime="2500"
+    changeInTime="0"
+    changeOutTime="0"
+    readyTime="325"
+    guardTime="160"
+
+    accuracyStart="240"
+    accuracyEnd="230"
+    accuracyStartDist="0"
+    accuracyEndDist="100"
+
+    suppressionScale="1.3"
+  />
+
+  <Params
+    caliberInfoText="@firearm_caliber_556x45_name"
+    operationInfoText="@firearm_operation_semifull_name"
+    ejectingShellEntity="BulletCasingLarge"
+    magazineEntity="m4_mag"
+    suppressedSwitch="reg_M4_URGI_103_Sup"
+    ai_rangeMin="1.0"
+    ai_rangeOptimal="10.0"
+    ai_rangeMax="25.0"
+    ai_stopWhenShooting="false"
+    hasLaser="true"
+  />
+
+  <AttackTypes>
+    <AttackType name="75Rangers_SBRRapidFireClose" rangeMeters="3.5"/>
+    <AttackType name="75Rangers_SBRClose" rangeMeters="10"/>
+    <AttackType name="75Rangers_SBRMid" inCoverOverride="75Rangers_SBRMidMounted" rangeMeters="18"/>
+    <AttackType name="75Rangers_SBRLong" inCoverOverride="75Rangers_SBRLongMounted" rangeMeters="35"/>
+    <AttackType name="75Rangers_SBRLongXX" rangeMeters="999"/>
+  </AttackTypes>
+
+  <MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+  </MuzzleFlash>
+
+  <Sounds>
+    <!-- max 4 variants for each action -->
+    <Equip name="rifle_eqp"/>
+    <Unequip name="rifle_neqp"/>
+    <Reload name="usf_m4_reld"/>
+    <ReloadEmpty name="usf_m4_reldempt"/>
+    <Fire name="usf_mk18_fire"/>
+    <ShellDrop name="rifle_shell_drop"/>
+    <Empty name="gen_empty"/>
+  </Sounds>
+</Firearm>
+
+
+<Firearm name="usf_reg_M4_URGI_103_Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+    tooltip="@usf_firearm_m4_urgi103_sup_name"
+    description="@usf_firearm_m4_urgi103_sup_desc"
+    img="data/models/weapons/usf_m4_urgi_10_ui.dds"
+
+    animationSet="rifle"
+  >
+  <MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="-1"/>
+
+  <RenderObject3D model="data/models/weapons/usf_cube_urgi10.khm" attachSlot="prop_front_rifle" diffuseTex=""/>
+  <RenderObject3D model="data/models/weapons/parts/usf_m4_receiver.khm" attachSlot="receiver" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+  <RenderObject3D model="data/models/weapons/parts/usf_mag_pmag30.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_pmag30_1.dds"/>
+  <RenderObject3D model="data/models/weapons/parts/usf_stock_sls.khm" attachSlot="Buffer_Tube" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_stock_sls_2.dds"/>
+  <RenderObject3D model="data/models/weapons/parts/usf_rail_urgi_short.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_ngal.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_ngal_1.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_light_scout.khm" attachSlot="LightMount" skipGOSSAO="true"  diffuseTex="data/models/weapons/attachments/usf_light_scout_1.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_switch_ngal_1.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_switch_tape_2.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_2.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_grip_afg2.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_afg2.dds"/>
+  <RenderObject3D model="data/models/weapons/parts/usf_barrel_m4_10-3.khm" attachSlot="Barrel_Nut" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+  <RenderObject3D model="data/models/weapons/parts/usf_muzzle_4prong.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_muzzle_4prong.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_silencer_surefire.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_surefire.dds"/>
+
+  <ModifiableParams
+    numPellets="1"
+    roundsPerMagazine="30"
+    closedBolt="1"
+    suppressArea="1"
+
+    cyclicReload="0"
+    reloadTime="1900"
+    reloadEmptyTime="2600"
+    changeInTime="0"
+    changeOutTime="0"
+    readyTime="355"
+    guardTime="190"
+
+    accuracyStart="240"
+    accuracyEnd="230"
+    accuracyStartDist="0"
+    accuracyEndDist="100"
+
+    suppressionScale="1.3"
+  />
+
+  <Params
+    caliberInfoText="@firearm_caliber_556x45_name"
+    operationInfoText="@firearm_operation_semifull_name"
+    ejectingShellEntity="BulletCasingLarge"
+    magazineEntity="m4_mag"
+    suppressedSwitch="reg_M4_URGI_103"
+    suppressedImg="data/models/weapons/attachments/usf_silencer_surefire_ui.dds"
+    ai_rangeMin="1.0"
+    ai_rangeOptimal="10.0"
+    ai_rangeMax="25.0"
+    ai_stopWhenShooting="false"
+    hasLaser="true"
+  />
+
+  <AttackTypes>
+    <AttackType name="75Rangers_SBRRapidFireClose" rangeMeters="3.5"/>
+    <AttackType name="75Rangers_SBRClose" rangeMeters="10"/>
+    <AttackType name="75Rangers_SBRMid" inCoverOverride="75Rangers_SBRMidMounted" rangeMeters="18"/>
+    <AttackType name="75Rangers_SBRLong" inCoverOverride="75Rangers_SBRLongMounted" rangeMeters="35"/>
+    <AttackType name="75Rangers_SBRLongXX" rangeMeters="999"/>
+  </AttackTypes>
+
+  <MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+  </MuzzleFlash>
+
+  <Sounds>
+    <!-- max 4 variants for each action -->
+    <Equip name="rifle_eqp"/>
+    <Unequip name="rifle_neqp"/>
+    <Reload name="usf_m4_reld"/>
+    <ReloadEmpty name="usf_m4_reldempt"/>
+    <Fire name="usf_m4sup_fire"/>
+    <ShellDrop name="rifle_shell_drop"/>
+    <Empty name="gen_empty"/>
+  </Sounds>
+</Firearm>
+
+<!--------------- MK18 Raptr ------------------>
+
+
+<Firearm name="usf_reg_mk18_raptr" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="5"
+    tooltip="@usf_firearm_mk18_raptr_name"
+    description="@usf_firearm_mk18_raptr_desc"
+    img="data/models/weapons/usf_mk18_raptr_ui.dds"
+
+    animationSet="rifle"
+  >
+  <MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="0"/>
+
+  <RenderObject3D model="data/models/weapons/usf_mk18_raptr.khm" attachSlot="prop_front_rifle" diffuseTex="data/models/weapons/usf_mk18_raptr.dds"/>
+
+
+  <ModifiableParams
+    numPellets="1"
+    roundsPerMagazine="30"
+    closedBolt="1"
+    suppressArea="1"
+
+    cyclicReload="0"
+    reloadTime="1800"
+    reloadEmptyTime="2500"
+    changeInTime="0"
+    changeOutTime="0"
+    readyTime="325"
+    guardTime="160"
+
+    accuracyStart="240"
+    accuracyEnd="230"
+    accuracyStartDist="0"
+    accuracyEndDist="100"
+
+    suppressionScale="1.3"
+  />
+
+  <Params
+    caliberInfoText="@firearm_caliber_556x45_name"
+    operationInfoText="@firearm_operation_semifull_name"
+    ejectingShellEntity="BulletCasingLarge"
+    magazineEntity="m4_mag"
+    suppressedSwitch="usf_reg_mk18_raptr_sup"
+    ai_rangeMin="1.0"
+    ai_rangeOptimal="10.0"
+    ai_rangeMax="25.0"
+    ai_stopWhenShooting="false"
+    hasLaser="true"
+  />
+
+  <AttackTypes>
+    <AttackType name="75Rangers_SBRRapidFireClose" rangeMeters="3.5"/>
+    <AttackType name="75Rangers_SBRClose" rangeMeters="10"/>
+    <AttackType name="75Rangers_SBRMid" inCoverOverride="75Rangers_SBRMidMounted" rangeMeters="18"/>
+    <AttackType name="75Rangers_SBRLong" inCoverOverride="75Rangers_SBRLongMounted" rangeMeters="35"/>
+    <AttackType name="75Rangers_SBRLongXX" rangeMeters="999"/>
+  </AttackTypes>
+
+  <MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+  </MuzzleFlash>
+
+  <Sounds>
+    <!-- max 4 variants for each action -->
+    <Equip name="rifle_eqp"/>
+    <Unequip name="rifle_neqp"/>
+    <Reload name="usf_m4_reld"/>
+    <ReloadEmpty name="usf_m4_reldempt"/>
+    <Fire name="usf_mk18_fire"/>
+    <ShellDrop name="rifle_shell_drop"/>
+    <Empty name="gen_empty"/>
+  </Sounds>
+</Firearm>
+
+<Firearm name="usf_reg_mk18_raptr_sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+    tooltip="@usf_firearm_mk18_raptr_sup_name"
+    description="@usf_firearm_mk18_raptr_sup_desc"
+    img="data/models/weapons/usf_mk18_raptr_ui.dds"
+
+    animationSet="rifle"
+  >
+  <MobilityModifiers moveSpeedModifierPercent="-1.5" turnSpeedModifierPercent="-1"/>
+
+  <RenderObject3D model="data/models/weapons/usf_mk18_raptr.khm" attachSlot="prop_front_rifle" diffuseTex="data/models/weapons/usf_mk18_raptr.dds"/>
+  <RenderObject3D model="data/models/weapons/attachments/usf_silencer_surefire.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_surefire.dds"/>
+
+  <ModifiableParams
+    numPellets="1"
+    roundsPerMagazine="30"
+    closedBolt="1"
+    suppressArea="1"
+
+    cyclicReload="0"
+    reloadTime="1900"
+    reloadEmptyTime="2600"
+    changeInTime="0"
+    changeOutTime="0"
+    readyTime="355"
+    guardTime="190"
+
+    accuracyStart="240"
+    accuracyEnd="230"
+    accuracyStartDist="0"
+    accuracyEndDist="100"
+
+    suppressionScale="1.3"
+  />
+
+  <Params
+    caliberInfoText="@firearm_caliber_556x45_name"
+    operationInfoText="@firearm_operation_semifull_name"
+    ejectingShellEntity="BulletCasingLarge"
+    magazineEntity="m4_mag"
+    suppressedSwitch="usf_reg_mk18_raptr"
+    suppressedImg="data/models/weapons/attachments/usf_silencer_surefire_ui.dds"
+    ai_rangeMin="1.0"
+    ai_rangeOptimal="10.0"
+    ai_rangeMax="25.0"
+    ai_stopWhenShooting="false"
+    hasLaser="true"
+  />
+
+  <AttackTypes>
+    <AttackType name="75Rangers_SBRRapidFireClose" rangeMeters="3.5"/>
+    <AttackType name="75Rangers_SBRClose" rangeMeters="10"/>
+    <AttackType name="75Rangers_SBRMid" inCoverOverride="75Rangers_SBRMidMounted" rangeMeters="18"/>
+    <AttackType name="75Rangers_SBRLong" inCoverOverride="75Rangers_SBRLongMounted" rangeMeters="35"/>
+    <AttackType name="75Rangers_SBRLongXX" rangeMeters="999"/>
+  </AttackTypes>
+
+  <MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+    <Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+  </MuzzleFlash>
+
+  <Sounds>
+    <!-- max 4 variants for each action -->
+    <Equip name="rifle_eqp"/>
+    <Unequip name="rifle_neqp"/>
+    <Reload name="usf_m4_reld"/>
+    <ReloadEmpty name="usf_m4_reldempt"/>
+    <Fire name="usf_m4sup_fire"/>
+    <ShellDrop name="rifle_shell_drop"/>
+    <Empty name="gen_empty"/>
+  </Sounds>
+</Firearm>
+
+
+<!-------------Mk17 5.56 Conversion----------------->
+
+	<Firearm name="reg_MK17CON556" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="5"
+			tooltip="@firearm_mk17_con556_name"
+			description="@firearm_mk17_con556_desc"
+			img="data/models/weapons/usf_mk17_rcr_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk17_rcr.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17_rcr.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mk17_upper.khm" attachSlot="Parts" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17_rcr.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_pmag40.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_pmag40.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_tango.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_tango_2.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="40"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2250"
+			reloadEmptyTime="2750"
+			changeInTime="100"
+			changeOutTime="100"
+			readyTime="350"
+			guardTime="175"
+
+			accuracyStart="110"
+			accuracyEnd="70"
+			accuracyStartDist="0"
+			accuracyEndDist="50"
+
+			suppressionScale="1.2"
+		/>
+
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_MK17CON556_Sup"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="10.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_Autorifle_Short" inCoverOverride="75Rangers_AutorifleShortMounted" rangeMeters="4.5"/>
+			<AttackType name="75Rangers_Autorifle" inCoverOverride="75Rangers_AutorifleMounted" rangeMeters="10"/>
+			<AttackType name="75Rangers_Autorifle_Med" inCoverOverride="75Rangers_AutorifleMedMounted" rangeMeters="18"/>
+			<AttackType name="75Rangers_AutorifleLong" inCoverOverride="75Rangers_AutrifleLongMounted" rangeMeters="35"/>
+			<AttackType name="75Rangers_AutorifleLongXX" inCoverOverride="75Rangers_AutorifleXXMounted" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+	<Firearm name="reg_MK17CON556_Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@firearm_mk17_con556_sup_name"
+			description="@firearm_mk17_con556_sup_desc"
+			img="data/models/weapons/usf_mk17_rcr_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="-2"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk17_rcr.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17_rcr.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mk17_upper.khm" attachSlot="Parts" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17_rcr.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_pmag40.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_mag_pmag40.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_tango.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_tango_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_aac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_aac.dds"/>
+
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="40"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2350"
+			reloadEmptyTime="2850"
+			changeInTime="120"
+			changeOutTime="120"
+			readyTime="375"
+			guardTime="186"
+
+			accuracyStart="110"
+			accuracyEnd="70"
+			accuracyStartDist="0"
+			accuracyEndDist="50"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_556x45_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="m4_mag"
+			suppressedSwitch="reg_MK17CON556"
+			suppressedImg="data/models/weapons/attachments/basic_silencer_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="10.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="false"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_Autorifle_Short" inCoverOverride="75Rangers_AutorifleShortMounted" rangeMeters="4.5"/>
+			<AttackType name="75Rangers_Autorifle" inCoverOverride="75Rangers_AutorifleMounted" rangeMeters="10"/>
+			<AttackType name="75Rangers_Autorifle_Med" inCoverOverride="75Rangers_AutorifleMedMounted" rangeMeters="18"/>
+			<AttackType name="75Rangers_AutorifleLong" inCoverOverride="75Rangers_AutrifleLongMounted" rangeMeters="35"/>
+			<AttackType name="75Rangers_AutorifleLongXX" inCoverOverride="75Rangers_AutorifleXXMounted" rangeMeters="999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_m4sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+<!---------------MK17 STD-------------------->
+
+
+	<Firearm name="reg_Mk17" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="4"
+			tooltip="@firearm_mk17_name"
+			description="@firearm_mk17_desc"
+			img="data/models/weapons/usf_mk17_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="-9"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk17.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mk17_upper.khm" attachSlot="Parts" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mk17_lower.khm" attachSlot="Parts" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_tape_3.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_kac.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_kac_1.dds"/>
+
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="20"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2500"
+			reloadEmptyTime="3200"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="500"
+			guardTime="300"
+
+			accuracyStart="250"
+			accuracyEnd="200"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_762x51_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="mk17_mag"
+			suppressedSwitch="reg_Mk17Sup"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_HeavyRapidFireClose" rangeMeters="2"/>
+			<AttackType name="75Rangers_HeavyClose" rangeMeters="10"/>
+			<AttackType name="75Rangers_HeavyMid" inCoverOverride="75Rangers_HeavyMidMounted" rangeMeters="25"/>
+			<AttackType name="75Rangers_HeavyLong" inCOverOverride="75Rangers_HeavyLongMounted" rangeMeters="60"/>
+			<AttackType name="75Rangers_HeavyLongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_mk17std_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<Firearm name="reg_Mk17Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@firearm_mk17_sup_name"
+			description="@firearm_mk17_sup_desc"
+			img="data/models/weapons/usf_mk17_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="-12"/>
+		<ConcealmentModifier add="-3"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk17.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mk17_upper.khm" attachSlot="Parts" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mk17_lower.khm" attachSlot="Parts" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_wmx200.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_wmx200.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_tape_3.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_rail_urgi_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_kac.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_kac_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_mk17.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_mk17.dds"/>
+
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="20"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2500"
+			reloadEmptyTime="3200"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="500"
+			guardTime="300"
+
+			accuracyStart="250"
+			accuracyEnd="200"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_762x51_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="mk17_mag"
+			suppressedSwitch="reg_Mk17"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_mk17_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_HeavyRapidFireClose" rangeMeters="2"/>
+			<AttackType name="75Rangers_HeavyClose" rangeMeters="10"/>
+			<AttackType name="75Rangers_HeavyMid" inCoverOverride="75Rangers_HeavyMidMounted" rangeMeters="25"/>
+			<AttackType name="75Rangers_HeavyLong" inCOverOverride="75Rangers_HeavyLongMounted" rangeMeters="60"/>
+			<AttackType name="75Rangers_HeavyLongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_mk17sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+<!---------------------Mk17 CQC--------------------->
+
+
+	<Firearm name="reg_MK17CQC" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="5"
+			tooltip="@usf_firearm_mk17cqc_name"
+			description="@usf_firearm_mk17cqc_desc"
+			img="data/models/weapons/usf_mk17_cqc_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-3" turnSpeedModifierPercent="-6"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk17_cqc.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17_cqc.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mk17_upper.khm" attachSlot="Parts" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17_cqc.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mk17_lower.khm" attachSlot="Parts" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17_cqc.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_4.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_su233.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_su233_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_insight_5.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_afg.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_afg_2.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="20"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2400"
+			reloadEmptyTime="3200"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="380"
+			guardTime="270"
+
+			accuracyStart="225"
+			accuracyEnd="200"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_762x51_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="mk17_mag"
+			suppressedSwitch="reg_MK17CQC Sup"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_HeavyRapidFireClose" rangeMeters="2"/>
+			<AttackType name="75Rangers_HeavyClose" rangeMeters="9"/>
+			<AttackType name="75Rangers_HeavyMid" inCoverOverride="75Rangers_HeavyMidMounted" rangeMeters="35"/>
+			<AttackType name="75Rangers_HeavyLong" inCOverOverride="75Rangers_HeavyLongMounted" rangeMeters="45"/>
+			<AttackType name="75Rangers_HeavyLongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_mk17std_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<Firearm name="reg_MK17CQC Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@firearm_mk17cqc_sup_name"
+			description="@firearm_mk17cqc_sup_desc"
+			img="data/models/weapons/usf_mk17_cqc_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-3" turnSpeedModifierPercent="-8"/>
+
+		<RenderObject3D model="data/models/weapons/usf_mk17_cqc.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17_cqc.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mk17_upper.khm" attachSlot="Parts" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17_cqc.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mk17_lower.khm" attachSlot="Parts" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk17_cqc.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_4.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_su233.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_su233_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_switch_insight_5.khm" attachSlot="SwitchMount" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/usf_m4_receiver_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_grip_afg.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_afg_2.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_mk17.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_mk17.dds"/>
+
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="20"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="2400"
+			reloadEmptyTime="3200"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="380"
+			guardTime="270"
+
+			accuracyStart="225"
+			accuracyEnd="200"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_762x51_name"
+			operationInfoText="@firearm_operation_semifull_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="mk17_mag"
+			suppressedSwitch="reg_MK17CQC"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_mk17_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_HeavyRapidFireClose" rangeMeters="2"/>
+			<AttackType name="75Rangers_HeavyClose" rangeMeters="9"/>
+			<AttackType name="75Rangers_HeavyMid" inCoverOverride="75Rangers_HeavyMidMounted" rangeMeters="35"/>
+			<AttackType name="75Rangers_HeavyLong" inCOverOverride="75Rangers_HeavyLongMounted" rangeMeters="45"/>
+			<AttackType name="75Rangers_HeavyLongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_mk17sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+	<Firearm name="reg_M110" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="5"
+			tooltip="@firearm_m110_sass_name"
+			description="@firearm_m110_sass_desc"
+			img="data/models/weapons/usf_m110_ui.dds"
+
+			animationSet="rifle"
+		>
+
+		<MobilityModifiers moveSpeedModifierPercent="-9" turnSpeedModifierPercent="-12"/>
+
+		<RenderObject3D model="data/models/weapons/usf_m110.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_m110_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_bipod_harris.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_m110_1.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="20"
+			closedBolt="1"
+
+			cyclicReload="0"
+			reloadTime="2700"
+			reloadEmptyTime="3300"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="600"
+			guardTime="380"
+
+			accuracyStart="375"
+			accuracyEnd="300"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_762x51_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingLarge"
+			magazineEntity="mk17_mag"
+			suppressedSwitch="reg_M110sup"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_DMRClose" rangeMeters="4"/>
+			<AttackType name="75Rangers_DMRMid" rangeMeters="15"/>
+			<AttackType name="75Rangers_DMRLong" inCoverOverRide="75Rangers_DMRlongMounted" rangeMeters="40"/>
+			<AttackType name="75Rangers_DMRlongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_sr25_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<Firearm name="reg_M110sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+			tooltip="@firearm_m110_sass_sup_name"
+			description="@firearm_m110_sass_sup_desc"
+			img="data/models/weapons/usf_m110_sup_ui.dds"
+
+			animationSet="rifle"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-9" turnSpeedModifierPercent="-15"/>
+
+		<RenderObject3D model="data/models/weapons/usf_m110.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_m110_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_bipod_harris.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_m110_1.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_mk11.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_mk11_tan.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="20"
+			closedBolt="1"
+
+			cyclicReload="0"
+			reloadTime="3200"
+			reloadEmptyTime="3700"
+			changeInTime="0"
+			changeOutTime="0"
+			readyTime="680"
+			guardTime="425"
+
+			accuracyStart="375"
+			accuracyEnd="300"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_762x51_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingLarge"
+			suppressedImg="data/models/weapons/attachments/usf_silencer_mk11_ui.dds"
+			magazineEntity="mk17_mag"
+			suppressedSwitch="reg_M110"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="14.0"
+			ai_rangeMax="25.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75Rangers_DMRClose" rangeMeters="4"/>
+			<AttackType name="75Rangers_DMRMid" rangeMeters="15"/>
+			<AttackType name="75Rangers_DMRLong" inCoverOverRide="75Rangers_DMRlongMounted" rangeMeters="40"/>
+			<AttackType name="75Rangers_DMRlongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Rifle">
+			<Flare particles="usf_t1_FX_MUZZLE_FLASH_RIFLE_SDLARGE" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<Unequip name="rifle_neqp"/>
+			<Reload name="usf_m4_reld"/>
+			<ReloadEmpty name="usf_m4_reldempt"/>
+			<Fire name="usf_mk17sup_fire"/>
+			<ShellDrop name="rifle_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+<!-----------M9 Pistol----------->
+
+<Firearm name="reg_M9_Pistol" inventoryBinding="SecondaryWeapon" category="pistol" unlockCost="0"
+			tooltip="@usf_firarms_m9_name"
+			description="@usf_firarms_m9_desc"
+			img="data/models/weapons/usf_m9_ui.dds"
+
+			animationSet="pistol"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-1.2" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/weapons/usf_m9.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/usf_m9.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_holster.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_holster_cb.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="15"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1100"
+			reloadEmptyTime="1400"
+			changeInTime="500"
+			changeOutTime="700"
+			readyTime="90"
+			guardTime="50"
+
+			accuracyStart="125"
+			accuracyEnd="65"
+			accuracyStartDist="7"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_9x19_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingSmall"
+			magazineEntity="pm63_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="3.0"
+			ai_rangeMax="15.0"
+			ai_stopWhenShooting="false"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75rangers_PistolBillDrill" rangeMeters="4"/>
+			<AttackType name="75rangers_PistolDoubleTap" rangeMeters="9" priority="0"/>
+			<AttackType name="75rangers_PistolAimedFire" rangeMeters="15" priority="0"/>
+			<AttackType name="75rangers_PistolAimedFireLong" rangeMeters="25"/>
+			<AttackType name="75rangers_PistolAimedFireLongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_01" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_02" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_03" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="pistol_eqp"/>
+			<Unequip name="pistol_neqp"/>
+			<Reload name="pistol_reld"/>
+			<ReloadEmpty name="pistol_reldempt"/>
+			<Fire name="usf_m9_fire"/>
+			<ShellDrop name="pistol_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+<!-----------Glock 17 Pistol----------->
+
+
+<Firearm name="reg_G17_Pistol" inventoryBinding="SecondaryWeapon" category="pistol" unlockCost="1"
+			tooltip="Glock 17"
+			description="Found on base by your supply sergeant, these TPE Glock 17 pistols are the perfect replacement for the crappy Beretta M9's that big army issues."
+			img="data/models/weapons/g22_ui.dds"
+
+			animationSet="pistol"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-1.2" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/weapons/usf_g17.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/usf_glock.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_x300.khm" attachSlot="LightMount_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_x300.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_glock.khm" attachSlot="Mag_Pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_glock.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_holster.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_holster_blk.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="23"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1100"
+			reloadEmptyTime="1400"
+			changeInTime="500"
+			changeOutTime="700"
+			readyTime="90"
+			guardTime="50"
+
+			accuracyStart="125"
+			accuracyEnd="65"
+			accuracyStartDist="7"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_9x19_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingSmall"
+			magazineEntity="pm63_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="3.0"
+			ai_rangeMax="15.0"
+			ai_stopWhenShooting="false"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75rangers_PistolBillDrill" rangeMeters="4"/>
+			<AttackType name="75rangers_PistolDoubleTap" rangeMeters="9" priority="0"/>
+			<AttackType name="75rangers_PistolAimedFire" rangeMeters="15" priority="0"/>
+			<AttackType name="75rangers_PistolAimedFireLong" rangeMeters="25"/>
+			<AttackType name="75rangers_PistolAimedFireLongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_01" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_02" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_03" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="pistol_eqp"/>
+			<Unequip name="pistol_neqp"/>
+			<Reload name="pistol_reld"/>
+			<ReloadEmpty name="pistol_reldempt"/>
+			<Fire name="usf_glock_fire"/>
+			<ShellDrop name="pistol_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+  <!-----------M17 Pistol----------->
+
+
+  <Firearm name="reg_M17_Pistol" inventoryBinding="SecondaryWeapon" category="pistol" unlockCost="1"
+  			tooltip="@usf_firearm_m17_name"
+  			description="@usf_firearm_m17_desc"
+  			img="data/models/weapons/m17_ui.dds"
+
+  			animationSet="pistol"
+  		>
+  		<MobilityModifiers moveSpeedModifierPercent="-1.2" turnSpeedModifierPercent="0"/>
+
+  		<RenderObject3D model="data/models/weapons/m17.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/m17.dds" skipGOSSAO="true"/>
+      <RenderObject3D model="data/models/humans/attachments/usf_holster.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_holster_mc.dds"/>
+
+  		<ModifiableParams
+  			numPellets="1"
+  			roundsPerMagazine="17"
+  			closedBolt="1"
+  			suppressArea="1"
+
+  			cyclicReload="0"
+  			reloadTime="1100"
+  			reloadEmptyTime="1400"
+  			changeInTime="500"
+  			changeOutTime="700"
+  			readyTime="90"
+  			guardTime="50"
+
+  			accuracyStart="125"
+  			accuracyEnd="65"
+  			accuracyStartDist="7"
+  			accuracyEndDist="100"
+  		/>
+
+  		<Params
+  			caliberInfoText="@firearm_caliber_9x19_name"
+  			operationInfoText="@firearm_operation_semiauto_name"
+  			ejectingShellEntity="BulletCasingSmall"
+  			magazineEntity="pm63_mag"
+  			ai_rangeMin="1.0"
+  			ai_rangeOptimal="3.0"
+  			ai_rangeMax="15.0"
+  			ai_stopWhenShooting="false"
+  		/>
+
+  		<AttackTypes>
+  			<AttackType name="75rangers_PistolBillDrill" rangeMeters="4"/>
+  			<AttackType name="75rangers_PistolDoubleTap" rangeMeters="9" priority="0"/>
+  			<AttackType name="75rangers_PistolAimedFire" rangeMeters="15" priority="0"/>
+  			<AttackType name="75rangers_PistolAimedFireLong" rangeMeters="25"/>
+  			<AttackType name="75rangers_PistolAimedFireLongXX" rangeMeters="9999"/>
+  		</AttackTypes>
+
+  		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+  			<Flare particles="FX_MUZZLE_FLASH_PISTOL_01" />
+  			<Flare particles="FX_MUZZLE_FLASH_PISTOL_02" />
+  			<Flare particles="FX_MUZZLE_FLASH_PISTOL_03" />
+  			<Flare particles="FX_MUZZLE_FLASH_PISTOL_04" />
+  		</MuzzleFlash>
+
+  		<Sounds>
+  			<!-- max 4 variants for each action -->
+  			<Equip name="pistol_eqp"/>
+  			<Unequip name="pistol_neqp"/>
+  			<Reload name="pistol_reld"/>
+  			<ReloadEmpty name="pistol_reldempt"/>
+  			<Fire name="usf_glock_fire"/>
+  			<ShellDrop name="pistol_shell_drop"/>
+  			<Empty name="gen_empty"/>
+  		</Sounds>
+  	</Firearm>
+
+
+<!--------------Glock 19 Pistol---------------->
+
+
+
+
+<Firearm name="reg_mk27_mod2_Pistol" inventoryBinding="SecondaryWeapon" category="pistol" unlockCost="2"
+			tooltip="@usf_firearm_mk27_mod2_name"
+			description="@usf_firearm_mk27_mod2_desc"
+			img="data/models/weapons/g19_sup_ui.dds"
+
+			animationSet="pistol"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-0.8" turnSpeedModifierPercent="0"/>
+
+		<RenderObject3D model="data/models/weapons/usf_g19.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/usf_glock.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_x300.khm" attachSlot="LightMount_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_x300.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_glock.khm" attachSlot="Mag_Pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_glock.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_holster.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_holster_mc.dds"/>
+
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="15"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1100"
+			reloadEmptyTime="1400"
+			changeInTime="500"
+			changeOutTime="765"
+			readyTime="85"
+			guardTime="50"
+
+			accuracyStart="120"
+			accuracyEnd="51"
+			accuracyStartDist="7"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_9x19_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingSmall"
+			magazineEntity="pm63_mag"
+			suppressedSwitch="reg_MK27_mod2_Sup_Pistol"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="3.0"
+			ai_rangeMax="15.0"
+			ai_stopWhenShooting="false"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75rangers_PistolBillDrill" rangeMeters="4"/>
+			<AttackType name="75rangers_PistolDoubleTap" rangeMeters="9" priority="0"/>
+			<AttackType name="75rangers_PistolAimedFire" rangeMeters="15" priority="0"/>
+			<AttackType name="75rangers_PistolAimedFireLong" rangeMeters="25"/>
+			<AttackType name="75rangers_PistolAimedFireLongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_01" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_02" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_03" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="pistol_eqp"/>
+			<Unequip name="pistol_neqp"/>
+			<Reload name="pistol_reld"/>
+			<ReloadEmpty name="pistol_reldempt"/>
+			<Fire name="usf_glock_fire"/>
+			<ShellDrop name="pistol_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+
+	<Firearm name="reg_MK27_mod2_Sup_Pistol" inventoryBinding="SecondaryWeaponMuzzle" category="pistol" unlockCost="1"
+			tooltip="@usf_firearm_mk27_mod2_sup_name"
+			description="@usf_firearm_mk27_mod2_sup_desc"
+			img="data/models/weapons/usf_g19sd_sup_ui.dds"
+
+			animationSet="pistol"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-0.8" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+
+		<RenderObject3D model="data/models/weapons/usf_g19.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/usf_glock.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_x300.khm" attachSlot="LightMount_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_x300.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_glock.khm" attachSlot="MagPistol" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_glock.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_mod9x.khm" attachSlot="silencer_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_aac.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_holster.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_holster_mc.dds"/>
+
+			<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="17"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1200"
+			reloadEmptyTime="1500"
+			changeInTime="600"
+			changeOutTime="730"
+			readyTime="93"
+			guardTime="50"
+
+			accuracyStart="120"
+			accuracyEnd="51"
+			accuracyStartDist="7"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_9x19_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingSmall"
+			magazineEntity="pm63_mag"
+			suppressedSwitch="reg_mk27_mod2_Pistol"
+			suppressedImg="data/models/weapons/attachments/basic_silencer_02_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="3.0"
+			ai_rangeMax="15.0"
+			ai_stopWhenShooting="false"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75rangers_PistolBillDrill" rangeMeters="4"/>
+			<AttackType name="75rangers_PistolDoubleTap" rangeMeters="9" priority="0"/>
+			<AttackType name="75rangers_PistolAimedFire" rangeMeters="15" priority="0"/>
+			<AttackType name="75rangers_PistolAimedFireLong" rangeMeters="25"/>
+			<AttackType name="75rangers_PistolAimedFireLongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="pistol_eqp"/>
+			<Unequip name="pistol_neqp"/>
+			<Reload name="pistol_reld"/>
+			<ReloadEmpty name="pistol_reldempt"/>
+			<Fire name="usf_glocksup_fire"/>
+			<ShellDrop name="pistol_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+  <Firearm name="reg_MK46_mod0" inventoryBinding="PrimaryWeapon" category="rifle" unlockCost="0"
+  			tooltip="@usf_firearm_mk46mod0_name"
+  			description="@usf_firearm_mk46mod0_desc"
+  			img="data/models/weapons/usf_mk46_mod0_ui.dds"
+  			animationSet="rifle"
+  			>
+
+  		<MobilityModifiers moveSpeedModifierPercent="-8" turnSpeedModifierPercent="-7"/>
+
+  		<RenderObject3D model="data/models/weapons/usf_mk46_mod0.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk46_mod0_1.dds"/>
+  		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+  		<RenderObject3D model="data/models/weapons/parts/usf_mag_mg_sack.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk46_mod1.dds"/>
+  		<RenderObject3D model="data/models/weapons/attachments/usf_light_952.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_952.dds"/>
+  		<RenderObject3D model="data/models/weapons/attachments/usf_grip_kac.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_kac_2.dds"/>
+
+  		<ModifiableParams
+  			numPellets="1"
+  			roundsPerMagazine="100"
+  			closedBolt="0"
+  			suppressArea="1"
+
+  			cyclicReload="0"
+  			reloadTime="4000"
+  			reloadEmptyTime="4600"
+  			changeInTime="800"
+  			changeOutTime="700"
+  			readyTime="500"
+  			guardTime="270"
+
+  			accuracyStart="120"
+  			accuracyEnd="70"
+  			accuracyStartDist="0"
+  			accuracyEndDist="60"
+
+  			suppressionScale="1.2"
+  		/>
+
+  		<Params
+  			caliberInfoText="@firearm_caliber_556x45_name"
+  			operationInfoText="@firearm_operation_fullauto_name"
+  			ejectingShellEntity="BulletCasingLarge"
+  			magazineEntity="m249_mag"
+  			ai_rangeMin="1.0"
+  			ai_rangeOptimal="14.0"
+  			ai_rangeMax="25.0"
+  			ai_stopWhenShooting="true"
+  			hasLaser="true"
+  			suppressedSwitch="reg_MK46_mod0_Sup"
+  		/>
+
+  		<AttackTypes>
+  			<AttackType name="usf_HandLMG_BurstClose" inCoverOverride="Rangers_LMGStrafeShortMounted" rangeMeters="3"/>
+  			<AttackType name="usf_HandLMG_Burst" inCoverOverride="USFoperator_LMGStrafeMounted" rangeMeters="7"/>
+  			<AttackType name="usf_HandLMG_ShortBurstXXX" inCoverOverride="USFoperator_LMGStrafeMedMounted" rangeMeters="25"/>
+  			<AttackType name="usf_HandLMG_AimedFire" inCoverOverride="USFoperator_LMGStrafeLongMounted" rangeMeters="60"/>
+  			<AttackType name="usf_HandLMG_AimedFireXXX" inCoverOverride="Rangers_LMGStrafeLongXXMounted" rangeMeters="9999"/>
+  		</AttackTypes>
+
+  		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_LMG">
+  			<Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+  			<Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+  			<Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+  			<Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+  		</MuzzleFlash>
+
+  		<Sounds>
+  			<!-- max 4 variants for each action -->
+  			<Equip name="rifle_eqp"/>
+  			<Unequip name="rifle_neqp"/>
+  			<Reload name="rifle_reld"/>
+  			<ReloadEmpty name="rifle_reldempt"/>
+  			<Fire name="usf_mk46_fire"/>
+  			<ShellDrop name="rifle_shell_drop"/>
+  			<Empty name="gen_empty"/>
+  		</Sounds>
+  	</Firearm>
+
+
+
+  	<Firearm name="reg_MK46_mod0_Sup" inventoryBinding="PrimaryWeaponMuzzle" category="rifle" unlockCost="2"
+  			tooltip="@usf_firearm_mk46mod0_sup_name"
+  			 description="@firearm_mk46mod0_sup_desc"
+  			img="data/models/weapons/usf_mk46_mod0_ui.dds"
+  			animationSet="rifle"
+  			>
+  		<MobilityModifiers moveSpeedModifierPercent="-8" turnSpeedModifierPercent="-9"/>
+
+  		<RenderObject3D model="data/models/weapons/usf_mk46_mod0.khm" attachSlot="prop_front_rifle" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk46_mod0_1.dds"/>
+  		<RenderObject3D model="data/models/weapons/attachments/usf_peq15.khm" attachSlot="PeqMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_peq15_3.dds"/>
+  		<RenderObject3D model="data/models/weapons/parts/usf_mag_mg_sack.khm" attachSlot="Mag_Well" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_mk46_mod1.dds"/>
+  		<RenderObject3D model="data/models/weapons/attachments/usf_light_952.khm" attachSlot="LightMount" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_952.dds"/>
+  		<RenderObject3D model="data/models/weapons/attachments/usf_grip_kac.khm" attachSlot="underbarrel" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_grip_kac_2.dds"/>
+  		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_kac.khm" attachSlot="silencer_socket" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_kac_2.dds"/>
+
+  		<ModifiableParams
+  			numPellets="1"
+  			roundsPerMagazine="100"
+  			closedBolt="0"
+  			suppressArea="1"
+
+  			cyclicReload="0"
+  			reloadTime="4100"
+  			reloadEmptyTime="4700"
+  			changeInTime="800"
+  			changeOutTime="700"
+  			readyTime="500"
+  			guardTime="270"
+
+  			accuracyStart="120"
+  			accuracyEnd="70"
+  			accuracyStartDist="0"
+  			accuracyEndDist="60"
+
+  			suppressionScale="1.2"
+  		/>
+
+  		<Params
+  			caliberInfoText="@firearm_caliber_556x45_name"
+  			operationInfoText="@firearm_operation_fullauto_name"
+  			ejectingShellEntity="BulletCasingLarge"
+  			magazineEntity="m249_mag"
+  			ai_rangeMin="1.0"
+  			ai_rangeOptimal="14.0"
+  			ai_rangeMax="25.0"
+  			ai_stopWhenShooting="true"
+  			hasLaser="true"
+  			suppressedSwitch="reg_MK46_mod0"
+  			suppressedImg="data/models/weapons/attachments/usf_silencer_kac_ui.dds"
+  		/>
+
+  		<AttackTypes>
+  			<AttackType name="usf_HandLMG_BurstClose" inCoverOverride="Rangers_LMGStrafeShortMounted" rangeMeters="3"/>
+  			<AttackType name="usf_HandLMG_Burst" inCoverOverride="USFoperator_LMGStrafeMounted" rangeMeters="7"/>
+  			<AttackType name="usf_HandLMG_ShortBurstXXX" inCoverOverride="USFoperator_LMGStrafeMedMounted" rangeMeters="25"/>
+  			<AttackType name="usf_HandLMG_AimedFire" inCoverOverride="USFoperator_LMGStrafeLongMounted" rangeMeters="60"/>
+  			<AttackType name="usf_HandLMG_AimedFireXXX" inCoverOverride="Rangers_LMGStrafeLongXXMounted" rangeMeters="9999"/>
+  		</AttackTypes>
+
+  		<MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_LMG">
+  			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+  			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+  			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+  			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+  		</MuzzleFlash>
+
+  		<Sounds>
+  			<!-- max 4 variants for each action -->
+  			<Equip name="rifle_eqp"/>
+  			<Unequip name="rifle_neqp"/>
+  			<Reload name="rifle_reld"/>
+  			<ReloadEmpty name="rifle_reldempt"/>
+  			<Fire name="usf_mk46sup_fire"/>
+  			<ShellDrop name="rifle_shell_drop"/>
+  			<Empty name="gen_empty"/>
+  		</Sounds>
+  	</Firearm>
+
+
+</Equipment>

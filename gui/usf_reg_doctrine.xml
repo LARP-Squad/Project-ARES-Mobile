@@ -1,0 +1,328 @@
+<GUIItems>
+	<EventActionBatch name="GAME_GUI_LOADTIME_ACTIONS">
+
+	</EventActionBatch>
+
+	<Item name="#Regiment_DoctrineTree" align="i" hidden="true">
+		<!-- this will be cloned and added below each #doctrine_name item that corresponds to a doctrine node -->
+		<Button name="#template_doctrine_button" hidden="true">
+			<!-- texture is defined in the doctrine node by a prefix, then we add the _normal.dds suffix -->
+			<RenderObject2D texture="data/textures/gui/doctrines/doctrine_empty_normal.dds"/>
+			<OnHover>
+				<!-- texture is defined in the doctrine node by a prefix, then we add the _hover.dds suffix -->
+				<RenderObject2D texture="data/textures/gui/doctrines/doctrine_empty_hover.dds"/>
+			</OnHover>
+			<OnClick>
+				<Action type="PlaySound" target="gui_customize_equip"/>
+				<Action type="TriggerEvent" target="GUI_GAME_DOCTRINE_SELECT"/>
+			</OnClick>
+
+			<StaticImage name="#doctrinenode_disabled">
+				<RenderObject2D texture="data/textures/gui/doctrines/doctrine_empty_normal.dds" color="928a7c"/>
+			</StaticImage>
+
+			<StaticImage name="#doctrinenode_active">
+				<RenderObject2D texture="data/textures/gui/doctrines/doctrine_active.dds" sizeX="124" sizeY="124"/>
+			</StaticImage>
+
+			<Item name="#doctrinenode_does_not_pass_requirements" hidden="true"/> <!-- just a marker for the tooltip to know when to show required level -->
+
+			<StaticImage name="#doctrinenode_num_levels_bg" align="lb" origin="0 0">
+				<RenderObject2D texture="data/textures/gui/square.tga" sizeX="44" sizeY="36" color="40392be6"/>
+				<StaticText name="#doctrinenode_num_levels" text="4" font="header_5" textColor="ffffff"/>
+			</StaticImage>
+		</Button>
+
+		<Item name="Platoon" align="lt" sizeX="350" sizeY="780" origin="20 -70" hidden="true">
+			<StaticImage origin="0 0" align="lt">
+				<RenderObject2D texture="data/textures/gui/square.tga" sizeX="350" sizeY="780" color="211e1d80"/>
+
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/squads/rangers_bg_01.dds" sizeX="350" sizeY="490" color="0000004d"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/square.tga" sizeX="350" sizeY="72" color="211e1d40"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/deploy/deploy_class_diagonalbars.dds" sizeX="190" sizeY="75" color="0c0b0b33"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="rt">
+					<RenderObject2D texture="data/textures/gui/deploy/deploy_class_diagonalbars.dds" flipX="true" sizeX="190" sizeY="75" color="0c0b0b33"/>
+				</StaticImage>
+
+				<StaticText text="PLATOON" origin="0 0" align="t" font="header_3" textColor="f0e3cc"/>
+			</StaticImage>
+
+			<Item name="usf_reg_platoon_leadership" origin="80 -160" align="lt">
+				<Item name="#child_link_inactive">
+					<StaticImage origin="0 -60" align="t">
+						<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="44" color="716b5f"/>
+						<StaticImage origin="0 -16" align="b">
+							<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="716b5f"/>
+						</StaticImage>
+						<StaticImage origin="8 0" align="l">
+							<RenderObject2D texture="data/textures/gui/square.tga" sizeX="190" sizeY="8" color="716b5f"/>
+							<StaticImage origin="0 0" align="rt">
+								<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="26" color="716b5f"/>
+								<StaticImage origin="0 -16" align="b">
+									<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="716b5f"/>
+								</StaticImage>
+							</StaticImage>
+						</StaticImage>
+					</StaticImage>
+				</Item>
+
+				<Item name="#child_link_active">
+					<StaticImage origin="0 -60" align="t">
+						<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="44" color="f97b03"/>
+						<StaticImage origin="0 -16" align="b">
+							<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="f97b03"/>
+						</StaticImage>
+						<StaticImage origin="8 0" align="l">
+							<RenderObject2D texture="data/textures/gui/square.tga" sizeX="190" sizeY="8" color="f97b03"/>
+							<StaticImage origin="0 0" align="rt">
+								<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="26" color="f97b03"/>
+								<StaticImage origin="0 -16" align="b">
+									<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="f97b03"/>
+								</StaticImage>
+							</StaticImage>
+						</StaticImage>
+					</StaticImage>
+				</Item>
+			</Item>
+			<Item name="usf_reg_advanced_controllers" origin="-80 -160" align="rt">
+			</Item>
+			<Item name="usf_reg_barricade_shooting" origin="80 -340" align="lt">
+			</Item>
+			<Item name="usf_reg_obscured_targets" origin="-80 -340" align="rt">
+				<Item name="#child_link_inactive">
+					<StaticImage origin="0 -60" align="t">
+						<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="44" color="716b5f"/>
+						<StaticImage origin="0 -16" align="b">
+							<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="716b5f"/>
+						</StaticImage>
+					</StaticImage>
+				</Item>
+
+				<Item name="#child_link_active">
+					<StaticImage origin="0 -60" align="t">
+						<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="44" color="f97b03"/>
+						<StaticImage origin="0 -16" align="b">
+							<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="f97b03"/>
+						</StaticImage>
+					</StaticImage>
+				</Item>
+			</Item>
+			<Item name="usf_reg_shock_and_awe" origin="80 -520" align="lt">
+			</Item>
+			<Item name="usf_reg_assault_planning" origin="-80 -520" align="rt">
+			</Item>
+
+		</Item>
+
+		<Item name="Combat Drills" align="t" sizeX="500" sizeY="780" origin="0 -70" hidden="true">
+			<StaticImage origin="0 0" align="t">
+				<RenderObject2D texture="data/textures/gui/square.tga" sizeX="500" sizeY="780" color="211e1d80"/>
+
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/squads/rangers_bg_01.dds" sizeX="500" sizeY="490" color="0000004d"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/square.tga" sizeX="500" sizeY="72" color="211e1d40"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/deploy/deploy_class_diagonalbars.dds" sizeX="190" sizeY="75" color="0c0b0b33"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="rt">
+					<RenderObject2D texture="data/textures/gui/deploy/deploy_class_diagonalbars.dds" flipX="true" sizeX="190" sizeY="75" color="0c0b0b33"/>
+				</StaticImage>
+
+				<StaticText text="COMBAT DRILLS" origin="0 0" align="t" font="header_3" textColor="f0e3cc"/>
+			</StaticImage>
+
+			<Item name="usf_reg_short_range_drills" origin="80 -160" align="lt">
+			</Item>
+			<Item name="usf_reg_reload_drills" origin="0 -160" align="ct">
+			</Item>
+			<Item name="usf_reg_medium_range_drills" origin="-80 -160" align="rt">
+				<Item name="#child_link_inactive">
+					<StaticImage origin="0 -60" align="t">
+						<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="224" color="716b5f"/>
+						<StaticImage origin="0 -16" align="b">
+							<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="716b5f"/>
+						</StaticImage>
+						<StaticImage origin="-8 -90" align="r">
+							<RenderObject2D texture="data/textures/gui/square.tga" sizeX="170" sizeY="8" color="716b5f"/>
+							<StaticImage origin="0 0" align="lt">
+								<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="26" color="716b5f"/>
+								<StaticImage origin="0 -16" align="b">
+									<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="716b5f"/>
+								</StaticImage>
+							</StaticImage>
+						</StaticImage>
+					</StaticImage>
+				</Item>
+
+				<Item name="#child_link_active">
+					<StaticImage origin="0 -60" align="t">
+						<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="224" color="f97b03"/>
+						<StaticImage origin="0 -16" align="b">
+							<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="f97b03"/>
+						</StaticImage>
+						<StaticImage origin="-8 -90" align="r">
+							<RenderObject2D texture="data/textures/gui/square.tga" sizeX="170" sizeY="8" color="f97b03"/>
+							<StaticImage origin="0 0" align="lt">
+								<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="26" color="f97b03"/>
+								<StaticImage origin="0 -16" align="b">
+									<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="f97b03"/>
+								</StaticImage>
+							</StaticImage>
+						</StaticImage>
+					</StaticImage>
+				</Item>
+			</Item>
+			<Item name="usf_reg_improved_suppression" origin="80 -340" align="lt">
+				<Item name="#child_link_inactive">
+					<StaticImage origin="0 -60" align="t">
+						<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="44" color="716b5f"/>
+						<StaticImage origin="0 -16" align="b">
+							<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="716b5f"/>
+						</StaticImage>
+					</StaticImage>
+				</Item>
+
+				<Item name="#child_link_active">
+					<StaticImage origin="0 -60" align="t">
+						<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="44" color="f97b03"/>
+						<StaticImage origin="0 -16" align="b">
+							<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="f97b03"/>
+						</StaticImage>
+					</StaticImage>
+				</Item>
+			</Item>
+			<Item name="usf_reg_VoA" origin="0 -340" align="ct">
+			</Item>
+			<Item name="usf_reg_improved_suppression_lmg" origin="80 -520" align="lt">
+			</Item>
+			<Item name="usf_reg_long_range_drills" origin="0 -520" align="ct">
+			</Item>
+			<Item name="usf_reg_surgical_shooting" origin="-80 -520" align="rt">
+			</Item>
+
+		</Item>
+
+		<Item name="Support" align="rt" sizeX="350" sizeY="780" origin="-20 -70" hidden="true">
+			<StaticImage origin="0 0" align="lt">
+				<RenderObject2D texture="data/textures/gui/square.tga" sizeX="350" sizeY="780" color="211e1d80"/>
+
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/squads/rangers_bg_01.dds" sizeX="350" sizeY="490" color="0000004d"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/square.tga" sizeX="350" sizeY="72" color="211e1d40"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/deploy/deploy_class_diagonalbars.dds" sizeX="190" sizeY="75" color="0c0b0b33"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="rt">
+					<RenderObject2D texture="data/textures/gui/deploy/deploy_class_diagonalbars.dds" flipX="true" sizeX="190" sizeY="75" color="0c0b0b33"/>
+				</StaticImage>
+
+				<StaticText text="SUPPORT" origin="0 0" align="t" font="header_3" textColor="f0e3cc"/>
+			</StaticImage>
+
+			<Item name="usf_reg_breaching_tools_handing" origin="80 -160" align="lt">
+			</Item>
+			<Item name="usf_reg_throwable_training" origin="-80 -160" align="rt">
+			</Item>
+			<Item name="usf_reg_improved_medevac" origin="80 -340" align="lt">
+			</Item>
+			<Item name="usf_reg_ubgl_drills" origin="-80 -340" align="rt">
+				<Item name="#child_link_inactive">
+					<StaticImage origin="0 -60" align="t">
+						<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="44" color="716b5f"/>
+						<StaticImage origin="0 -16" align="b">
+							<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="716b5f"/>
+						</StaticImage>
+					</StaticImage>
+				</Item>
+
+				<Item name="#child_link_active">
+					<StaticImage origin="0 -60" align="t">
+						<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="44" color="f97b03"/>
+						<StaticImage origin="0 -16" align="b">
+							<RenderObject2D texture="data/textures/gui/doctrines/doctrine_arrow.dds" color="f97b03"/>
+						</StaticImage>
+					</StaticImage>
+				</Item>
+			</Item>
+			<Item name="usf_reg_melee_pratice" origin="80 -520" align="lt">
+			</Item>
+			<Item name="usf_reg_launchers_drills" origin="-80 -520" align="rt">
+			</Item>
+
+		</Item>
+
+
+		<Item name="Elite Level Platoon" align="l" origin="20 -380" sizeX="1250" sizeY="400" hidden="true">
+			<StaticImage origin="0 0" align="lt">
+				<RenderObject2D texture="data/textures/gui/square.tga" sizeX="1250" sizeY="400" color="211e1d80"/>
+
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/squads/rangers_bg_01.dds" sizeX="1250" sizeY="290" color="00000080"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/square.tga" sizeX="1250" sizeY="90" color="4b230080"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="lb">
+					<RenderObject2D texture="data/textures/gui/square.tga" sizeX="1250" sizeY="8" color="4b230080"/>
+				</StaticImage>
+				<StaticImage origin="0 -90" align="lt">
+					<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="302" color="4b230080"/>
+				</StaticImage>
+				<StaticImage origin="0 -90" align="rt">
+					<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="302" color="4b230080"/>
+				</StaticImage>
+
+
+				<StaticImage origin="0 0" align="lt">
+					<RenderObject2D texture="data/textures/gui/deploy/deploy_class_diagonalbars.dds" sizeX="220" sizeY="95" color="0c0b0b33"/>
+				</StaticImage>
+				<StaticImage origin="0 0" align="rt">
+					<RenderObject2D texture="data/textures/gui/deploy/deploy_class_diagonalbars.dds" flipX="true" sizeX="220" sizeY="95" color="0c0b0b33"/>
+				</StaticImage>
+
+				<StaticText text="ELITE LEVEL PLATOON" origin="0 0" align="t" font="header_2" textColor="f97b03"/>
+
+				<StaticImage origin="-300 -24" align="t">
+					<RenderObject2D texture="data/textures/gui/missions/mission_stars.tga" />
+				</StaticImage>
+				<StaticImage origin="-350 -24" align="t">
+					<RenderObject2D texture="data/textures/gui/missions/mission_stars.tga" color="ffffffb3"/>
+				</StaticImage>
+				<StaticImage origin="-400 -24" align="t">
+					<RenderObject2D texture="data/textures/gui/missions/mission_stars.tga" color="ffffff66"/>
+				</StaticImage>
+
+				<StaticImage origin="300 -24" align="t">
+					<RenderObject2D texture="data/textures/gui/missions/mission_stars.tga" />
+				</StaticImage>
+				<StaticImage origin="350 -24" align="t">
+					<RenderObject2D texture="data/textures/gui/missions/mission_stars.tga" color="ffffffb3"/>
+				</StaticImage>
+				<StaticImage origin="400 -24" align="t">
+					<RenderObject2D texture="data/textures/gui/missions/mission_stars.tga" color="ffffff66"/>
+				</StaticImage>
+			</StaticImage>
+
+			<Item name="usf_reg_room_clearing_drills" origin="380 -235" align="lt">
+			</Item>
+			<Item name="usf_reg_explosive_breaching" origin="0 -235" align="ct">
+			</Item>
+			<Item name="usf_reg_pistol_drills" origin="-380 -235" align="rt">
+			</Item>
+
+		</Item>
+	</Item>
+
+</GUIItems>

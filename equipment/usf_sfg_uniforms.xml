@@ -1,0 +1,506 @@
+<Equipment>
+
+<!--	SF Woodland	BDU -->
+
+	<Bind eqp="BDU_SF">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+	</Bind>
+	<Scope name="BDU_SF" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@M81_Woodland_SF_name"
+			description="@M81_Woodland_SF_desc"
+			img="data/models/humans/camo_select/usf_camo_m81_bdu_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_bdu_sf.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+
+	<!--<Bind eqp="BDU_SF_TSHIRT">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+	</Bind>-->
+	<Scope name="BDU_SF_TSHIRT" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@usf_TShirt_BduM81_name"
+			description="@usf_TShirt_BduM81_desc"
+			img="data/models/humans/camo_select/usf_camo_m81_tshirt_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_tshirt.khm" diffuseTex="data/models/humans/usf_bdu_sf_tshirt.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="BDU_SF_SOFTSHELL">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+	</Bind>
+	<Scope name="BDU_SF_SOFTSHELL" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@Softshell_l9_m81_name"
+			description="@Softshell_l9_m81_desc"
+			img="data/models/humans/camo_select/usf_camo_m81_jacket_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_jacket.khm" diffuseTex="data/models/humans/usf_bdu_sf_softshell.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="beyond_SF">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+	</Bind>
+	<Scope name="beyond_SF" inventoryBinding="Custom1" unlockCostBH="1"
+			tooltip="@M81_beyond_SF_name"
+			description="@M81_beyond_SF_desc"
+			img="data/models/humans/camo_select/usf_camo_m81_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_sf_beyond.dds"/>
+		<Params/>
+	</Scope>
+
+<!-- Multicam	-->
+
+		<Bind eqp="ACU_MC_SF">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+	</Bind>
+	<Scope name="ACU_MC_SF" inventoryBinding="Custom1" unlockCost="1"
+			tooltip="@ACU_MC_Reg_name"
+			description="@ACU_MC_Reg_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_acu_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_sf_acu_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+	<Bind eqp="L9_COMBAT_MC">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+	</Bind>
+	<Scope name="L9_COMBAT_MC" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@L9MC_name"
+			description="@L9MC_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_l9_mc_combat.dds"/>
+		<Params/>
+	</Scope>
+
+<!--
+	<Bind eqp="L9_TSHIRT_MC">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+	</Bind>-->
+	<Scope name="L9_TSHIRT_MC" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@usf_TShirt_MC_name"
+			description="@usf_TShirt_MC_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_tshirt_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_tshirt.khm" diffuseTex="data/models/humans/usf_l9_mc_tshirt.dds"/>
+	<Params/>
+	</Scope>
+
+	<Bind eqp="L9_SOFTSHELL_MC">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+	</Bind>
+	<Scope name="L9_SOFTSHELL_MC" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@Softshell_G3_MC_name"
+			description="@Softshell_G3_MC_desc"
+			img="data/models/humans/camo_select/usf_camo_brown_jacket_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_jacket.khm" diffuseTex="data/models/humans/usf_l9_mc_softshell.dds"/>
+	<Params/>
+	</Scope>
+
+<!-- Tigerstripe -->
+
+	<Bind eqp="G3_Combat_Tigerstripe">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+	</Bind>
+	<Scope name="G3_Combat_Tigerstripe" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@Crye_G3_WoodlandTiger_SF_name"
+			description="@Crye_G3_WoodlandTiger_SF_desc"
+			img="data/models/humans/camo_select/usf_camo_sf_tiger_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_g3_tiger_combat.dds"/>
+	<Params/>
+	</Scope>
+
+	<!-- MC Arid	-->
+
+
+	<Bind eqp="mca_crye_sf_usf">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+
+	</Bind>
+
+	<Scope name="mca_crye_sf_usf" inventoryBinding="Custom1" unlockCost="3"
+			tooltip="@Crye_G3_MCA_name"
+			description="@Crye_G3_MCA_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_arid_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_g3_mca_combat.dds"/>
+		<Params/>
+	</Scope>
+
+
+
+
+
+<!-- MC Tropic	-->
+
+
+	<Bind eqp="mct_crye_sf_usf">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+
+	</Bind>
+
+	<Scope name="mct_crye_sf_usf" inventoryBinding="Custom1" unlockCost="3"
+			tooltip="@Crye_G3_MCT_name"
+			description="@Crye_G3_MCT_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_tropic_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_g3_mct_combat.dds"/>
+		<Params/>
+	</Scope>
+
+<!-- MC Black -->
+
+
+<Bind eqp="mcb_crye_combat_sf_usf">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+
+	</Bind>
+
+	<Scope name="mcb_crye_combat_sf_usf" inventoryBinding="Custom1" unlockCost="3"
+			tooltip="@Crye_G3_MCB_Combat_name"
+			description="@Crye_G3_MCB_Combat_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_black_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_trooper_cutsleeve.khm" diffuseTex="data/models/humans/usf_g3_mcb_combat.dds"/>
+		<Params/>
+	</Scope>
+
+<!--
+	<Bind eqp="usf_sf_mcb_crye">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+	</Bind>-->
+
+	<Scope name="usf_sf_mcb_crye" inventoryBinding="Custom1" unlockCostBH="1"
+			tooltip="@Crye_G3_MCB_Rugby_name"
+			description="@Crye_G3_MCB_Rugby_desc"
+			img="data/models/humans/camo_select/usf_camo_rugby_black.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_trooper_rugby.khm" diffuseTex="data/models/humans/usf_rugby_mc_black.dds"/>
+		<RenderObject3D model="data/models/humans/usf_trooper_rugby_feet.khm" diffuseTex="data/models/humans/usf_trooper_rugby_feet.dds"/>
+		<Params/>
+	</Scope>
+
+<!--	NXG uniform SF -->
+
+
+	<Bind eqp="SF_Beyond_Combat">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+		<to name="sfg7"/>
+		<to name="sfg8"/>
+	</Bind>
+
+	<Scope name="SF_Beyond_Combat" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@NGCU_name"
+			description="@NGCU_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/jsoc_beyond_new.dds"/>
+		<ModifiableParams/>
+		<Params>
+		</Params>
+	</Scope>
+
+
+
+<!--	US Woodland	BDU -->
+
+	<Bind eqp="m81_woodland_usf">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+	<Scope name="m81_woodland_usf" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@camo_nwa_m81_name"
+			description="@camo_nwa_m81_desc"
+			img="data/models/humans/camo_select/usf_camo_m81_bdu_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_jacket.khm" diffuseTex="data/models/humans/usf_bdu_nk.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+
+
+<!--	Chocolate Chip BD -->
+
+	<Bind eqp="NW_choco_usf">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+	<Scope name="NW_choco_usf" inventoryBinding="Custom1" unlockCost="1"
+			tooltip="@camo_nwa_choco_name"
+			description="@camo_nwa_choco_desc"
+			img="data/models/humans/camo_select/usf_nwa_choco_bdu_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_jacket.khm" diffuseTex="data/models/humans/usf_nwa_bdu_choco.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+
+<!--Chocolate Chip BDU Rolled-up	-->
+
+	<Bind eqp="NW_chocoUp_usf">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+	<Scope name="NW_chocoUp_usf" inventoryBinding="Custom1" unlockCost="1"
+			tooltip="@camo_nwa_chocoUp_name"
+			description="@camo_nwa_chocoUp_desc"
+			img="data/models/humans/camo_select/usf_nwa_choco_rolledUp_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_rolledUpSleeves.khm" diffuseTex="data/models/humans/usf_nwa_choco_rolledUp.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/mod_aviators.khm" diffuseTex="data/models/humans/attachments/mod_aviators.dds"/>
+		<Params/>
+	</Scope>
+
+
+	<!--Greek Lizard	-->
+
+		<Bind eqp="NW_liz_usf">
+			<to name="com1"/>
+			<to name="com2"/>
+			<to name="com3"/>
+			<to name="com4"/>
+			<to name="com5"/>
+			<to name="com6"/>
+			<to name="com7"/>
+			<to name="com8"/>
+			<to name="com9"/>
+			<to name="com10"/>
+			<to name="com11"/>
+			<to name="com12"/>
+		</Bind>
+
+		<Scope name="NW_liz_usf" inventoryBinding="Custom1" unlockCost="1"
+				tooltip="@camo_nwa_liz_name"
+				description="@camo_nwa_liz_desc"
+				img="data/models/humans/camo_select/usf_nwa_lizard_rolledUp_ui.dds"
+			>
+			<RenderObject3D model="data/models/humans/usf_rolledUpSleeves.khm" diffuseTex="data/models/humans/usf_nwa_liz.dds"/>
+			<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+			<RenderObject3D model="data/models/humans/attachments/mod_aviators.khm" diffuseTex="data/models/humans/attachments/mod_aviators.dds"/>
+			<Params/>
+		</Scope>
+
+
+<!--	Bush Strokes	ACU Jacket	-->
+
+
+	<Bind eqp="NW_strokes_usf">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+	<Scope name="NW_strokes_usf" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@camo_nwa_strokes_name"
+			description="@camo_nwa_strokes_desc"
+			img="data/models/humans/camo_select/usf_nwa_brushStrokes_acu_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_jacket.khm" diffuseTex="data/models/humans/usf_nwa_acu_brushStroke.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+
+
+
+
+<!--	NW Woodland	ACU Jacket -->
+
+	<Bind eqp="NW_woodland_usf">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+	<Scope name="NW_woodland_usf" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@camo_nwa_woodland_name"
+			description="@camo_nwa_woodland_desc"
+			img="data/models/humans/camo_select/usf_nwa_woodland_acu_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_jacket.khm" diffuseTex="data/models/humans/usf_nwa_acu_woodland.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="NW_black_usf">
+		<to name="com1"/>
+		<to name="com2"/>
+		<to name="com3"/>
+		<to name="com4"/>
+		<to name="com5"/>
+		<to name="com6"/>
+		<to name="com7"/>
+		<to name="com8"/>
+		<to name="com9"/>
+		<to name="com10"/>
+		<to name="com11"/>
+		<to name="com12"/>
+	</Bind>
+
+	<Scope name="NW_black_usf" inventoryBinding="Custom1" unlockCostBH="1"
+			tooltip="@camo_nwa_black_name"
+			description="@camo_nwa_black_desc"
+			img="data/models/humans/camo_select/usf_nwa_black_ui.dds"
+		>
+		<MobilityModifiers turnSpeedModifierPercent="+1"/>
+		<RenderObject3D model="data/models/humans/usf_longsleeve.khm" diffuseTex="data/models/humans/usf_nwa_acu_black.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_blk.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head"/>
+		<Params/>
+	</Scope>
+</Equipment>

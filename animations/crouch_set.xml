@@ -1,0 +1,29 @@
+
+<AnimationSets>
+
+	<AnimationSet name="universal_crouch" inherit="rifle">
+		<Animation handle="idle" name="crouchfire_idle_usf" />
+		<Animation handle="idle_low" name="rifle_character_crouch_idle" />
+
+		<Animation handle="reload" name="crouchfire_reload_usf" />
+		<Animation handle="fire" name="crouchfire_aim_usf" />
+		
+		<Animation handle="lowerweapon" name="crouchfire_idle_usf" />
+		<Animation handle="raiseweapon" name="crouchfire_idle_usf" />
+	</AnimationSet>
+
+
+	<AnimationSet name="longBarrel_crouch" inherit="rifle">
+		<Animation handle="idle" name="longBarrel_crouch_idle_usf" />
+		<Animation handle="idle_low" name="rifle_character_crouch_idle" />
+
+		<Animation handle="reload" name="crouchfire_reload_usf" />
+		<Animation handle="fire" name="longBarrel_crouchfire_usf" />
+		
+		<Animation handle="lowerweapon" name="longBarrel_crouch_idle_usf" />
+		<Animation handle="raiseweapon" name="longBarrel_crouch_idle_usf" />
+	</AnimationSet>
+
+
+</AnimationSets>
+

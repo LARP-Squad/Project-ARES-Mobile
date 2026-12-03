@@ -1,0 +1,2 @@
+@usf_com_RPG_pack_buff=Assisted by Ammo-Bearer
+@usf_com_RPG_pack_self_buff=Assisting the Grenadier

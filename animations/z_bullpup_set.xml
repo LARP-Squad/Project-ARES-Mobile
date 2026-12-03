@@ -1,0 +1,16 @@
+
+<AnimationSets>
+
+	<AnimationSet name="bullpup_rifle_usf" inherit="rifle">
+	
+		<Animation handle="idle" name="bullpup_idle_usf" />
+		<Animation handle="idle_low" name="longBarrel_idle_raise"/>
+
+		<Animation handle="reload" name="bullpup_reload_usf"/>
+		<Animation handle="fire" name="bullpup_aim_usf"/>
+		
+		<Animation handle="lowerweapon" name="bullpup_idle_usf"/>
+		<Animation handle="raiseweapon" name="bullpup_idle_usf"/>
+	</AnimationSet>
+
+</AnimationSets>

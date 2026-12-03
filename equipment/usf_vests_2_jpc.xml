@@ -1,0 +1,339 @@
+<Equipment>
+
+<!--Multicam-->
+
+	<!--Leader-->
+	<Armor name="usf_jpc_lead_mc" inventoryBinding="Armor" unlockCost="8"
+			discountedBy="usf_jpc_assault_mc, usf_jpc_gl_mc, usf_jpc_mg_mc, usf_jpc_pack_mc, usf_jpc_commander_mc, usf_jpc_lead_rg, usf_jpc_assault_rg, usf_jpc_gl_rg, usf_jpc_mg_rg, usf_jpc_pack_rg, usf_jpc_commander_rg"
+			tooltip="@vest_jpc_mc_name"
+		        description="@vest_jpc_mc_desc"
+			img="data/models/equipment/usf_jpc_4_mc_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_mags_sflcs.khm" diffuseTex="data/models/humans/vests/jsoc_mags_sflcs_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_backpack_crye.khm" diffuseTex="data/models/humans/vests/jsoc_backpack_crye_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_pouches_flash.khm" diffuseTex="data/models/humans/vests/jsoc_pouches_flash_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-152.khm" attachSlot="vest_left" diffuseTex="data/models/humans/attachments/usf_vest_prc-152_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chest_kdu.khm" diffuseTex="data/models/humans/attachments/usf_chest_kdu.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_jpc_backpanel.khm" diffuseTex="data/models/humans/attachments/usf_vest_backpanel_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_lanyard.khm" diffuseTex="data/models/humans/vests/jsoc_belt_lanyard_cb.dds"/>	
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Rifleman/Assaulter-->
+	<Armor name="usf_jpc_assault_mc" inventoryBinding="Armor" unlockCost="8"
+			discountedBy="usf_jpc_lead_mc, usf_jpc_gl_mc, usf_jpc_mg_mc, usf_jpc_pack_mc, usf_jpc_commander_mc, usf_jpc_lead_rg, usf_jpc_assault_rg, usf_jpc_gl_rg, usf_jpc_mg_rg, usf_jpc_pack_rg, usf_jpc_commander_rg"
+			tooltip="@vest_jpc_mc_name"
+		        description="@vest_jpc_mc_desc"
+			img="data/models/equipment/usf_jpc_4_mc_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chest_device.khm" diffuseTex="data/models/humans/attachments/usf_chest_device_2.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_jpc_backpanel.khm" diffuseTex="data/models/humans/attachments/usf_vest_backpanel_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_mags_open.khm" diffuseTex="data/models/humans/vests/jsoc_mags_open_kiwi.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_pouch_nods.khm" diffuseTex="data/models/humans/vests/jsoc_pouches_misc_mc.dds"/>		
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_battle.khm" diffuseTex="data/models/humans/vests/jsoc_belt_battle_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_lanyard.khm" diffuseTex="data/models/humans/vests/jsoc_belt_lanyard_cb.dds"/>	
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Grenadier-->
+	<Armor name="usf_jpc_gl_mc" inventoryBinding="Armor" unlockCost="8"
+				discountedBy="usf_jpc_assault_mc, usf_jpc_lead_mc, usf_jpc_mg_mc, usf_jpc_pack_mc, usf_jpc_commander_mc, usf_jpc_lead_rg, usf_jpc_assault_rg, usf_jpc_gl_rg, usf_jpc_mg_rg, usf_jpc_pack_rg, usf_jpc_commander_rg"
+				tooltip="@vest_jpc_mc_name"
+				description="@vest_jpc_mc_desc"
+				img="data/models/equipment/usf_jpc_4_mc_ui.dds"
+				img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_mags_open.khm" diffuseTex="data/models/humans/vests/jsoc_mags_open_kiwi.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_jpc_backpanel.khm" diffuseTex="data/models/humans/attachments/usf_vest_backpanel_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_40mm.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_belt_40mm_mc.dds"/>
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Automatic Rifleman/Machinegunner-->
+	<Armor name="usf_jpc_mg_mc" inventoryBinding="Armor" unlockCost="8"
+			discountedBy="usf_jpc_assault_mc, usf_jpc_gl_mc, usf_jpc_lead_mc, usf_jpc_pack_mc, usf_jpc_commander_mc, usf_jpc_lead_rg, usf_jpc_assault_rg, usf_jpc_gl_rg, usf_jpc_mg_rg, usf_jpc_pack_rg, usf_jpc_commander_rg"
+			tooltip="@vest_jpc_mc_name"
+		        description="@vest_jpc_mc_desc"
+			img="data/models/equipment/usf_jpc_4_mc_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_mc.dds"/>	
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-148.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-148_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouch_ammo.khm" diffuseTex="data/models/humans/attachments/usf_vest_pouch_ammo.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_pouch_nods.khm" diffuseTex="data/models/humans/vests/jsoc_pouches_misc_mc.dds"/>	
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouch_right.khm" attachSlot="vest_right" diffuseTex="data/models/humans/attachments/usf_vest_pouch_right_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_backpack_yote.khm" diffuseTex="data/models/humans/vests/jsoc_backpack_yote_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_lanyard.khm" diffuseTex="data/models/humans/vests/jsoc_belt_lanyard_cb.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+<!--Marskman-->
+	<Armor name="usf_jpc_pack_mc" inventoryBinding="Armor" unlockCost="8"
+			discountedBy="usf_jpc_assault_mc, usf_jpc_gl_mc, usf_jpc_mg_mc, usf_jpc_lead_mc, usf_jpc_commander_mc, usf_jpc_lead_rg, usf_jpc_assault_rg, usf_jpc_gl_rg, usf_jpc_mg_rg, usf_jpc_pack_rg, usf_jpc_commander_rg"
+			tooltip="@vest_jpc_mc_name"
+		    description="@vest_jpc_mc_desc"
+			img="data/models/equipment/usf_jpc_4_mc_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_mags_sflcs.khm" diffuseTex="data/models/humans/vests/jsoc_mags_sflcs_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_battle.khm" diffuseTex="data/models/humans/vests/jsoc_belt_battle_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_lanyard.khm" diffuseTex="data/models/humans/vests/jsoc_belt_lanyard_cb.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_pouch_admin.khm" diffuseTex="data/models/humans/vests/jsoc_pouches_misc_mc.dds"/>		
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Commander-->
+	<Armor name="usf_jpc_commander_mc" inventoryBinding="Armor" unlockCost="8"
+			discountedBy="usf_jpc_assault_mc, usf_jpc_gl_mc, usf_jpc_mg_mc, usf_jpc_pack_mc, usf_jpc_lead_mc, usf_jpc_lead_rg, usf_jpc_assault_rg, usf_jpc_gl_rg, usf_jpc_mg_rg, usf_jpc_pack_rg, usf_jpc_commander_rg"
+			tooltip="@vest_jpc_mc_name"
+		    description="@vest_jpc_mc_desc"
+			img="data/models/equipment/usf_jpc_4_mc_ui.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_mc.dds"/>	
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-152.khm" attachSlot="vest_left" diffuseTex="data/models/humans/attachments/usf_vest_prc-152_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chest_kdu.khm" diffuseTex="data/models/humans/attachments/usf_chest_kdu.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_jpc_backpanel.khm" diffuseTex="data/models/humans/attachments/usf_vest_backpanel_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_mags_sflcs.khm" diffuseTex="data/models/humans/vests/jsoc_mags_sflcs_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_40mm.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_belt_40mm_mc.dds"/>
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+<!--Ranger Green-->
+
+	<!--Leader-->
+	<Armor name="usf_jpc_lead_rg" inventoryBinding="Armor" unlockCost="8"
+			discountedBy="usf_jpc_assault_mc, usf_jpc_gl_mc, usf_jpc_mg_mc, usf_jpc_pack_mc, usf_jpc_commander_mc, usf_jpc_lead_mc, usf_jpc_assault_rg, usf_jpc_gl_rg, usf_jpc_mg_rg, usf_jpc_pack_rg, usf_jpc_commander_rg"
+			tooltip="@vest_jpc_rg_name"
+		    description="@vest_jpc_rg_desc"
+			img="data/models/equipment/vest_jpc_rg.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+		
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_rg.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_mags_sflcs.khm" diffuseTex="data/models/humans/vests/jsoc_mags_sflcs_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_backpack_crye.khm" diffuseTex="data/models/humans/vests/jsoc_backpack_crye_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_pouches_flash.khm" diffuseTex="data/models/humans/vests/jsoc_pouches_flash_rg.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-152.khm" attachSlot="vest_left" diffuseTex="data/models/humans/attachments/usf_vest_prc-152_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt2.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt2.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chest_kdu.khm" diffuseTex="data/models/humans/attachments/usf_chest_kdu.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_jpc_backpanel.khm" diffuseTex="data/models/humans/attachments/usf_vest_backpanel_rg.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Rifleman/Assaulter-->
+	<Armor name="usf_jpc_assault_rg" inventoryBinding="Armor" unlockCost="8"
+			discountedBy="usf_jpc_assault_mc, usf_jpc_gl_mc, usf_jpc_mg_mc, usf_jpc_pack_mc, usf_jpc_commander_mc, usf_jpc_lead_rg, usf_jpc_lead_mc, usf_jpc_gl_rg, usf_jpc_mg_rg, usf_jpc_pack_rg, usf_jpc_commander_rg"
+			tooltip="@vest_jpc_rg_name"
+		    description="@vest_jpc_rg_desc"
+			img="data/models/equipment/vest_jpc_rg.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_rg.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chest_device.khm" diffuseTex="data/models/humans/attachments/usf_chest_device_2.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_jpc_backpanel.khm" diffuseTex="data/models/humans/attachments/usf_vest_backpanel_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_mags_open.khm" diffuseTex="data/models/humans/vests/jsoc_mags_open_kiwi.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_pouch_nods.khm" diffuseTex="data/models/humans/vests/jsoc_pouches_misc_mc.dds"/>		
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_battle.khm" diffuseTex="data/models/humans/vests/jsoc_belt_battle_mc.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Grenadier-->
+	<Armor name="usf_jpc_gl_rg" inventoryBinding="Armor" unlockCost="8"
+				discountedBy="usf_jpc_assault_mc, usf_jpc_gl_mc, usf_jpc_mg_mc, usf_jpc_pack_mc, usf_jpc_commander_mc, usf_jpc_lead_rg, usf_jpc_assault_rg, usf_jpc_lead_mc, usf_jpc_mg_rg, usf_jpc_pack_rg, usf_jpc_commander_rg"
+				tooltip="@vest_jpc_rg_name"
+				description="@vest_jpc_rg_desc"
+				img="data/models/equipment/vest_jpc_rg.dds"
+				img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_rg.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_mags_open.khm" diffuseTex="data/models/humans/vests/jsoc_mags_open_kiwi.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_jpc_backpanel.khm" diffuseTex="data/models/humans/attachments/usf_vest_backpanel_rg.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_40mm.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_belt_40mm_mc.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Automatic Rifleman/Machinegunner-->
+	<Armor name="usf_jpc_mg_rg" inventoryBinding="Armor" unlockCost="8"
+			discountedBy="usf_jpc_assault_mc, usf_jpc_gl_mc, usf_jpc_mg_mc, usf_jpc_pack_mc, usf_jpc_commander_mc, usf_jpc_lead_rg, usf_jpc_assault_rg, usf_jpc_gl_rg, usf_jpc_lead_mc, usf_jpc_pack_rg, usf_jpc_commander_rg"
+			tooltip="@vest_jpc_rg_name"
+		    description="@vest_jpc_rg_desc"
+			img="data/models/equipment/vest_jpc_rg.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_rg.dds"/>	
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-148.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-148_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouch_ammo.khm" diffuseTex="data/models/humans/attachments/usf_vest_pouch_ammo.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_pouch_nods.khm" diffuseTex="data/models/humans/vests/jsoc_pouches_misc_mc.dds"/>	
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_pouch_right.khm" attachSlot="vest_right" diffuseTex="data/models/humans/attachments/usf_vest_pouch_right_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_backpack_yote.khm" diffuseTex="data/models/humans/vests/jsoc_backpack_yote_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Marskman-->
+	<Armor name="usf_jpc_pack_rg" inventoryBinding="Armor" unlockCost="8"
+			discountedBy="usf_jpc_assault_mc, usf_jpc_gl_mc, usf_jpc_mg_mc, usf_jpc_pack_mc, usf_jpc_commander_mc, usf_jpc_lead_rg, usf_jpc_assault_rg, usf_jpc_gl_rg, usf_jpc_mg_rg, usf_jpc_lead_mc, usf_jpc_commander_rg"
+			tooltip="@vest_jpc_rg_name"
+		    description="@vest_jpc_rg_desc"
+			img="data/models/equipment/vest_jpc_rg.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_rg.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_mags_sflcs.khm" diffuseTex="data/models/humans/vests/jsoc_mags_sflcs_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_battle.khm" diffuseTex="data/models/humans/vests/jsoc_belt_battle_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_pouch_admin.khm" diffuseTex="data/models/humans/vests/jsoc_pouches_misc_mc.dds"/>	
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+	<!--Commander-->
+	<Armor name="usf_jpc_commander_rg" inventoryBinding="Armor" unlockCost="8"
+			discountedBy="usf_jpc_assault_mc, usf_jpc_gl_mc, usf_jpc_mg_mc, usf_jpc_pack_mc, usf_jpc_commander_mc, usf_jpc_lead_rg, usf_jpc_assault_rg, usf_jpc_gl_rg, usf_jpc_mg_rg, usf_jpc_pack_rg, usf_jpc_lead_mc"
+			tooltip="@vest_jpc_rg_name"
+		    description="@vest_jpc_rg_desc"
+			img="data/models/equipment/vest_jpc_rg.dds"
+			img_tooltip="data/models/equipment/armor_02_ui_ttip.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-7" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-20" />
+
+		<RenderObject3D model="data/models/humans/vests/jsoc_crye_jpc.khm" diffuseTex="data/models/humans/vests/jsoc_crye_jpc_rg.dds"/>	
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-163.khm" diffuseTex="data/models/humans/attachments/usf_vest_prc-163.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_prc-152.khm" attachSlot="vest_left" diffuseTex="data/models/humans/attachments/usf_vest_prc-152_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_ptt.khm" diffuseTex="data/models/humans/attachments/usf_vest_ptt.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_chest_kdu.khm" diffuseTex="data/models/humans/attachments/usf_chest_kdu.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_vest_jpc_backpanel.khm" diffuseTex="data/models/humans/attachments/usf_vest_backpanel_rg.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_mags_sflcs.khm" diffuseTex="data/models/humans/vests/jsoc_mags_sflcs_mc.dds"/>
+		<RenderObject3D model="data/models/humans/vests/jsoc_belt_shooter.khm" diffuseTex="data/models/humans/vests/jsoc_belt_shooter_mc.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_belt_40mm.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_belt_40mm_mc.dds"/>
+
+
+		<Params protectionInfoText="@equipment_protect2">
+			<ProtectionArc degrees="90" coveragePercent="40" piercingProtectionLevel="60"/>
+			<ProtectionArc degrees="270" coveragePercent="0" piercingProtectionLevel="0"/>
+			<ProtectionArc degrees="360" coveragePercent="40" piercingProtectionLevel="60"/>
+		</Params>
+	</Armor>
+
+</Equipment>

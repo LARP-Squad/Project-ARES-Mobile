@@ -1,0 +1,610 @@
+<Equipment>
+
+
+
+	<!-- M4 BLOCK 1 SPECIAL FORCES -->
+	<Bind eqp="sfg_M4block1">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+		<to name="556FMJM855_M4A1"/>
+		<to name="556APM995_M4A1"/>
+		<to name="556FMJMk318_M4A1"/>
+
+        <to name="usf_Eotech_553_Black"/>
+        <to name="usf_comp2_2"/>
+		<to name="usf_ACOG_TA01"/>
+	</Bind>
+
+	<Bind eqp="sfg_M4block1_Sup">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+		<to name="556FMJM855_M4A1Sup"/>
+		<to name="556APM995_M4A1Sup"/>
+		<to name="556FMJMk318_M4A1Sup"/>
+
+        <to name="usf_Eotech_553_Black"/>
+        <to name="usf_comp2_2"/>
+		<to name="usf_ACOG_TA01"/>
+	</Bind>
+
+	<!-- M4 BLOCK 2 SPECIAL FORCES -->
+	<Bind eqp="usf_sfg_M4BlockII">
+		<to name="556FMJM855_M4A1"/>
+		<to name="556FMJM855A1_M4A1"/>
+		<to name="556APM995_M4A1"/>
+		<to name="556FMJMk318_M4A1"/>
+		<to name="556FMJMk262_M4A1"/>
+
+		<to name="Eotech_SU230_Gen1"/>
+		<to name="Eotech_SU230_Mag"/>
+		<to name="Trijicon_SU237"/>
+		<to name="Elcan4_old"/>
+		<to name="LPVO_Vortex_6"/>
+		<to name="DMR_Leupold_Mk4"/>
+	</Bind>
+
+	<Bind eqp="usf_sfg_M4BlockII_sup">
+		<to name="556FMJM855_M4A1Sup"/>
+		<to name="556FMJM855A1_M4A1Sup"/>
+		<to name="556APM995_M4A1Sup"/>
+		<to name="556FMJMk318_M4A1Sup"/>
+		<to name="556FMJMk262_M4A1Sup"/>
+
+		<to name="Eotech_SU230_Gen1"/>
+		<to name="Eotech_SU230_Mag"/>
+		<to name="Trijicon_SU237"/>
+		<to name="Elcan4_old"/>
+		<to name="LPVO_Vortex_6"/>
+		<to name="DMR_Leupold_Mk4"/>
+	</Bind>
+
+	<Bind eqp="usf_sfg_M4BlockII_fsp">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+		<to name="556FMJM855_M4A1"/>
+		<to name="556FMJM855A1_M4A1"/>
+		<to name="556APM995_M4A1Sup"/>
+		<to name="556FMJMk318_M4A1"/>
+		<to name="556FMJMk262_M4A1"/>
+
+		<to name="Eotech_SU230_Gen1"/>
+		<to name="Eotech_SU230_Mag"/>
+		<to name="Trijicon_SU237"/>
+		<to name="Elcan4_old"/>
+		<to name="LPVO_Vortex_6"/>
+		<to name="DMR_Leupold_Mk4"/>
+	</Bind>
+
+	<Bind eqp="usf_sfg_M4BlockII_fsp_sup">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+		<to name="556FMJM855_M4A1Sup"/>
+		<to name="556FMJM855A1_M4A1Sup"/>
+		<to name="556APM995_M4A1Sup"/>
+		<to name="556FMJMk318_M4A1Sup"/>
+		<to name="556FMJMk262_M4A1Sup"/>
+
+		<to name="Eotech_SU230_Gen1"/>
+		<to name="Eotech_SU230_Mag"/>
+		<to name="Trijicon_SU237"/>
+		<to name="Elcan4_old"/>
+		<to name="LPVO_Vortex_6"/>
+		<to name="DMR_Leupold_Mk4"/>
+	</Bind>
+
+	<!-- MK18 SPECIAL FORCES -->
+	<Bind eqp="sfg_MK_18">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+
+		<to name="556FMJM855_MK18CQBR"/>
+		<to name="556FMJM855A1_MK18CQBR"/>
+		<to name="556FMJMk318_MK18CQBR"/>
+		<to name="556FMJMk262_MK18CQBR"/>
+
+		<to name="Eotech_SU230_Gen2"/>
+		<to name="Eotech_SU230_Mag"/>
+		<to name="Aimpoint_T1"/>
+		<to name="Aimpoint_T1_Mag"/>
+		<to name="Elcan4_fde"/>
+	</Bind>
+
+	<Bind eqp="sfg_MK_18Sup">
+		<to name="sfg2"/>
+		<to name="sfg5"/>
+
+
+		<to name="556FMJM855_MK18CQBRSup"/>
+		<to name="556FMJM855A1_MK18CQBRSup"/>
+		<to name="556FMJMk318_MK18CQBRSup"/>
+		<to name="556FMJMk262_MK18CQBRSup"/>
+
+		<to name="Eotech_SU230_Gen2"/>
+		<to name="Eotech_SU230_Mag"/>
+		<to name="Aimpoint_T1"/>
+		<to name="Aimpoint_T1_Mag"/>
+		<to name="Elcan4_fde"/>
+	</Bind>
+
+	<Bind eqp="sfg_M110">
+		<to name="sfg2"/>
+		<to name="sfg5"/>
+
+		<to name="762FMJM80A1_M110A1"/>
+
+		<to name="DMR_Leupold_Mk4_F"/>
+		<to name="LPVO_ATACR_8"/>
+		<to name="LPVO_Vortex_10"/>
+		<to name="DMR_Nightforce_10"/>
+		<to name="DMR_ECOS_18"/>
+		<to name="Sniper_S&B_25"/>
+	</Bind>
+
+	<Bind eqp="sfg_M110sup">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+		<to name="762FMJM80A1_M110A1Sup"/>
+
+		<to name="DMR_Leupold_Mk4_F"/>
+		<to name="LPVO_ATACR_8"/>
+		<to name="LPVO_Vortex_10"/>
+		<to name="DMR_Nightforce_10"/>
+		<to name="DMR_ECOS_18"/>
+		<to name="Sniper_S&B_25"/>
+	</Bind>
+
+	<!-- MK17 -->
+	<Bind eqp="sfg_Mk17">
+		<to name="sfg1"/>
+		<to name="sfg4"/>
+
+		<to name="762FMJM80_Mk17STD"/>
+		<to name="762FMJMk319_Mk17STD"/>
+
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Elcan4_blk"/>
+		<to name="Elcan6_fde"/>
+		<to name="LPVO_ATACR_8"/>
+		<to name="DMR_Nightforce_10"/>
+		<to name="LPVO_Vortex_10"/>
+		<to name="DMR_Leupold_Mk4"/>\
+		<to name="DMR_ECOS_18"/>
+	</Bind>
+
+	<Bind eqp="sfg_Mk17Sup">
+		<to name="sfg1"/>
+		<to name="sfg4"/>
+
+		<to name="762FMJM80_Mk17STD_Sup"/>
+		<to name="762FMJMk319_Mk17STD_Sup"/>
+
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Elcan4_blk"/>
+		<to name="Elcan6_fde"/>
+		<to name="LPVO_ATACR_8"/>
+		<to name="DMR_Nightforce_10"/>
+		<to name="LPVO_Vortex_10"/>
+		<to name="DMR_Leupold_Mk4"/>
+		<to name="DMR_ECOS_18"/>
+	</Bind>
+
+	<!-- MK17 CQC-->
+	<Bind eqp="sfg_MK17CQC">
+		<to name="sfg1"/>
+		<to name="sfg4"/>
+
+		<to name="762FMJM80_Mk17CQC"/>
+		<to name="762FMJMk319_Mk17CQC"/>
+
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Elcan4_blk"/>
+		<to name="Elcan6_fde"/>
+		<to name="LPVO_ATACR_8"/>
+		<to name="LPVO_Vortex_10"/>
+	</Bind>
+
+	<Bind eqp="sfg_MK17CQC Sup">
+		<to name="sfg1"/>
+		<to name="sfg4"/>
+
+		<to name="762FMJM80_Mk17CQC_Sup"/>
+		<to name="762FMJMk319_Mk17CQC_Sup"/>
+
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Elcan4_blk"/>
+		<to name="Elcan6_fde"/>
+		<to name="LPVO_ATACR_8"/>
+		<to name="LPVO_Vortex_10"/>
+	</Bind>
+
+	<!-- MK20 SSR-->
+	<Bind eqp="sfg_Mk20">
+		<to name="sfg2"/>
+		<to name="sfg5"/>
+
+		<to name="762FMJM80_Mk17CQC"/>
+		<to name="762FMJMk319_Mk17CQC"/>
+
+		<to name="DMR_Leupold_Mk4_F"/>
+		<to name="LPVO_ATACR_8"/>
+		<to name="DMR_Nightforce_10"/>
+		<to name="LPVO_Vortex_10"/>
+		<to name="DMR_ECOS_18"/>
+		<to name="Sniper_S&B_25"/>
+		<to name="Sniper_atacr_35"/>
+	</Bind>
+
+	<Bind eqp="sfg_Mk20Sup">
+		<to name="sfg2"/>
+		<to name="sfg5"/>
+
+		<to name="762FMJM80_Mk17CQC_Sup"/>
+		<to name="762FMJMk319_Mk17CQC_Sup"/>
+
+		<to name="DMR_Leupold_Mk4_F"/>
+		<to name="LPVO_ATACR_8"/>
+		<to name="DMR_Nightforce_10"/>
+		<to name="LPVO_Vortex_10"/>
+		<to name="DMR_ECOS_18"/>
+		<to name="Sniper_S&B_25"/>
+		<to name="Sniper_atacr_35"/>
+	</Bind>
+
+	<!-- MK13 MOD 5-->
+
+	<Bind eqp="sfg_MK13">
+		<to name="sfg2"/>
+		<to name="sfg5"/>
+
+		<to name="300_win mag usf"/>
+
+		<to name="DMR_Leupold_Mk4_F"/>
+        <to name="DMR_ECOS_18"/>
+		<to name="Sniper_S&B_25"/>
+	</Bind>
+
+	<!-- MK22 PSR-->
+
+	<Bind eqp="sfg_Mk22">
+		<to name="sfg2"/>
+		<to name="sfg5"/>
+
+		<to name="338_LAPUA_OTM usf"/>
+		<to name="338_LAPUA_AP usf"/>
+		<to name="338_LAPUA_API usf"/>
+
+		<to name="DMR_Leupold_Mk4_F"/>
+        <to name="DMR_ECOS_18"/>
+		<to name="Sniper_atacr_35"/>
+	</Bind>
+
+	<Bind eqp="sfg_Mk22Sup">
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+
+		<to name="338_LAPUA_OTM usf"/>
+		<to name="338_LAPUA_AP usf"/>
+		<to name="338_LAPUA_API usf"/>
+
+		<to name="DMR_Leupold_Mk4_F"/>
+        <to name="DMR_ECOS_18"/>
+		<to name="Sniper_atacr_35"/>
+	</Bind>
+
+	<!--M24 SWS-->
+
+	<Bind eqp="usf_m24sws">
+		<to name="sfg2"/>
+		<to name="sfg5"/>
+
+		<to name="762_FMJ_M118_M24 usf"/>
+
+		<to name="DMR_Leupold_Mk4_F"/>
+        <to name="DMR_ECOS_18"/>
+		<to name="Sniper_S&B_25"/>
+
+	</Bind>
+
+
+	<!-- URGI 14 SPECIAL FORCES -->
+	<Bind eqp="sfg_M4URGI">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+
+		<to name="556FMJM855_M4A1"/>
+		<to name="556FMJM855A1_M4A1"/>
+		<to name="556APM995_M4A1"/>
+		<to name="556FMJMk318_M4A1"/>
+		<to name="556FMJMk262_M4A1"/>
+
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Aimpoint_T2"/>
+		<to name="Aimpoint_T2_Mag"/>
+		<to name="Elcan4_blem"/>
+		<to name="usf_tango6"/>
+		<to name="LPVO_ATACR_8"/>
+	</Bind>
+
+	<Bind eqp="sfg_M4URGI_Sup">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+
+		<to name="556FMJM855_M4A1Sup"/>
+		<to name="556FMJM855A1_M4A1Sup"/>
+		<to name="556APM995_M4A1Sup"/>
+		<to name="556FMJMk318_M4A1Sup"/>
+		<to name="556FMJMk262_M4A1Sup"/>
+
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Aimpoint_T2"/>
+		<to name="Aimpoint_T2_Mag"/>
+		<to name="Elcan4_blem"/>
+		<to name="usf_tango6"/>
+		<to name="LPVO_ATACR_8"/>
+	</Bind>
+
+	<!-- M4 URGI 10.3-->
+	<Bind eqp="sfg_M4_URGI_115">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+		<to name="556FMJM855_MK18CQBR"/>
+		<to name="556FMJM855A1_MK18CQBR"/>
+		<to name="556FMJMk318_MK18CQBR"/>
+		<to name="556FMJMk262_MK18CQBR"/>
+
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Aimpoint_T2"/>
+		<to name="Aimpoint_T2_Mag"/>
+		<to name="Elcan4_blk"/>
+		<to name="usf_tango6"/>
+
+	</Bind>
+
+	<Bind eqp="sfg_M4_URGI_115_Sup">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+		<to name="556FMJM855_MK18CQBRSup"/>
+		<to name="556FMJM855A1_MK18CQBRSup"/>
+		<to name="556FMJMk318_MK18CQBRSup"/>
+		<to name="556FMJMk262_MK18CQBRSup"/>
+
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Aimpoint_T2"/>
+		<to name="Aimpoint_T2_Mag"/>
+		<to name="Elcan4_blk"/>
+		<to name="usf_tango6"/>
+	</Bind>
+
+	<!-- MK46 Mod 0 -->
+	<Bind eqp="sfg_MK46_mod0">
+		<to name="sfg3"/>
+		<to name="sfg6"/>
+
+		<to name="556FMJM855_MK46"/>
+		<to name="556FMJM855A1_MK46"/>
+		<to name="556APM995_M4A1"/>
+
+		<to name="usf_M145"/>
+		<to name="ACOG_RMR"/>
+		<to name="Eotech_SU230_Gen2"/>
+		<to name="Eotech_SU230_Mag"/>
+		<to name="Elcan4_cost"/>
+
+	</Bind>
+
+	<Bind eqp="sfg_MK46_mod0_Sup">
+		<to name="sfg3"/>
+		<to name="sfg6"/>
+
+		<to name="556FMJM855_MK46Sup"/>
+		<to name="556FMJM855A1_MK46Sup"/>
+
+		<to name="usf_M145"/>
+		<to name="ACOG_RMR"/>
+		<to name="Eotech_SU230_Gen2"/>
+		<to name="Eotech_SU230_Mag"/>
+		<to name="Elcan4_cost"/>
+
+	</Bind>
+
+	<!-- MK48 MOD 0 -->
+	<Bind eqp="sfg_MK48_mod0">
+		<to name="sfg3"/>
+		<to name="sfg6"/>
+
+		<to name="762FMJM80_MK48"/>
+		<to name="762FMJM80A1_MK48MOD1"/>
+
+		<to name="usf_M145"/>
+		<to name="Eotech_SU230_Gen2"/>
+		<to name="Eotech_SU230_Mag"/>
+		<to name="Elcan4_cost"/>
+		<to name="Elcan6_blk"/>
+
+	</Bind>
+
+	<!-- MK48 MOD 1 -->
+	<Bind eqp="sfg_MK48_mod1">
+		<to name="sfg3"/>
+		<to name="sfg6"/>
+
+		<to name="762FMJM80_MK48"/>
+		<to name="762FMJM80A1_MK48MOD1"/>
+
+		<to name="usf_M145"/>
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Elcan4_cost"/>
+		<to name="Elcan6_blk"/>
+	</Bind>
+
+	<!-- KAC LAMG -->
+	<Bind eqp="sfg_LAMG">
+		<to name="sfg3"/>
+		<to name="sfg6"/>
+
+		<to name="556FMJM855_LAMG"/>
+		<to name="556FMJM855A1_LAMG"/>
+		<to name="556APM995_M4A1"/>
+
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Aimpoint_T2"/>
+		<to name="Aimpoint_T2_Mag"/>
+		<to name="Elcan4_fde"/>
+	</Bind>
+
+	<Bind eqp="sfg_LAMG_Sup">
+		<to name="sfg3"/>
+		<to name="sfg6"/>
+
+		<to name="556FMJM855_LAMGSup"/>
+		<to name="556FMJM855A1_LAMGSup"/>
+
+		<to name="Eotech_EXPS3"/>
+		<to name="Eotech_EXPS3_Mag"/>
+		<to name="Aimpoint_T2"/>
+		<to name="Aimpoint_T2_Mag"/>
+		<to name="Elcan4_fde"/>
+	</Bind>
+
+	<!-- Handguns -->
+
+	<Bind eqp="sfg_M9_Pistol">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+
+		<to name="919FMJM882_M9 Pistol"/>
+		<to name="919FMJM1152_Handgun"/>
+		<to name="919JHPM1153_Handgun"/>
+		<to name="919FMJ108GRHP_Handgun"/>
+
+		<to name="IronSights_Pistol"/>
+	</Bind>
+
+	<Bind eqp="usf_sfg_M1911A1_pistol">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+		<to name="usf_TZZ_sfg_M1911A1"/>
+		<to name="jsoc_m1911_hp_ammo"/>
+
+		<to name="IronSights_Pistol"/>
+	</Bind>
+
+	<Bind eqp="sfg_G17_Pistol">
+
+		<to name="919FMJM882_G19X Pistol"/>
+		<to name="919FMJM1152_Handgun"/>
+		<to name="919JHPM1153_Handgun"/>
+		<to name="919FMJ108GRHP_Handgun"/>
+
+		<to name="IronSights_Pistol"/>
+	</Bind>
+
+	<Bind eqp="sfg_mk27_mod2_Pistol">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+		<to name="919FMJM882_G19X Pistol"/>
+		<to name="919FMJM1152_Handgun"/>
+		<to name="919JHPM1153_Handgun"/>
+		<to name="919FMJ108GRHP_Handgun"/>
+
+		<to name="IronSights_PistolCustomizable"/>
+		<to name="RMR_Pistol"/>
+	</Bind>
+
+	<Bind eqp="sfg_MK27_mod2_Sup_Pistol">
+		<to name="sfg1"/>
+		<to name="sfg2"/>
+		<to name="sfg3"/>
+		<to name="sfg4"/>
+		<to name="sfg5"/>
+		<to name="sfg6"/>
+
+
+
+		<to name="919FMJM882_G19XSupSmall"/>
+		<to name="919FMJM1152_SupSmallHandgun"/>
+		<to name="919JHPM1153_SupSmallHandgun"/>
+		<to name="919FMJ108GRHP_SupSmallHandgun"/>
+
+		<to name="IronSights_PistolCustomizable"/>
+		<to name="RMR_Pistol"/>
+	</Bind>
+
+
+
+</Equipment>

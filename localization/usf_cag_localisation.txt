@@ -1,0 +1,251 @@
+
+FIREARMS
+
+@jsoc_m4mre_name=M4A1 Custom
+@jsoc_m4mre_desc=After the M4 adoption in 94", CAG armorers have been applying a healthy dose of special modifications to the basic M4A1 Carbine, turning it into a decked-out combat rifle for their operators.\n\nNow, if only we could get something a little shorter...
+
+@jsoc_m4mre_sup_name=M4A1 Suppressed
+@jsoc_m4mre_sup_desc=Attach your long M4 with the even longer proprietary KAC suppressor! Useful for masking sound, not so useful when it gets all tangled up in tight spaces.
+
+@jsoc_sr25k_name=Shrek's SR-25K
+@jsoc_sr25k_desc=Pioneered by Delta from the very beginning of the war, one of the most iconic iterations of the SR-25 is this shortened, heavy-hitting, highly accurate battle rifle popularized by operator John "Shrek" Mcphee.
+@jsoc_sr25k_sup_name=Suppressed SR-25K
+@jsoc_sr25k_sup_desc=Though not exactly "quiet," suppressing short 7.62 rifles greatly aids in reducing muzzle blast indoors.
+
+@jsoc_mp5k_name=MP5K PDW
+@jsoc_mp5k_desc=Not the most versatile weapon in our arsenal, the MP5K shines in point-blank CQB. Quick to aim, fire, and reload, it gets the job done in tight rooms, but comes up short when the fight goes external.
+@jsoc_mp5k_sup_name=MP5K Suppressed
+@jsoc_mp5k_desc=The HK machine pistol suppresses nicely, and the sound reduction is quiet enough to maintain the element of surprise even indoors.
+
+@firearm_jsoc_akm_name=AK-47
+@firearm_jsoc_akm_desc=This bland, unassuming AKM pattern rifle is perfect in that it is exactly like every other jihadist AKM here in Nowheraki.\n\nA person seen carrying one of these would not draw even the slightest bit of concern from locals...
+
+@jsoc_hk416d10_name=HK416D-10
+@jsoc_hk416d10_desc=When Delta put out a plea to firearms manufacturers in the late 90s for an ultra-reliable short-barreled carbine that thrived with a suppressor, HK answered the call.
+@jsoc_hk416d10_sup_name=HK416D-10 Suppressed
+@jsoc_hk416_sup_desc=Holdup, this can-shaped thingy can come off? Quick, put it back!
+
+@usf_sts_firearm_m4_urgi103_name=M4A1 "URG-I" Custom
+@usf_sts_firearm_m4_urgi103_desc=Like all good things with the Chair Force, they like to go in their own direction and this is no exception.\n\nUnlike following the rest of USSOCOM with the adoption of 11.4 and 14.5 URG-I's AFSOC decided retro fit their existing M4's with 9.3” MK16 uppers outside of the URG-I program
+
+@usf_sts_firearm_m4_urgi103_sup_name=M4A1 "URG-I" Suppressed
+@usf_sts_firearm_m4_urgi103_sup_desc=
+
+@jsoc_hk416smr_name=HK416 Custom
+@jsoc_hk416smr_desc=After the initial honeymoon years running our new shiny 416s fast and hard, our armorers have worked out the best upgrades to the platform money can buy.\n\nThis looks like something that belongs in a glass case, but is in fact truly at home chugging mag after mag of 5.56 in the dirtiest corners of the world.
+@jsoc_hk416smr_sup_name=Suppressed 416 Custom
+
+@jsoc_hk416sts_name=HK416 Custom
+@jsoc_hk416sts_desc=Specially modified 416 specific to the legendary 24th STS. We've trained so many rounds through these weapons, they are more extensions of our body than they are pieces of kit.
+
+@jsoc_csaw_name=CSAW
+@jsoc_csaw_desc=With the H&K golden gun nearing the end of its illustrious career, this brand new state-of-the-art carbine has started to rise to the occasion as The Unit's next workhorse rifle.
+@jsoc_csaw_sup_name=CSAW Suppressed
+@jsoc_csaw_sup_desc=Phew! I've been looking everywhere for this thing... thought this fell off the ramp of the 47 back at Taji.
+
+@jsoc_hk416smr14_name=HK416 Custom Recce
+@jsoc_hk416smr14_desc=Everyone on the team has been checking out these long-barreled uppers, lately. On missions where external security is desired, we can throw these on along with some good glass and take up a Recce role.
+@jsoc_hk416smr14_sup_name=Suppressed HK416 Recce
+@jsoc_hk416smr14_sup_desc=These suppressors are a SUREFIRE way to reduce signature and maintain noise discipline.
+
+@jsoc_hk417_name=HK417 Assaulter
+@jsoc_hk417_desc=Sometimes even high-speed assaulters need to bring something a bit heavier for jobs that require a little more horsepower at long range, yet never at the cost of losing a handy short barrel when it's time to go internal.
+@jsoc_hk417_sup_name=HK417 Suppressed
+@jsoc_hk417_sup_desc=Silencer on the 762 shorty kinda slaps, tho.
+
+@jsoc_ultimax_name=Ultimax-100 LMG
+@jsoc_ultimax_desc=This Singaporean magazine-fed LMG may seem strange at first, but the design has an excellent combination of features for Unit assault teams. Light, quick to reload, and extremely accurate - perfect for Heavy Breachers that need to lay down some lead.
+
+@jsoc_lvaw_name=LVAW
+@jsoc_lvaw_desc=As soon as .300 Blackout hit the scene, JSOC was on board. Rifle-caliber performance in a sub-gun package and sound profile, no holds barred.\n\nThe LVAW comes loaded with subsonic rounds by default, which are ultra-quiet but weak past close range. High-power Supersonic loads are available if desired.
+@jsoc_lvaw40_name=LVAW Extended
+@jsoc_lvaw40_desc=Rock 40-round PMAGs for 32.3% more goon shenanigans. Just don't check my numbers, I'm an assaulter, not a mathematician.
+
+@jsoc_flux_raider_name=Flux Raider P320
+@jsoc_flux_raider_desc=With Big Army getting issued Sig P320's en masse, we might as well use some, adding a FLux Raider chassis for increased capability in a compact package.
+@jsoc_flux_raider_sup_name=Flux Raider P320 Suppressed
+@jsoc_flux_raider_sup_desc=While adding a suppressor takes away from the system's concealability, sometimes the added benefit of signature reduction is worth the trade-off.
+
+@jsoc_m1911_name=M1911A1 National Match
+@jsoc_m1911_desc=With countless missions and millions of rounds put through these old workhorses, our custom 1911s have stood the test of time.\n\nEach operator runs their personalized set ups with a wide variety of parts, but at the end of the day they are all not much different than the GI pistols our granddads carried.
+
+@jsoc_glock22_name=Glock 22
+@jsoc_glock22_desc=In the early 2000's it was time to retire the classic 1911, but no one was convinced 9mm was the answer. Delta decided that .40 S&W was the best of both worlds, and the Glock 22 fits that bill perfectly.
+
+@jsoc_sti2011_name=STI Tactical 2011
+@jsoc_sti2011_desc=Despite the Glock allure in the early 2000s, Delta Force also bought a large quantity of these competition-style .40 caliber 1911s due to their attractive features.
+
+@jsoc_g19roland_name=G19 Roland Special
+@jsoc_g19roland_desc=Though met with a lukewarm response at first, once 9mm finally caught on with the Unit, the Roland Special became the gold standard in finely-tuned combat handguns.
+
+@jsoc_g19roland_sup_name=G19 Suppressed
+@jsoc_g19roland_sup_desc=For silent work, the G19 makes a great suppressor host.
+
+@jsoc_g17_name=Glock 17
+@jsoc_g17_desc=This custom Glock is modified for use by operators acting as part of a high-security package where the sidearm may become a primary weapon. The fixed optics mount allows for very stable rapid shooting on targets that absolutely must go down.
+
+@jsoc_g17_sup_name=G17 Suppressed
+@jsoc_g17_sup_desc=The fight lasts 6 seconds... Either they’re dead or you’re dead, and aggression saves the day.
+
+SCOPES
+
+@cag_551_name=551 Holosight
+@cag_551_desc= One of the first commercially successful holosights, the Eotech was a game changer. Fast and sturdy with an intuitive reticle design. Optimized for close to mid-range performance, just make sure to bring an extra battery.
+
+@cag_holo_magnifier_name=XPS2 + Magnifier
+@cag_551magnifier_desc=A XPS2 paired with a magnifier of a dubious pineapple design; allows for ideal fighting at varying ranges longer than a simple red dot.
+
+@cag_xps2_name=XPS2
+@cag_xps2_desc= The often overlooked - but not by CAG - middle child of holographic weapon sights, the XPS2 is the first choice for our go-to CQB platforms. Optimized for close to mid-range performance, just make sure to bring an extra battery.
+
+@cag_xps2magnifier_desc=Simply unzip your GP pouch, snap your trusty 3x Magnifier onto its built-in quick mount behind your holosight, and now you've got a very capable general-purpose setup.
+
+@cag_romeo_name=Romeo 4T Red Dot Sight
+@cag_romeo_desc=Some Unit guys prefer the mini red dot package on their blasters, so a number of these optics were made available. Small, simple, and extremely quick to bring on target, the Romeo is the king of CQB.
+
+@cag_romeo_magnifier_name=Romeo + Magnifier
+@cag_romeo_magnifier_desc=Simply unzip your GP pouch, snap your trusty 3x Magnifier onto its built-in quick mount behind your red dot, and now you've got a very capable general-purpose setup.
+
+@cag_shortdot_name=ShortDot 1.1-4x
+@cag_shortdot_desc=In the aftermath of the Battle of Mogadishu, CAG identified the need for a combat optic that could excel in both short and long-range combat. S&B came to the rescue and produced this gem, the father of modern LPVOs.
+
+@cag_vortex_name=Razor 1-6x
+@cag_vortex_desc=In the case of the Vortex Razor, the early bird gets the worm. One of the first true 1-6 LPVOs built specifically for combat, the Razor is right at home on our latest and greatest recce builds.
+
+@cag_cqbss_name=Mk8 1.1-8x
+@cag_cqbss_desc=Excellent image clarity at max magnification makes this an easy pick for dedicated marksman roles, but the precision reticle makes up-close work difficult.
+
+@cag_scope_dpp_name=Deltapoint Pro
+@cag_scope_dpp_desc=What better optic for Delta than the Deltapoint? All jokes aside, the large window and clear glass makes close-in shooting a breeze, however it is a bit on the fragile side of things.
+
+@cag_scope_acro_name=ACRO P2
+@cag_scope_acro_desc=Closed emitter red dots are the next generation of pistol optics, and you can't go wrong with Aimpoint's bomb-proof reliability and world-famous battery life.
+
+@cag_scope_t1_name=T1 Red Dot Sight
+@cag_scope_t1_desc=Before the advent of dedicated pistol optics, CAG were already finding ways to mount optics on handguns, and what better option than the lightweight, reliable Aimpoint Micro T1?
+
+
+AMMO
+
+@jsoc_ammo_70tsx_name=70gr TSX Brown-Tip
+@jsoc_ammo_70tsx_desc=High-performance round adopted exclusively for JSOC use, these are designed to deliver maximum energy at all ranges.
+@jsoc_ammo_mk255_name=62gr MK255 Frangible
+@jsoc_ammo_mk255_desc="White Tip" frangibles have poor penetration qualities, but can be devastating up close against soft targets.
+@jsoc_ammo_mk262_name=77gr MK262 Match
+@jsoc_ammo_mk262_desc=Match Grade rounds are extremely accurate and very consistent at long range, making them a great choice for overwatch platforms.
+@jsoc_300BLK_Sub_name=201gr OTM Subsonic
+@jsoc_300BLK_Sub_desc=Loading our mags with the latest match-grade subs results in a ridiculously quiet weapon, but quickly loses power at long distance.\n\nSound Travel Range: 7m
+@jsoc_300BLK_Super_name=110gr TTSX Supersonic
+@jsoc_300BLK_Super_desc="Okay, time for plan B!" Supers offer better ballistics at all ranges, but even from the suppressed LVAW the supersonic crack will alert enemies farther away.\n\nSound Travel Range: 40m
+
+HELMETS
+
+@cag_mich2002_name=MICH Gunfighter
+@cag_mich2002_desc=The "gunfighter" variant of the MICH is a unique mid-cut design. Offers a good amount of protection while giving better clearance for comms headsets.\n\nProvides solid protection against pistol rounds, but is particularly lacking against rifle rounds and above.
+
+@cag_mich2001_name=MICH High-Cut
+@cag_mich2001_desc=The "high-cut" variant of the MICH was used by most of SOCOM. Offers  decent protection while giving better clearance for comms headsets.\n\nProvides solid protection against pistol rounds, but is particularly lacking against rifle rounds and above.
+
+@cag_fastold_name=FAST Ballistic
+@cag_fastold_desc=THE combat helmet of US SOF, and now the rest of the world, the Ops Core FAST system has been a cornerstone of special ops equipment for over a decade.\n\nBriefly fielded 2009-2010 until CAG decided to field the AirFrame helmet... only for them to roll back later.
+
+@cag_cryeairframe_name=Airframe
+@cag_cryeairframe_desc=Combat helmet with a unique overlapping shell design that permits cooling as well as dampens explosive blasts.\n\nCAG briefly fielded these when they first hit the market, but ditched them for the Ops Core which had an overall better design.
+
+@cag_fastxp_name=FAST XP
+@cag_fastxp_desc=Issues with the AirFrame helmet led to Delta Force returning to the FAST Ballistic, now rebranded FAST XP and hydrodipped in Multicam.
+@cag_fastxp_isa_desc=THE combat helmet of US SOF, and now the rest of the world, the Ops Core FAST system has been a cornerstone of special ops equipment for over a decade.\n\nThe standard tan XP variant is commonly seen in JSOC.
+
+@cag_fastmt_name=FAST MT
+@cag_fastmt_desc=THE combat helmet of US SOF, and now the rest of the world, the Ops Core FAST system has been a cornerstone of special ops equipment for over a decade.\n\nThe MT variant is the favored choice with the vast majority of SOF operators.
+
+@cag_fths_name=FTHS GBH
+@cag_fths_desc=The latest upgrade to the FAST helmet line, the FTHS Ground Ballistic Helmet offers slightly better protection for slightly less weight, and overall better construction. Slap the quad-nods on and get ready to land on the X.
+
+
+
+NVGS
+@cag_pvs23_name=AN/PVS-23
+@cag_pvs23_desc=Old-school dual tube NODs that are still phenomenal for target ID when the lights are out.\n\nField of View: 60-degrees.
+
+@cag_anvis10_name=PNVG AN/AVS-10
+@cag_anvis10_desc=Also known as ANVIS-10. Quad-tube developed in the late 90s for A-10 Thunderbolt pilots to enhance situational awareness thanks to its higher FOV.\n\nAllows the user to ID targets in the dark at a much wider angle with unlimited depth.\nOnly downside is its weight.
+
+
+VESTS
+@cag_rav_name=Paraclete RAV
+@cag_rav_desc=When the war kicked off, Paraclete tactical gear was championed by the Unit for its innovative design focused on Assaulter missions. Little did they know, Crye was silently watching in the shadows...\n\nThe primary purpose of bullet-proof plates are to keep you in the fight longer after sustaining a hit - NOT to save your life. Only speed, surprise, and violence of action can do that.
+
+@cag_hpv_name=Paraclete HPV
+@cag_hpv_desc=A refined plate carrier designed to increase agility and comfort for high-speed operators. It comes close to being the perfect "jumpable" carrier.\n\nContains a pair of Level III plates to the front and back, and a bit of pistol caliber protection elsewhere.\n\nRemember -  trusting Armor is a game of chance, its your tactics that keep you alive!
+
+@cag_cvc_name=Paraclete CVC
+@cag_cvc_desc=An old-school "slick" plate carrier with concealability and mobility in mind, these can still be seen today on certain low-visibilty missions.\n\nOffers protection from assault rifle threats, only from the front and rear. But as long as you stay facing the enemy, that isn't really a problem, right?
+
+@cag_cvc_chestrig_name=Modernized CVC
+@cag_cvc_chestrig_desc=Good ol' CVC with a modern chestrig setup dipped in Multicam.\nIf it ain't broke don't fix it, same capabilities apply as the older config, just with more suitable camouflage.
+
+@cag_cpc_name=Crye CPC
+@cag_cpc_desc=Welcome to 2010, you have now entered the Age of Crye.\n\nContains a pair of Level IV plates to the front and back, and a bit of pistol caliber protection elsewhere.\n\nRemember -  trusting Armor is a game of chance, it's your tactics that keep you alive!
+
+@cag_jpc_name=Crye JPC
+@cag_jpc_desc=Taking into consideration every piece of input given by elite SOF personnel over the course of the first decade of GWOT, Crye spared no expense developing the ultimate lightweight jumpable plate carrier.\n\nOffers LVL-IV protection from armor piercing threats, only from the front and rear. But as long as you stay facing the enemy, that isn't really a problem, right?
+
+@cag_AVS_name=Crye AVS
+@cag_AVS_desc=The AVS is the latest modular vest from Crye that aims to meet every need imaginable in a tactical vest. Tailored specifically for our needs, wearing the AVS is like donning a custom-tailored suit that you know is gonna turn heads at the local Bazaar.\n\nOffers LVL-IV protection from all sides, exactly what you want when the mission is bound to get hot.
+
+@jsoc_sts_eagle_name=Eagle MBAV
+@jsoc_sts_eagle_desc=Widely regarded as one of the most "okay" tactical vests of all time, the Eagle MBAV packs Level III front and side plates. Though somewhat bulky, this still provides a great balance of protection and mobility from assault rifle threats.\n\nThe primary purpose of bullet-proof plates are to keep you in the fight longer after sustaining a hit - NOT to save your life. Only speed, surprise, and violence of action can do that.
+
+@jsoc_sts_6094_name=LBT 6094
+@jsoc_sts_6094_desc=The LBT is a slightly less cumbersome alternative to the Eagle vest, with better speed and mobility at the cost of giving up rifle protection on the sides.\n\nContains a pair of Level III plates to the front and back, and a bit of pistol caliber protection elsewhere.\n\nRemember -  trusting Armor is a game of chance, its your tactics that keep you alive!
+
+@jsoc_sts_mbav_name=Crye LV-MBAV
+@jsoc_sts_mbav_desc=Long-duration recce assignments greatly benefit from slim, lightweight plate carriers. This is just a bare-minimum slickster with basic armor plates, when every ounce matters.\n\nOffers protection from assault rifle threats, only from the front and rear. But as long as you stay facing the enemy, that isn't really a problem, right?
+
+@JSOC_glowstick_name=7x IR Chemlight
+@JSOC_glowstick_desc=Mark cleared rooms for trailer teams to conduct SSE.
+@jsoc_glowstick_use_ttip=Call room clear
+@jsoc_glowstick_disabled=Osama...!
+@jsoc_glowstick_empty_ttip=Out of chemlights
+@usf_large_medkit_name=Medical Bag
+@usf_large_medkit_desc=Administering first aid right after being injured can reduce casualties by up to 50%.\n\nCarried by the Pararescuemen, this bag contains everything needed to immediately treat their teammates' injuries - though it *is* somewhat heavy.\n\nUses: 3\nUse time: 8.5s\nHeal amount: 50hp
+@jsoc_medkit_name=IFAK
+@jsoc_medkit_desc="These Things We Do, That Others May Live"\n\nAs a Pararescuemen your duty \n\nUses: 1\nUse time: 6 seconds\nHeal amount: 35hp
+As a JSOC Pointman, getting wounded is almost a certainty. Stay in the fight by quickly applying a tourniquet and taking a few licks of your Fentanyl lollipop.
+@jsoc_tectorch2x_name=2x TEC Torch
+@jsoc_tectorch_kit_name=3x TEC Torch
+@jsoc_charge2x_name=2x Slap Charge
+@jsoc_charge2x_desc=Being a Delta heavy breacher means excelling amongst your peers at preparing, packing, and employing your blasting equipment in various ingenious ways. Carrying these Slap Charges paired together is one example of that.\n\nPlacement time: 2.5s
+@jsoc_strip_name=3x Pocket Charge
+@jsoc_strip_desc=These handy pre-manufactured charges can be placed on weaker wooden doors and windows. They are small, quick to deploy, and relatively quiet, but they have a very small blast radius that will barely make a scratch on the other side.\n\nPlacement time: 1.5s
+@jsoc_strip_use_ttip=Place pocket charge
+@jsoc_c4_use_ttip=Plant C4 charge
+@jsoc_c4_kit_name=2x C4 Demo Charge
+@jsoc_c4_kit_desc="Mouse-holing" is the practice of breaching through solid walls to create new paths around a battlefield. This kit includes 2 carefully prepared C4 charges, each powerful enough to crumble a wall portion. The blast is well localized, but overpressure can still endanger bystanders.\n\nPlacement time: 3s\nKill Range: 3m\nInjury Range: 6m
+
+@usf_cag_lockpic_machine=ISA Operators are trained to pick locks in almost complete silence, but this takes time - so take this automated pick with you and cut to the chase.\n\nGuaranteed to unlock most doors in 4 seconds or less!
+
+
+
+@jsoc_medkit_use_ttip=Partially restore health
+@jsoc_medkit_disabled=Cannot use here
+@jsoc_medkit_empty_ttip=Out of medical supplies
+
+@JSOC_ram_name=Battering Ram
+@JSOC_ram_desc=Mechanical breaching methods are vital to maintaining speed and momentum during dynamic CQB.\n\nBattering rams, when employed properly, can defeat most doors in a single blow. Just remember that once that door swings, the breacher will be exposed, so make sure a second teammate is close by to cover the threshold.
+
+@jsoc_mk21_name=2x HEDP Grenade
+@jsoc_mk21_stack_name=1x HEDP Triple Stack
+@jsoc_mk21_desc=JSOC SMUs have been testing various types of thermobaric and offensive grenades for years, the Mk21 is the first to be "officially" issued.\n\nThese grenades have a small blast radius to facilitate quickly advancing on targets, with the ability to destroy wall segments.\n\nFuse time: Instant\nCritical Range: 0.5m\nInjury Range: 1m
+@jsoc_mk21_stack_desc=JSOC SMUs have been testing various types of thermobaric and offensive grenades for years, the Mk21 is the first to be "officially" issued.\n\nThey can be stacked together to form one large high-pressure explosive, with devastating effects on hard structures.\n\nFuse time: Instant\nCritical Range: 0.9m\nInjury Range: 2.25m
+@jsoc_conc_use_ttip=Throw HEDP grenade
+@jsoc_conc_stack_use_ttip=Throw HEDP stack
+@jsoc_conc_disabled_ttip=No Joy
+
+
+#DEATH FROM ABODE!
+
+@jsoc_supportAC130_name=Gunship Overwatch
+@jsoc_supportAC130_desc=JSOC air controllers from the 24th STS have nearly free-reign over any CAS platform in the AO. Of those, none are so fearsome as the AC-130 gunship.\n\nOn your command, the orbiting gunship will begin bombarding the target area with heavy fire support. Just be sure to wait for the all-clear from the crew before advancing...
+@jsoc_caliber_AC130_105_name=AC-130U "Spooky"

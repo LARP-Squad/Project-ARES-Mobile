@@ -1,0 +1,162 @@
+<HumanIdentities>
+<!-- US SPECIAL FORCES PORTRAITS -->
+	<Portrait tex="data/textures/portraits/sfgman1.dds" unit="SFCommandos" class="sfg1" gender="0"/>
+	<Portrait tex="data/textures/portraits/sfgman2.dds" unit="SFCommandos" class="sfg2" gender="0"/>
+	<Portrait tex="data/textures/portraits/sfgman3.dds" unit="SFCommandos" class="sfg3" gender="0"/>
+	<Portrait tex="data/textures/portraits/sfgman4.dds" unit="SFCommandos" class="sfg4" gender="0"/>
+	<Portrait tex="data/textures/portraits/sfgman5.dds" unit="SFCommandos" class="sfg5" gender="0"/>
+	<Portrait tex="data/textures/portraits/sfgman6.dds" unit="SFCommandos" class="sfg6" gender="0"/>
+	<Portrait tex="data/textures/portraits/comm1.dds" unit="SFCommandos" class="com1" gender="1"/>
+	<Portrait tex="data/textures/portraits/comm2.dds" unit="SFCommandos" class="com2" gender="1"/>
+	<Portrait tex="data/textures/portraits/comm3.dds" unit="SFCommandos" class="com3" gender="1"/>
+	<Portrait tex="data/textures/portraits/comm4.dds" unit="SFCommandos" class="com4" gender="1"/>
+	<Portrait tex="data/textures/portraits/comm5.dds" unit="SFCommandos" class="com5" gender="1"/>
+	<Portrait tex="data/textures/portraits/comm6.dds" unit="SFCommandos" class="com6" gender="1"/>
+	<Portrait tex="data/textures/portraits/comm7.dds" unit="SFCommandos" class="com7" gender="1"/>
+	<Portrait tex="data/textures/portraits/comm8.dds" unit="SFCommandos" class="com8" gender="1"/>
+	<Portrait tex="data/textures/portraits/comm9.dds" unit="SFCommandos" class="com9" gender="1"/>
+	<Portrait tex="data/textures/portraits/comm10.dds" unit="SFCommandos" class="com10" gender="1"/>
+	<Portrait tex="data/textures/portraits/comm11.dds" unit="SFCommandos" class="com11" gender="1"/>
+	<Portrait tex="data/textures/portraits/comm12.dds" unit="SFCommandos" class="com12" gender="1"/>
+
+	<UnitNames unit0="SFCommandos">
+			<Gender value="1">
+			<Name n="KAHLIL"/>
+			<Name n="MUHAMMED"/>
+			<Name n="EMIR"/>
+			<Name n="EHSAN"/>
+			<Name n="SULTAN"/>
+			<Name n="JAHDAA"/>
+			<Name n="SHAREEF"/>
+			<Name n="ISMAIL"/>
+			<Name n="NAFAY"/>
+			<Name n="ALAM"/>
+			<Name n="ADHAM"/>
+			<Name n="OMAR"/>
+			<Name n="MUSA"/>
+			<Name n="MUHDATI"/>
+			<Name n="SARIYAH"/>
+			<Name n="HUSSEIN"/>
+			<Name n="SAMIR"/>
+			<Name n="UMARA"/>
+			<Name n="FARID"/>
+			<Name n="ADNAN"/>
+			<Name n="FAROUZ"/>
+			<Name n="AZEEM"/>
+			<Name n="HAKEEM"/>
+			<Name n="AMARE"/>
+			<Name n="JAKEEM"/>
+			<Name n="KAMAL"/>
+			<Name n="CASILDO"/>
+			<Name n="YAZID"/>
+			<Name n="EMRAN"/>
+			<Name n="SHARIF"/>
+			<Name n="SALIM"/>
+			<Name n="ARYN"/>
+			<Name n="ARETAS"/>
+			<Name n="FIRAS"/>
+			<Name n="MUNTASSIR"/>
+			<Name n="KARIM"/>
+			<Name n="NIBAL"/>
+			<Name n="ZAIM"/>
+			<Name n="WITHA"/>
+			<Name n="RADWAN"/>
+			<Name n="ABDULAZIZ"/>
+			<Name n="ALADDIN"/>
+			<Name n="TARIQ"/>
+			<Name n="MAHMOUD"/>
+			<Name n="FADIL"/>
+			<Name n="NABIHA"/>
+			<Name n="ATIF"/>
+			<Name n="ISHAQ"/>
+			<Name n="HAMED"/>
+			<Name n="JAWAD"/>
+			<Name n="JERICO"/>
+			<Name n="KHALID"/>
+			<Name n="ABDULMALIK"/>
+			<Name n="WASEEM"/>
+			<Name n="SADIQ"/>
+			<Name n="USMAN"/>
+			<Name n="IMRAN"/>
+			<Name n="MAKHI"/>
+			<Name n="CEMAL"/>
+			<Name n="JAMAL"/>
+			<Name n="SAMMAN"/>
+			<Name n="SHUNNAR"/>
+			<Name n="JAMSHEED"/>
+			<Name n="ROSH"/>
+		</Gender>
+
+		<Gender value="0">
+			<Name n="DOUGLAS"/>
+			<Name n="RYAN"/>
+			<Name n="JORDAN"/>
+			<Name n="TERRY"/>
+			<Name n="CARL"/>
+			<Name n="FRANK"/>
+			<Name n="DYLAN"/>
+			<Name n="CODY"/>
+			<Name n="CHRIS"/>
+			<Name n="MARCUS"/>
+			<Name n="LOGAN"/>
+			<Name n="COLIN"/>
+			<Name n="ALAN"/>
+			<Name n="GEORGE"/>
+			<Name n="MITCH"/>
+			<Name n="JACOB"/>
+			<Name n="DANIEL"/>
+			<Name n="MATTHEW"/>
+			<Name n="LUKE"/>
+			<Name n="GRANT"/>
+			<Name n="ZACHARY"/>
+			<Name n="SETH"/>
+			<Name n="ANTONIO"/>
+			<Name n="SPENCER"/>
+			<Name n="CODY"/>
+			<Name n="JARED"/>
+			<Name n="JEFF"/>
+			<Name n="BILLY"/>
+			<Name n="DEREK"/>
+			<Name n="DAN"/>
+			<Name n="PATRICK"/>
+			<Name n="RODNEY"/>
+			<Name n="CRAIG"/>
+			<Name n="LEE"/>
+			<Name n="FRED"/>
+			<Name n="JAMIE"/>
+			<Name n="MICHEAL"/>
+			<Name n="JESSE"/>
+			<Name n="BOBBY"/>
+			<Name n="ARTHUR"/>
+			<Name n="DENNIS"/>
+			<Name n="CALVIN"/>
+			<Name n="SHAUN"/>
+			<Name n="CLINT"/>
+			<Name n="ELADIO"/>
+			<Name n="JEROIMO"/>
+			<Name n="BARTOLOMÉ"/>
+			<Name n="EZEQUIEL"/>
+			<Name n="LEOCADIO"/>
+			<Name n="EDUARDO"/>
+			<Name n="VALENTINO"/>
+			<Name n="LUCHO"/>
+			<Name n="HECTOR"/>
+			<Name n="MARTIN"/>
+			<Name n="EFRAIM"/>
+			<Name n="RAUL"/>
+			<Name n="CARMELO"/>
+			<Name n="ViCENTE"/>
+			<Name n="GUSTAVO"/>
+			<Name n="BRUNO"/>
+			<Name n="ALFONSO"/>
+			<Name n="GUILLERMO"/>
+			<Name n="SANTINO"/>
+			<Name n="MATIAS"/>
+			<Name n="OSCAR"/>
+			<Name n="MILAGROS"/>
+
+			<Name n="BRAIN"/>
+			<Name n="ANTHONY"/>
+		</Gender>
+	</UnitNames>
+</HumanIdentities>

@@ -1,0 +1,157 @@
+<Equipment>
+<!-- CAG -->
+	<!-- Pointman 1 -->
+	<Bind to="cag1">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="notFriendly_9bang_usf"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="notFriendly_9bang_usf_kit"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="JSOC_TEC_Torch_Kit"/>
+
+	</Bind>
+
+	<!-- Assaulter 1 -->
+
+	<Bind to="cag2">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="JSOC_Mk21_Grenade"/>
+	   	<eqp name="Smoke Grenade"/>
+		<eqp name="notFriendly_9bang_usf"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="JSOC_Mk21_Stack"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="notFriendly_9bang_usf_kit"/>
+		<eqp name="Slap Charge Kit"/>
+		<eqp name="JSOC_TEC_Torch2x"/>
+
+	</Bind>
+
+	<!-- Breacher 1 -->
+
+	<Bind to="cag3">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="Breaching Charge"/>
+		<eqp name="JSOC_C4 Kit"/>
+		<eqp name="Frag Grenade"/>
+	   	<eqp name="Smoke Grenade"/>
+		<eqp name="notFriendly_9bang_usf"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="notFriendly_9bang_usf_kit"/>
+		<eqp name="JSOC_Strip_Charge"/>
+		<eqp name="JSOC_Slap2x"/>
+		<eqp name="usf_power_saw"/>
+
+		<eqp name="ram_usf"/> <!--Given to breacher for the time being -->
+
+	</Bind>
+
+	<!-- Pointman 2 -->
+	<Bind to="cag4">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="Dynamic Hammer"/>
+		<eqp name="Frag Grenade"/>
+	    <eqp name="Smoke Grenade"/>
+		<eqp name="notFriendly_9bang_usf"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="notFriendly_9bang_usf_kit"/>
+		<eqp name="Slap Charge"/>
+		<eqp name="JSOC_TEC_Torch_Kit"/>
+
+	</Bind>
+
+	<!-- Assaulter 2 -->
+	<Bind to="cag5">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="Frag Grenade"/>
+		<eqp name="JSOC_Mk21_Grenade"/>
+	   	<eqp name="Smoke Grenade"/>
+		<eqp name="notFriendly_9bang_usf"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="JSOC_Mk21_Stack"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="notFriendly_9bang_usf_kit"/>
+		<eqp name="Slap Charge Kit"/>
+		<eqp name="JSOC_TEC_Torch2x"/>
+
+	</Bind>
+
+	<!-- Breacher 2 -->
+	<Bind to="cag6">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="Breaching Charge"/>
+		<eqp name="JSOC_C4 Kit"/>
+		<eqp name="Frag Grenade"/>
+	   	<eqp name="Smoke Grenade"/>
+		<eqp name="notFriendly_9bang_usf"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="Smoke Grenade Kit"/>
+		<eqp name="notFriendly_9bang_usf_kit"/>
+		<eqp name="JSOC_Strip_Charge"/>
+		<eqp name="JSOC_Slap2x"/>
+		<eqp name="usf_power_saw"/>
+
+		<eqp name="ram_usf"/> <!--Given to breacher for the time being -->
+
+	</Bind>
+
+	<Bind to="isa1">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="usf_Lockpick Machine"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="usf_mirror"/>
+		<eqp name="ISA_Man_Dress_01"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+		<eqp name="JSOC_GPNVG"/>
+
+	</Bind>
+
+	<Bind to="isa2">
+		<eqp name="usf_Bolt Cutter"/>
+		<eqp name="usf_Lockpick Machine"/>
+		<eqp name="Frag Grenade Kit"/>
+		<eqp name="usf_mirror"/>
+		<eqp name="ISA_Man_Dress_01"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+		<eqp name="JSOC_GPNVG"/>
+
+	</Bind>
+
+	<Bind to="sts1">
+		<eqp name="Frag Grenade"/>
+	   	<eqp name="Smoke Grenade"/>
+		<eqp name="Flashbang"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+		<eqp name="JSOC_GPNVG"/>
+		<eqp name="Airstrike A10 AresRangers"/>
+		<eqp name="Airstrike AC130-105 JSOC"/>
+		<eqp name="usf_cag_M9_Pistol"/>
+	</Bind>
+
+
+	<Bind to="pj1">
+		<eqp name="Frag Grenade"/>
+		<eqp name="Smoke Grenade"/>
+		<eqp name="Flashbang"/>
+		<eqp name="usf_pvs15"/>
+		<eqp name="usf_pvs31"/>
+		<eqp name="JSOC_GPNVG"/>
+		<eqp name="usf_cag_M9_Pistol"/>
+		<eqp name="cag_medkit"/>
+		<eqp name="usf_cag_large_medkit"/>
+		<eqp name="usf_power_saw"/>
+	</Bind>
+
+
+
+</Equipment>

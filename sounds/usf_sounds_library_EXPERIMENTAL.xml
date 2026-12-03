@@ -1,0 +1,149 @@
+<Sounds>
+
+
+<!--			AKM				-->
+
+	<Sound ID="usf_ak_rel_emp" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_ak_reload_empty.wav"/>
+	</Sound>
+	<Sound ID="usf_ak_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_ak_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_ak_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_ak_fire_03.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_ak_fire_04.wav"/>
+	</Sound>
+	<Sound ID="usf_ak_draw" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_ak_draw.wav"/>
+	</Sound>
+
+
+<!-- 			AMD65M				-->
+
+	<Sound ID="usf_amd_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_amd_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_amd_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_amd_fire_03.wav"/>
+	</Sound>
+
+
+
+
+<!--			M16				-->
+
+	<Sound ID="usf_m16_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m16_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m16_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m16_fire_03.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m16_fire_04.wav"/>
+	</Sound>
+
+	<Sound ID="usf_m16_rel_emp" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m16_reload_empty.wav"/>
+	</Sound>
+
+
+<!--			PKM				-->
+
+	<Sound ID="usf_pkm_rel_emp" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_pkm_reload_empty.wav"/>
+	</Sound>
+	<Sound ID="usf_pkm_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_pkm_fire_01.wav"/>
+	</Sound>
+	<Sound ID="usf_pkm_holster" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_pkm_holster.wav"/>
+	</Sound>
+	<Sound ID="usf_pkm_draw" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_pkm_draw.wav"/>
+	</Sound>
+	<Sound ID="usf_pkm_empty" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_pkm_empty.wav"/>
+	</Sound>
+
+
+<!--			RPK				-->
+
+
+	<Sound ID="usf_rpk_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_rpk_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_rpk_fire_02.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_rpk_fire_03.wav"/>
+	</Sound>
+
+
+
+<!--			RPG-7					-->
+
+	<Sound ID="usf_rpg_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_rpg_fire_01.wav"/>
+	</Sound>
+	<Sound ID="usf_rpg_flyby" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_rpg_flyby.wav"/>
+	</Sound>
+	<Sound ID="usf_rpg_reload" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_rpg_reload.wav"/>
+	</Sound>
+	<Sound ID="usf_rpg_explosion" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_rpg_explosion.wav"/>
+	</Sound>
+
+	<Sound ID="usf_commando_reload" channel="game" preload="false">
+		<Path name="data/sounds/voice/usf_commando_nwa/vox_commando_reload_01.wav"/>
+		<Path name="data/sounds/voice/usf_commando_nwa/vox_commando_reload_02.wav"/>
+		<Path name="data/sounds/voice/usf_commando_nwa/vox_commando_reload_03.wav"/>
+		<Path name="data/sounds/voice/usf_commando_nwa/vox_commando_reload_04.wav"/>
+	</Sound>
+
+	<Sound ID="usf_commando_contact" channel="game" preload="false">
+		<Path name="data/sounds/voice/usf_commando_nwa/vox_commando_contact_01.wav"/>
+		<Path name="data/sounds/voice/usf_commando_nwa/vox_commando_contact_02.wav"/>
+		<Path name="data/sounds/voice/usf_commando_nwa/vox_commando_contact_03.wav"/>
+
+	</Sound>
+
+
+
+<!-- 			Skorpion				-->
+
+	<Sound ID="usf_vz61_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_vz61_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_vz61_fire_02.wav"/>
+	</Sound>
+
+
+<!--			M24 SWS				-->
+
+	<Sound ID="usf_m24_draw" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m24_draw.wav"/>
+	</Sound>
+
+	<Sound ID="usf_m24_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m24_fire_01.wav"/>
+	</Sound>
+
+	<Sound ID="usf_m24_reload" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m24_reload_01.ogg"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m24_reload_02.ogg"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m24_reload_03.ogg"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m24_reload_04.ogg"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_m24_reload_05.ogg"/>
+	</Sound>
+
+
+<!--		VHS			-->
+
+
+	<Sound ID="usf_vhs_fire" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_vhs_fire_01.wav"/>
+		<Path name="data/sounds/sfx/weapons/experimental/usf_vhs_fire_02.wav"/>
+	</Sound>
+
+	<Sound ID="usf_vhs_reload" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_vhs_rel_01.wav"/>
+	</Sound>
+
+	<Sound ID="usf_vhs_reload_empty" channel="game" preload="false">
+		<Path name="data/sounds/sfx/weapons/experimental/usf_vhs_rel_empt_01.wav"/>
+	</Sound>
+	
+</Sounds>

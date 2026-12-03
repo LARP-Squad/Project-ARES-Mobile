@@ -1,0 +1,768 @@
+<Equipment>
+	<Bind eqp="usf_cag_M9_Pistol">
+
+		<to name="isa1"/>
+		<to name="isa2"/>
+
+		<to name="919FMJM882_M9 Pistol"/>
+		<to name="919FMJM1152_Handgun"/>
+		<to name="919JHPM1153_Handgun"/>
+		<to name="919FMJ108GRHP_Handgun"/>
+
+		<to name="IronSights_Pistol"/>
+	</Bind>
+
+	<Firearm name="usf_cag_M9_Pistol" inventoryBinding="SecondaryWeapon" category="pistol" unlockCost="0"
+				tooltip="@usf_firarms_m9_name"
+				description="@usf_firarms_m9_desc"
+				img="data/models/weapons/usf_m9_ui.dds"
+
+				animationSet="pistol"
+			>
+			<MobilityModifiers moveSpeedModifierPercent="-1.2" turnSpeedModifierPercent="0"/>
+
+			<RenderObject3D model="data/models/weapons/usf_m9.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/usf_m9.dds" skipGOSSAO="true"/>
+			<RenderObject3D model="data/models/humans/attachments/usf_holster.khm" attachSlot="prop_sidearm" skipGOSSAO="true" diffuseTex="data/models/humans/attachments/usf_holster_blk.dds"/>
+
+			<ModifiableParams
+				numPellets="1"
+				roundsPerMagazine="15"
+				closedBolt="1"
+				suppressArea="1"
+
+				cyclicReload="0"
+				reloadTime="1100"
+				reloadEmptyTime="1400"
+				changeInTime="500"
+				changeOutTime="700"
+				readyTime="90"
+				guardTime="50"
+
+				accuracyStart="125"
+				accuracyEnd="65"
+				accuracyStartDist="7"
+				accuracyEndDist="100"
+			/>
+
+			<Params
+				caliberInfoText="@firearm_caliber_9x19_name"
+				operationInfoText="@firearm_operation_semiauto_name"
+				ejectingShellEntity="BulletCasingSmall"
+				magazineEntity="pm63_mag"
+				ai_rangeMin="1.0"
+				ai_rangeOptimal="3.0"
+				ai_rangeMax="15.0"
+				ai_stopWhenShooting="false"
+			/>
+
+			<AttackTypes>
+				<AttackType name="75rangers_PistolBillDrill" rangeMeters="4"/>
+				<AttackType name="75rangers_PistolDoubleTap" rangeMeters="9" priority="0"/>
+				<AttackType name="75rangers_PistolAimedFire" rangeMeters="15" priority="0"/>
+				<AttackType name="75rangers_PistolAimedFireLong" rangeMeters="25"/>
+				<AttackType name="75rangers_PistolAimedFireLongXX" rangeMeters="9999"/>
+			</AttackTypes>
+
+			<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+				<Flare particles="FX_MUZZLE_FLASH_PISTOL_01" />
+				<Flare particles="FX_MUZZLE_FLASH_PISTOL_02" />
+				<Flare particles="FX_MUZZLE_FLASH_PISTOL_03" />
+				<Flare particles="FX_MUZZLE_FLASH_PISTOL_04" />
+			</MuzzleFlash>
+
+			<Sounds>
+				<!-- max 4 variants for each action -->
+				<Equip name="pistol_eqp"/>
+				<Unequip name="pistol_neqp"/>
+				<Reload name="pistol_reld"/>
+				<ReloadEmpty name="pistol_reldempt"/>
+				<Fire name="usf_m9_fire"/>
+				<ShellDrop name="pistol_shell_drop"/>
+				<Empty name="gen_empty"/>
+			</Sounds>
+		</Firearm>
+
+	<Bind eqp="CAG_M1911">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+
+		<to name="jsoc_m1911_jhp_ammo"/>
+		<to name="jsoc_m1911_hp_ammo"/>
+
+		<to name="IronSights_Pistol1911"/>
+	</Bind>
+
+
+	<Firearm name="CAG_M1911" inventoryBinding="SecondaryWeapon" category="pistol" unlockCost="0"
+			tooltip="@jsoc_m1911_name"
+			description="@jsoc_m1911_desc"
+			img="data/models/weapons/1911_ui.dds"
+
+			animationSet="pistol"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-2" turnSpeedModifierPercent="0"/>
+		<RenderObject3D model="data/models/weapons/jsoc_m1911.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/jsoc_m1911.dds" skipGOSSAO="true"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="8"
+			closedBolt="1"
+
+			cyclicReload="0"
+			reloadTime="1500"
+			reloadEmptyTime="1670"
+			changeInTime="675"
+			changeOutTime="900"
+			readyTime="120"
+			guardTime="100"
+
+
+			accuracyStart="90"
+			accuracyEnd="60"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_45acp_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingSmall"
+			magazineEntity="pm63_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="3.0"
+			ai_rangeMax="15.0"
+			ai_stopWhenShooting="false"
+		/>
+
+		<AttackTypes>
+			<AttackType name="Rangers_EmergencyFire45" rangeMeters="1.5"/>
+			<AttackType name="Rangers_DoubleTap45" rangeMeters="3.5" priority="0"/>
+			<AttackType name="Rangers_ControlledPair45" rangeMeters="7" priority="0"/>
+			<AttackType name="Rangers_PistolAimedFire45" rangeMeters="13"/>
+			<AttackType name="Rangers_PistolAimedFireLong45" rangeMeters="25"/>
+			<AttackType name="Rangers_PistolAimedFireLong45XX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_01" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_02" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_03" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_04" />
+		</MuzzleFlash>
+
+		<Sounds> <!-- max 4 variants for each action -->
+			<Equip name="pistol_eqp"/>
+			<Unequip name="pistol_neqp"/>
+			<Reload name="pistol_reld"/>
+			<ReloadEmpty name="pistol_reldempt"/>
+			<Fire name="jsoc_45_fire"/>
+			<ShellDrop name="pistol_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+
+	<Bind eqp="CAG_Glock_22">
+
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+		<to name="isa1"/>
+		<to name="isa2"/>
+		<to name="sts1"/>
+		<to name="pj1"/>
+
+
+
+		<!--
+		<to name="919FMJM882_G19X Pistol"/>
+		<to name="919FMJM1152_Handgun"/>
+		<to name="919JHPM1153_Handgun"/>
+		<to name="919FMJ108GRHP_Handgun"/>
+		-->
+
+		<to name="40JHP180GR_G2240 Pistol"/>
+		<to name="40FMJ180GR_G2240 Pistol"/>
+		<to name="40JHP165GR_G2240 Pistol"/>
+
+
+		<to name="IronSights_Pistol"/>
+	</Bind>
+
+<Firearm name="CAG_Glock_22" inventoryBinding="SecondaryWeapon" category="pistol" unlockCost="3"
+			tooltip="@jsoc_glock22_name"
+			description="@jsoc_glock22_desc"
+			img="data/models/weapons/g22_ui.dds"
+
+			animationSet="pistol"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-1.2" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+
+		<RenderObject3D model="data/models/weapons/usf_g17.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/usf_glock.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_x300.khm" attachSlot="LightMount_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_x300.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_glock.khm" attachSlot="Mag_Pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_glock.dds"/>
+
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="17"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1100"
+			reloadEmptyTime="1400"
+			changeInTime="333"
+			changeOutTime="555"
+			readyTime="90"
+			guardTime="50"
+
+			accuracyStart="125"
+			accuracyEnd="65"
+			accuracyStartDist="7"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_40sw_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingSmall"
+			magazineEntity="pm63_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="3.0"
+			ai_rangeMax="15.0"
+			ai_stopWhenShooting="false"
+		/>
+
+		<AttackTypes>
+			<AttackType name="75rangers_PistolBillDrill" rangeMeters="4"/>
+			<AttackType name="75rangers_PistolDoubleTap" rangeMeters="9" priority="0"/>
+			<AttackType name="75rangers_PistolAimedFire" rangeMeters="15" priority="0"/>
+			<AttackType name="75rangers_PistolAimedFireLong" rangeMeters="25"/>
+			<AttackType name="75rangers_PistolAimedFireLongXX" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_01" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_02" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_03" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="pistol_eqp"/>
+			<Unequip name="pistol_neqp"/>
+			<Reload name="pistol_reld"/>
+			<ReloadEmpty name="pistol_reldempt"/>
+			<Fire name="usf_glock_fire"/>
+			<ShellDrop name="pistol_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+<!-- CAG_STI_2011 -->
+
+	<Bind eqp="CAG_STI_2011">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+		<to name="isa1"/>
+		<to name="isa2"/>
+
+
+		<to name="40FMJ180GR_G2240 Pistol"/>
+
+		<to name="IronSights_Pistol"/>
+	</Bind>
+	<Firearm name="CAG_STI_2011" inventoryBinding="SecondaryWeapon" category="pistol" unlockCostBH="1"
+			tooltip="@jsoc_sti2011_name"
+			description="@jsoc_sti2011_desc"
+			img="data/models/weapons/jsoc_sti40_ui.dds"
+
+			animationSet="pistol"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+
+		<RenderObject3D model="data/models/weapons/jsoc_sti40.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/jsoc_sti40.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_x300.khm" attachSlot="LightMount_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_x300.dds"/>
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="17"
+			closedBolt="1"
+
+			cyclicReload="0"
+			reloadTime="1000"
+			reloadEmptyTime="1200"
+			changeInTime="550"
+			changeOutTime="790"
+			readyTime="80"
+			guardTime="50"
+
+			accuracyStart="75"
+			accuracyEnd="60"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_40sw_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingSmall"
+			magazineEntity="pm63_mag"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="3.0"
+			ai_rangeMax="15.0"
+			ai_stopWhenShooting="false"
+		/>
+
+		<AttackTypes>
+			<AttackType name="jsoc_40_doubleTap_pistol" rangeMeters="4"/>
+			<AttackType name="jsoc_40_tripleTap_pistol" rangeMeters="8.5" priority="0"/>
+			<AttackType name="jsoc_40_controlledPairs_pistol" rangeMeters="14" priority="0"/>
+			<AttackType name="jsoc_40_aimedFire_pistol" rangeMeters="25" priority="0"/>
+			<AttackType name="jsoc_40_aimedFireXX_pistol" rangeMeters="45"/>
+			<AttackType name="jsoc_40_aimedFireXXX_pistol" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_01" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_02" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_03" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_04" />
+		</MuzzleFlash>
+
+		<Sounds> <!-- max 4 variants for each action -->
+			<Equip name="pistol_eqp"/>
+			<Unequip name="pistol_neqp"/>
+			<Reload name="pistol_reld"/>
+			<ReloadEmpty name="pistol_reldempt"/>
+			<Fire name="g22_fire"/>
+			<ShellDrop name="pistol_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+
+<!--------------Glock 19 Pistol---------------->
+
+
+<Bind eqp="CAG_G19_Roland">
+
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+		<to name="isa1"/>
+		<to name="isa2"/>
+		<to name="sts1"/>
+		<to name="pj1"/>
+
+		<to name="919FMJM882_G19X Pistol"/>
+		<to name="919FMJM1152_Handgun"/>
+		<to name="919JHPM1153_Handgun"/>
+		<to name="919FMJ108GRHP_Handgun"/>
+
+		<to name="IronSights_PistolCustomizable"/>
+		<to name="JSOC_Pistol_DPP"/>
+		<to name="JSOC_Pistol_ACRO"/>
+	</Bind>
+
+	<Bind eqp="CAG_G19_Roland_Sup">
+
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+		<to name="isa1"/>
+		<to name="isa2"/>
+		<to name="sts1"/>
+		<to name="pj1"/>
+
+		<to name="919FMJM882_G19XSupSmall"/>
+		<to name="919FMJM1152_SupSmallHandgun"/>
+		<to name="919JHPM1153_SupSmallHandgun"/>
+		<to name="919FMJ108GRHP_SupSmallHandgun"/>
+
+		<to name="IronSights_PistolCustomizable"/>
+		<to name="JSOC_Pistol_DPP"/>
+		<to name="JSOC_Pistol_ACRO"/>
+
+	</Bind>
+
+
+<Firearm name="CAG_G19_Roland" inventoryBinding="SecondaryWeapon" category="pistol" unlockCost="5"
+			tooltip="@jsoc_g19roland_name"
+			description="@jsoc_g19roland_desc"
+			img="data/models/weapons/jsoc_g19_roland_ui.dds"
+
+			animationSet="pistol"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-0.8" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+
+		<RenderObject3D model="data/models/weapons/usf_g19.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/usf_glock.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_roland.khm" attachSlot="Mag_Pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_glock.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_x300.khm" attachSlot="LightMount_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_x300.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_muzzle_roland.khm" attachSlot="silencer_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_glock.dds"/>
+
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="15"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1100"
+			reloadEmptyTime="1400"
+			changeInTime="333"
+			changeOutTime="555"
+			readyTime="85"
+			guardTime="50"
+
+			accuracyStart="120"
+			accuracyEnd="51"
+			accuracyStartDist="7"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_9x19_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingSmall"
+			magazineEntity="pm63_mag"
+			suppressedSwitch="CAG_G19_Roland_Sup"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="3.0"
+			ai_rangeMax="15.0"
+			ai_stopWhenShooting="false"
+		/>
+
+		<AttackTypes>
+			<AttackType name="jsoc_9mm_doubleTap_pistol" rangeMeters="4"/>
+			<AttackType name="jsoc_9mm_fastFire_g17" rangeMeters="9" priority="0"/>
+			<AttackType name="jsoc_9mm_aimedFire_pistol" rangeMeters="15" priority="0"/>
+			<AttackType name="jsoc_9mm_aimedFireXX_pistol" rangeMeters="25"/>
+			<AttackType name="jsoc_9mm_aimedFireXXX_pistol" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_01" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_02" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_03" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="pistol_eqp"/>
+			<Unequip name="pistol_neqp"/>
+			<Reload name="pistol_reld"/>
+			<ReloadEmpty name="pistol_reldempt"/>
+			<Fire name="usf_glock_fire"/>
+			<ShellDrop name="pistol_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+
+	<Firearm name="CAG_G19_Roland_Sup" inventoryBinding="SecondaryWeaponMuzzle" category="pistol" unlockCost="1"
+			tooltip="@jsoc_g19roland_sup_name"
+			description="@jsoc_g19roland_sup_desc"
+			img="data/models/weapons/usf_g19sd_sup_ui.dds"
+
+			animationSet="pistol"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-0.8" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-1"/>
+
+		<RenderObject3D model="data/models/weapons/usf_g19.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/usf_glock.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_roland.khm" attachSlot="Mag_Pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_glock.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_x300.khm" attachSlot="LightMount_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_x300.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_mod9x.khm" attachSlot="silencer_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_aac.dds"/>
+
+
+			<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="15"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1200"
+			reloadEmptyTime="1500"
+			changeInTime="555"
+			changeOutTime="777"
+			readyTime="93"
+			guardTime="50"
+
+			accuracyStart="120"
+			accuracyEnd="51"
+			accuracyStartDist="7"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_9x19_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingSmall"
+			magazineEntity="pm63_mag"
+			suppressedSwitch="CAG_G19_Roland"
+			suppressedImg="data/models/weapons/attachments/basic_silencer_02_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="3.0"
+			ai_rangeMax="15.0"
+			ai_stopWhenShooting="false"
+		/>
+
+		<AttackTypes>
+			<AttackType name="jsoc_9mm_doubleTap_pistol" rangeMeters="6"/>
+			<AttackType name="jsoc_9mm_fastFire_g17" rangeMeters="11" priority="0"/>
+			<AttackType name="jsoc_9mm_aimedFire_pistol" rangeMeters="17" priority="0"/>
+			<AttackType name="jsoc_9mm_aimedFireXX_pistol" rangeMeters="29"/>
+			<AttackType name="jsoc_9mm_aimedFireXXX_pistol" rangeMeters="9999"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="pistol_eqp"/>
+			<Unequip name="pistol_neqp"/>
+			<Reload name="pistol_reld"/>
+			<ReloadEmpty name="pistol_reldempt"/>
+			<Fire name="usf_glocksup_fire"/>
+			<ShellDrop name="pistol_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<!--------------Glock 17 Tubular Assault Gun---------------->
+
+
+<Bind eqp="CAG_G17_VIP">
+
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+		<to name="isa1"/>
+		<to name="isa2"/>
+		<to name="sts1"/>
+		<to name="pj1"/>
+
+		<to name="919FMJM882_G19X Pistol"/>
+		<to name="919FMJM1152_Handgun"/>
+		<to name="919JHPM1153_Handgun"/>
+		<to name="919FMJ108GRHP_Handgun"/>
+
+		<to name="JSOC_Pistol_DPP_Free"/>
+		<to name="JSOC_Pistol_ACRO"/>
+		<to name="JSOC_Pistol_T1"/>
+	</Bind>
+
+	<Bind eqp="CAG_G17_VIP_Sup">
+
+	    <to name="SFOD-D"/>
+
+		<to name="919FMJM882_G19XSupSmall"/>
+		<to name="919FMJM1152_SupSmallHandgun"/>
+		<to name="919JHPM1153_SupSmallHandgun"/>
+		<to name="919FMJ108GRHP_SupSmallHandgun"/>
+
+		<to name="JSOC_Pistol_DPP_Free"/>
+		<to name="JSOC_Pistol_ACRO"/>
+		<to name="JSOC_Pistol_T1"/>
+
+	</Bind>
+
+
+<Firearm name="CAG_G17_VIP" inventoryBinding="SecondaryWeapon" category="pistol" unlockCostBH="1"
+			tooltip="@jsoc_g17_name"
+			description="@jsoc_g17_desc"
+			img="data/models/weapons/jsoc_g17_vip_ui.dds"
+
+			animationSet="pistol"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-1" turnSpeedModifierPercent="-0.6"/>
+		<ConcealmentModifier add="-2"/>
+
+		<RenderObject3D model="data/models/weapons/jsoc_g17_vip.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/usf_glock.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/weapons/parts/jsoc_glock_mount.khm" attachSlot="pistol_6second" diffuseTex="data/models/weapons/parts/jsoc_glock_mount.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/weapons/parts/jsoc_glock_magwell.khm" attachSlot="Mag_Pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/jsoc_glock_mount.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_glock.khm" attachSlot="Mag_Pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_glock.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_x300.khm" attachSlot="LightMount_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_x300.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/jsoc_glock_barrel.khm" attachSlot="silencer_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_glock.dds"/>
+
+
+		<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="19"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1000"
+			reloadEmptyTime="1200"
+			changeInTime="385"
+			changeOutTime="590"
+			readyTime="85"
+			guardTime="50"
+
+			accuracyStart="150"
+			accuracyEnd="51"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_9x19_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingSmall"
+			magazineEntity="pm63_mag"
+			suppressedSwitch="CAG_G17_VIP_Sup"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="3.0"
+			ai_rangeMax="15.0"
+			ai_stopWhenShooting="false"
+		/>
+
+		<AttackTypes>
+			<AttackType name="jsoc_g17_go_nuts" rangeMeters="4"/>
+			<AttackType name="jsoc_g17_fastFire" rangeMeters="7" priority="0"/>
+			<AttackType name="jsoc_g17_marksmanship" rangeMeters="12" priority="0"/>
+			<AttackType name="jsoc_g17_aimedFire" rangeMeters="27"/>
+			<AttackType name="jsoc_g17_winging_shots" rangeMeters="50"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_01" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_02" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_03" />
+			<Flare particles="FX_MUZZLE_FLASH_PISTOL_04" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="pistol_eqp"/>
+			<Unequip name="pistol_neqp"/>
+			<Reload name="pistol_reld"/>
+			<ReloadEmpty name="pistol_reldempt"/>
+			<Fire name="usf_glock_fire"/>
+			<ShellDrop name="pistol_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+
+	<Firearm name="CAG_G17_VIP_Sup" inventoryBinding="SecondaryWeaponMuzzle" category="pistol" unlockCost="1"
+			tooltip="@jsoc_g17_sup_name"
+			description="@jsoc_g17_sup_desc"
+			img="data/models/weapons/jsoc_g17_vip_ui.dds"
+
+			animationSet="pistol"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="-1.2" turnSpeedModifierPercent="-1"/>
+		<ConcealmentModifier add="-3"/>
+
+		<RenderObject3D model="data/models/weapons/jsoc_g17_vip.khm" attachSlot="prop_sidearm" diffuseTex="data/models/weapons/usf_glock.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/weapons/parts/jsoc_glock_mount.khm" attachSlot="pistol_6second" diffuseTex="data/models/weapons/parts/jsoc_glock_mount.dds" skipGOSSAO="true"/>
+		<RenderObject3D model="data/models/weapons/parts/jsoc_glock_magwell.khm" attachSlot="Mag_Pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/parts/jsoc_glock_mount.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/usf_mag_glock.khm" attachSlot="Mag_Pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_glock.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_light_x300.khm" attachSlot="LightMount_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_light_x300.dds"/>
+		<RenderObject3D model="data/models/weapons/parts/jsoc_glock_barrel.khm" attachSlot="silencer_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/usf_glock.dds"/>
+		<RenderObject3D model="data/models/weapons/attachments/usf_silencer_mod9x.khm" attachSlot="silencer_pistol" skipGOSSAO="true" diffuseTex="data/models/weapons/attachments/usf_silencer_aac.dds"/>
+
+
+			<ModifiableParams
+			numPellets="1"
+			roundsPerMagazine="19"
+			closedBolt="1"
+			suppressArea="1"
+
+			cyclicReload="0"
+			reloadTime="1200"
+			reloadEmptyTime="1500"
+			changeInTime="615"
+			changeOutTime="799"
+			readyTime="93"
+			guardTime="50"
+
+			accuracyStart="158"
+			accuracyEnd="51"
+			accuracyStartDist="0"
+			accuracyEndDist="100"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_9x19_name"
+			operationInfoText="@firearm_operation_semiauto_name"
+			ejectingShellEntity="BulletCasingSmall"
+			magazineEntity="pm63_mag"
+			suppressedSwitch="CAG_G17_VIP"
+			suppressedImg="data/models/weapons/attachments/basic_silencer_02_ui.dds"
+			ai_rangeMin="1.0"
+			ai_rangeOptimal="3.0"
+			ai_rangeMax="15.0"
+			ai_stopWhenShooting="false"
+		/>
+
+		<AttackTypes>
+			<AttackType name="jsoc_g17_go_nuts" rangeMeters="4.5"/>
+			<AttackType name="jsoc_g17_fastFire" rangeMeters="7.8" priority="0"/>
+			<AttackType name="jsoc_g17_marksmanship" rangeMeters="14" priority="0"/>
+			<AttackType name="jsoc_g17_aimedFire" rangeMeters="30"/>
+			<AttackType name="jsoc_g17_winging_shots" rangeMeters="55"/>
+		</AttackTypes>
+
+		<MuzzleFlash lightTemplate="ShotLightSmall" tracerTemplate="Tracer_Pistol">
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_05" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_06" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_07" />
+			<Flare particles="FX_MUZZLE_FLASH_RIFLE_08" />
+		</MuzzleFlash>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="pistol_eqp"/>
+			<Unequip name="pistol_neqp"/>
+			<Reload name="pistol_reld"/>
+			<ReloadEmpty name="pistol_reldempt"/>
+			<Fire name="usf_glocksup_fire"/>
+			<ShellDrop name="pistol_shell_drop"/>
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+</Equipment>

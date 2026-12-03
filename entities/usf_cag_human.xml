@@ -1,0 +1,402 @@
+<Entities>
+	<Entity name="CAG1" type="Human" editorAutoHeight="false" editorTags="ares">
+
+		<RenderObject3D model="data/models/humans/jsoc_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="115"/>
+		<Human type="GoodGuy"
+			unit="SFOD-D"
+			class="cag1">
+
+          		<FOV degrees="95" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="10000.0"/>
+			<Id name="Pointman1" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="cia_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<Equipment>
+				<Item name="CAG_M4_MRE"/>
+				<Item name="CAG_M1911"/>
+				<Item name="JSOC_Gunfighter_TAN"/>
+				<Item name="CAG_RAV_Pointman"/>
+				<Item name="notFriendly_9bang_usf"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crowbar"/>
+				<Item name="CAG_DCU_Jacket"/>
+			</Equipment>
+
+			<Doctrine name="Handguns_TransitionDrills"/>
+			<Doctrine name="Support_Melee"/>
+		</Human>
+	</Entity>
+
+	<Entity name="CAG2" type="Human" editorAutoHeight="false" editorTags="ares">
+
+		<RenderObject3D model="data/models/humans/jsoc_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_overlord.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_short.khm" diffuseTex="data/models/humans/attachments/usf_beard_ginger.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_hair_smu.khm" diffuseTex="data/models/humans/attachments/jsoc_hair_blonde.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_blk.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFOD-D"
+			class="cag2">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="10000.0"/>
+			<Id name="Assaulter1" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="cia_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<Equipment>
+				<Item name="CAG_M4_MRE"/>
+				<Item name="CAG_M1911"/>
+				<Item name="JSOC_Gunfighter_GRN"/>
+				<Item name="CAG_RAV_Assaulter"/>
+				<Item name="notFriendly_9bang_usf"/>
+				<Item name="JSOC_Mk21_Grenade"/>
+				<Item name="JSOC_Glowstick"/>
+				<Item name="Crowbar"/>
+				<Item name="CAG_DCU_Jacket"/>
+			</Equipment>
+
+			<Doctrine name="Handguns_TransitionDrills"/>
+			<Doctrine name="Support_Melee"/>
+		</Human>
+	</Entity>
+
+	<Entity name="CAG3" type="Human" editorAutoHeight="false" editorTags="ares">
+
+		<RenderObject3D model="data/models/humans/jsoc_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_chad.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_goatee.khm" diffuseTex="data/models/humans/attachments/usf_beard_black.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_oran.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFOD-D"
+			class="cag3">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="10000.0"/>
+			<Id name="Breacher1" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="cia_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<Equipment>
+				<Item name="CAG_M4_MRE"/>
+				<Item name="CAG_M1911"/>
+				<Item name="JSOC_Gunfighter_BLK"/>
+				<Item name="CAG_RAV_Breacher"/>
+				<Item name="notFriendly_9bang_usf"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crowbar"/>
+				<Item name="JSOC_Breacher_Shotgun"/>
+				<Item name="CAG_DCU_Jacket"/>
+			</Equipment>
+
+			<Doctrine name="Handguns_TransitionDrills"/>
+			<Doctrine name="Support_Melee"/>
+		</Human>
+	</Entity>
+
+<Entity name="CAG4" type="Human" editorAutoHeight="false" editorTags="ares">
+
+		<RenderObject3D model="data/models/humans/jsoc_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_levan.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_hair_smu.khm" diffuseTex="data/models/humans/attachments/jsoc_hair_brown.dds" attachSlot="Bip001 Head"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="115"/>
+		<Human type="GoodGuy"
+			unit="SFOD-D"
+			class="cag4">
+
+          		<FOV degrees="95" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="10000.0"/>
+			<Id name="Pointman2" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="cia_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<Equipment>
+				<Item name="CAG_M4_MRE"/>
+				<Item name="CAG_M1911"/>
+				<Item name="JSOC_Gunfighter_TAN"/>
+				<Item name="CAG_RAV_Pointman"/>
+				<Item name="notFriendly_9bang_usf"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crowbar"/>
+				<Item name="CAG_DCU_Jacket"/>
+			</Equipment>
+
+			<Doctrine name="Handguns_TransitionDrills"/>
+			<Doctrine name="Support_Melee"/>
+		</Human>
+	</Entity>
+
+	<Entity name="CAG5" type="Human" editorAutoHeight="false" editorTags="ares">
+
+		<RenderObject3D model="data/models/humans/jsoc_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_thor.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_stache.khm" diffuseTex="data/models/humans/attachments/usf_beard_ginger.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_blk.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFOD-D"
+			class="cag5">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="10000.0"/>
+			<Id name="Assaulter2" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="cia_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<Equipment>
+				<Item name="CAG_M4_MRE"/>
+				<Item name="CAG_M1911"/>
+				<Item name="JSOC_Gunfighter_GRN"/>
+				<Item name="CAG_RAV_Assaulter"/>
+				<Item name="notFriendly_9bang_usf"/>
+				<Item name="JSOC_Mk21_Grenade"/>
+				<Item name="JSOC_Glowstick"/>
+				<Item name="Crowbar"/>
+				<Item name="CAG_DCU_Jacket"/>
+			</Equipment>
+
+			<Doctrine name="Handguns_TransitionDrills"/>
+			<Doctrine name="Support_Melee"/>
+		</Human>
+	</Entity>
+
+	<Entity name="CAG6" type="Human" editorAutoHeight="false" editorTags="ares">
+
+		<RenderObject3D model="data/models/humans/jsoc_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_long.khm" diffuseTex="data/models/humans/attachments/usf_beard_brown.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_hair_smu.khm" diffuseTex="data/models/humans/attachments/jsoc_hair_brown.dds" attachSlot="Bip001 Head"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_oran.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFOD-D"
+			class="cag6">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="10000.0"/>
+			<Id name="Breacher2" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="cia_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<Equipment>
+				<Item name="CAG_M4_MRE"/>
+				<Item name="CAG_M1911"/>
+				<Item name="JSOC_Gunfighter_BLK"/>
+				<Item name="CAG_RAV_Breacher"/>
+				<Item name="notFriendly_9bang_usf"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crowbar"/>
+				<Item name="JSOC_Breacher_Shotgun"/>
+				<Item name="CAG_DCU_Jacket"/>
+			</Equipment>
+
+			<Doctrine name="Handguns_TransitionDrills"/>
+			<Doctrine name="Support_Melee"/>
+		</Human>
+	</Entity>
+
+	<Entity name="ISA1" type="Human" editorAutoHeight="false" editorTags="ares">
+
+		<RenderObject3D model="data/models/humans/jsoc_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_aram.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_long.khm" diffuseTex="data/models/humans/attachments/usf_beard_black.dds"/>
+
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFOD-D"
+			class="isa1">
+
+          		<Id name="Agent1" portrait="data/textures/portraits/ranger56.dds" gender="0" voicePack="allied_cpg"/>
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="999"/>
+			<Concealment default="0" canHide="true"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.28" max="9"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="20"/>
+			</Mobility>
+
+
+			<Equipment>
+				<Item name="JSOC_ISA_M4"/>
+				<eqp name="sfg_M9_Pistol"/>
+				<Item name="Lockpick"/>
+				<Item name="JSOC_Pakol"/>
+			</Equipment>
+
+			<Doctrine name="Handguns_TransitionDrills"/>
+			<Doctrine name="BasicLanguage" value="4.0"/>
+		</Human>
+	</Entity>
+
+	<Entity name="ISA2" type="Human" editorAutoHeight="false" editorTags="ares">
+
+		<RenderObject3D model="data/models/humans/jsoc_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_levan.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_short.khm" diffuseTex="data/models/humans/attachments/usf_beard_brown.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_blk.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFOD-D"
+			class="isa2">
+
+          		<Id name="Agent2" portrait="data/textures/portraits/ranger56.dds" gender="0" voicePack="allied_cpg"/>
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="999"/>
+			<Concealment default="0" canHide="true"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.28" max="9"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="20"/>
+			</Mobility>
+
+			<Equipment>
+				<Item name="JSOC_ISA_M4"/>
+				<eqp name="sfg_M9_Pistol"/>
+				<Item name="Lockpick"/>
+				<Item name="JSOC_Pakol"/>
+			</Equipment>
+
+			<Doctrine name="Handguns_TransitionDrills"/>
+			<Doctrine name="BasicLanguage" value="4.0"/>
+		</Human>
+	</Entity>
+
+	<Entity name="STS1" type="Human" editorAutoHeight="false" editorTags="ares">
+
+		<RenderObject3D model="data/models/humans/usf_jtacbody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_stache.khm" diffuseTex="data/models/humans/attachments/usf_beard_brown.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_oran.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="SFOD-D"
+			class="sts1">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="999"/>
+			<Id name="24thSTS_JTAC" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_cpg"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+
+			<Equipment>
+				<Item name="JSOC_ISA_M4"/>
+				<eqp name="sfg_M9_Pistol"/>
+				<Item name="JSOC_STS_MICH2001"/>
+				<Item name="STS_MBAV"/>
+				<Item name="Flashbang"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crowbar"/>
+				<Item name="STS_Crye_Sand"/>
+			</Equipment>
+
+			<Doctrine name="Handguns_TransitionDrills"/>
+		</Human>
+	</Entity>
+
+	<Entity name="PJ1" type="Human" editorAutoHeight="false" editorTags="ares">
+			<RenderObject3D model="data/models/humans/jsoc_cubebody.khm" diffuseTex=""/>
+			<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_freeman.dds"/>
+
+			<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+			<PhysicalParams health="100"/>
+			<Human type="GoodGuy"
+				unit="SFOD-D"
+				class="pj1">
+
+	          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+				<Brain suppressionRecovery="999"/>
+				<Id name="PJ1_Pararescue" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_cpg"/>
+				<Concealment default="0" canHide="false"/>
+				<Mobility>
+					<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+					<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+				</Mobility>
+
+
+				<Equipment>
+					<Item name="JSOC_ISA_M4"/>
+					<eqp name="sfg_M9_Pistol"/>
+					<Item name="JSOC_STS_MICH2001"/>
+					<Item name="STS_MBAV"/>
+					<Item name="Flashbang"/>
+					<Item name="Frag Grenade"/>
+					<Item name="STS_Crye_Sand"/>
+					<Item name="cag_medkit"/>
+				</Equipment>
+
+				<Doctrine name="Handguns_TransitionDrills"/>
+			</Human>
+	</Entity>
+
+
+</Entities>

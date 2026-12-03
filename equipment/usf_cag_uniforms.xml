@@ -1,0 +1,427 @@
+<Equipment>
+
+	<!--
+
+	"If Ares wasn't the most overinflated autistic wankfest on the internet you could just drop the unit into the game and play
+
+	But no why add a unit when you could jerk yourself off to how much individual crap you can add" - DPS
+
+	-->
+	<Bind eqp="CAG_CIV1">
+		<to name="cag1"/>
+	</Bind>
+
+	<Scope name="CAG_CIV1" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_civ_name"
+			description="@jsoc_camo_civ_desc"
+			img="data/models/humans/camo_select/usf_camo_civ_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_trooper_cutsleeve.khm" diffuseTex="data/models/humans/usf_civ1.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/ranger_marksman_wristmap.khm" diffuseTex="data/models/humans/attachments/jsoc_wristmap.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="CAG_CIV2">
+		<to name="cag2"/>
+	</Bind>
+
+	<Scope name="CAG_CIV2" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_civ_name"
+			description="@jsoc_camo_civ_desc"
+			img="data/models/humans/camo_select/usf_camo_civ_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_tshirt.khm" diffuseTex="data/models/humans/usf_civ2.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="CAG_CIV3">
+		<to name="cag3"/>
+	</Bind>
+
+	<Scope name="CAG_CIV3" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_civ_name"
+			description="@jsoc_camo_civ_desc"
+			img="data/models/humans/camo_select/usf_camo_civ_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_tshirt.khm" diffuseTex="data/models/humans/usf_civ3.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="CAG_CIV4">
+		<to name="cag4"/>
+	</Bind>
+
+	<Scope name="CAG_CIV4" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_civ_name"
+			description="@jsoc_camo_civ_desc"
+			img="data/models/humans/camo_select/usf_camo_civ_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_civ4.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="CAG_CIV5">
+		<to name="cag5"/>
+	</Bind>
+
+	<Scope name="CAG_CIV5" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_civ_name"
+			description="@jsoc_camo_civ_desc"
+			img="data/models/humans/camo_select/usf_camo_civ_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_civ5.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="CAG_CIV6">
+		<to name="cag6"/>
+	</Bind>
+
+	<Scope name="CAG_CIV6" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_civ_name"
+			description="@jsoc_camo_civ_desc"
+			img="data/models/humans/camo_select/usf_camo_civ_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_civ6.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="CAG_CIV7">
+		<to name="sts1"/>
+	</Bind>
+
+	<Scope name="CAG_CIV7" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_civ_name"
+			description="@jsoc_camo_civ_desc"
+			img="data/models/humans/camo_select/usf_camo_civ_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_tshirt.khm" diffuseTex="data/models/humans/usf_civ7.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="usf_cag_isa_civ1">
+
+	</Bind>
+	<Scope name="usf_cag_isa_civ1" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_civ_name"
+			description="@usf_unifrom_isa_civ_desc"
+			img="data/models/humans/camo_select/usf_camo_civ_ui.dds"
+		>
+			<ConcealmentModifier add="10"/>
+			<RenderObject3D model="data/models/humans/usf_longsleeve.khm" diffuseTex="data/models/humans/civilian_male_standard_03.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="usf_cag_isa_civ2">
+
+	</Bind>
+	<Scope name="usf_cag_isa_civ2" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_civ_name"
+			description="@usf_unifrom_isa_civ_desc"
+			img="data/models/humans/camo_select/usf_camo_civ_ui.dds"
+		>
+			<ConcealmentModifier add="10"/>
+			<RenderObject3D model="data/models/humans/usf_longsleeve.khm" diffuseTex="data/models/humans/civilian_male_standard_04.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="CAG_DCU_Jacket">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+		<to name="sts1"/>
+		<to name="pj1"/>
+	</Bind>
+	<Scope name="CAG_DCU_Jacket" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_dcu_name"
+			description="@jsoc_camo_dcu_desc"
+			img="data/models/humans/camo_select/usf_camo_dcu_field.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_cag_dcp_pcu.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_kneepads.khm" diffuseTex="data/models/humans/attachments/usf_kneepads.dds"/>
+		<Params/>
+	</Scope>
+
+
+
+	<Bind eqp="STS_Crye_Sand">
+
+		<to name="sts1"/>
+		<to name="pj1"/>
+
+	</Bind>
+	<Scope name="STS_Crye_Sand" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_g2_sand_name"
+			description="@jsoc_camo_g2_sand_desc"
+			img="data/models/humans/camo_select/usf_camo_g2_sand.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/jsoc_sts_sand_combat.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/ranger_marksman_wristmap.khm" diffuseTex="data/models/humans/attachments/jsoc_wristmap.dds"/>
+		<Params/>
+	</Scope>
+
+
+
+	<Bind eqp="CAG_Multicam_G1_1">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+	</Bind>
+
+
+	<Scope name="CAG_Multicam_G1_1" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_multiG1_name"
+			description="@jsoc_camo_multiG1_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/jsoc_crye_g1_combat.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/ranger_marksman_wristmap.khm" diffuseTex="data/models/humans/attachments/jsoc_wristmap.dds"/>
+
+	<Params/>
+	</Scope>
+
+
+
+
+	<Bind eqp="CAG_AOR1_Combat">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+	</Bind>
+	<Scope name="CAG_AOR1_Combat" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_dig2_name"
+			description="@jsoc_camo_dig2_desc"
+			img="data/models/humans/camo_select/usf_camo_aor1_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_cag_ac_aor1_combat.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/ranger_marksman_wristmap.khm" diffuseTex="data/models/humans/attachments/jsoc_wristmap.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="CAG_DG3A_Combat">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+	</Bind>
+	<Scope name="CAG_DG3A_Combat" inventoryBinding="Custom1" unlockCost="0"
+			tooltip="@jsoc_camo_dig3_name"
+			description="@jsoc_camo_dig3_desc"
+			img="data/models/humans/camo_select/usf_camo_aor2_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_cag_ac_dg3a_combat.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/ranger_marksman_wristmap.khm" diffuseTex="data/models/humans/attachments/jsoc_wristmap.dds"/>
+		<Params/>
+	</Scope>
+
+
+
+	<Bind eqp="CAG_Multicam_G2">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+		<to name="sts1"/>
+		<to name="pj1"/>
+	</Bind>
+
+
+	<Scope name="CAG_Multicam_G2" inventoryBinding="Custom1" unlockCost="1"
+			tooltip="@jsoc_camo_multiG2_name"
+			description="@jsoc_camo_multiG2_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_trooper_cutsleeve.khm" diffuseTex="data/models/humans/usf_cag_ac_mc_combat.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_garmin.khm" diffuseTex="data/models/humans/attachments/jsoc_garmin.dds"/>
+
+		<Params/>
+	</Scope>
+
+
+
+	<Bind eqp="STS_Mixed_G2">
+		<to name="sts1"/>
+		<to name="pj1"/>
+	</Bind>
+
+	<Scope name="STS_Mixed_G2" inventoryBinding="Custom1" unlockCost="1"
+			tooltip="@jsoc_camo_mixed_name"
+			description="@jsoc_camo_mixed_desc"
+			img="data/models/humans/camo_select/usf_camo_aor1mc_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_trooper_cutsleeve.khm" diffuseTex="data/models/humans/jsoc_sts_mixed_combat.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_garmin.khm" diffuseTex="data/models/humans/attachments/jsoc_garmin.dds"/>
+
+		<Params/>
+	</Scope>
+
+
+
+	<Bind eqp="CAG_Jacket_MC">
+
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+	</Bind>
+
+	<Scope name="CAG_Jacket_MC" inventoryBinding="Custom1" unlockCost="1"
+			tooltip="@Softshell_G3_MC_name"
+			description="@Softshell_G3_MC_desc"
+			img="data/models/humans/camo_select/usf_camo_brown_jacket_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_jacket.khm" diffuseTex="data/models/humans/jsoc_crye_g3_softshell.dds"/>
+		<Params/>
+	</Scope>
+
+
+
+	<Bind eqp="CAG_Multicam_Black">
+
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+		<to name="sts1"/>
+		<to name="pj1"/>
+
+	</Bind>
+
+	<Scope name="CAG_Multicam_Black" inventoryBinding="Custom1" unlockCostBH="1"
+			tooltip="@Crye_G3_MCB_name"
+			description="@Crye_G3_MCB_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_black_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_trooper_cutsleeve.khm" diffuseTex="data/models/humans/usf_g3_mcb_combat.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/ranger_marksman_wristmap.khm" diffuseTex="data/models/humans/attachments/jsoc_wristmap.dds"/>
+		<Params/>
+	</Scope>
+
+
+
+	<Bind eqp="STS_Multicam_Rugby">
+
+		<to name="sts1"/>
+		<to name="pj1"/>
+
+	</Bind>
+
+	<Scope name="STS_Multicam_Rugby" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@Rugby_G3_MC_name"
+			description="@Rugby_G3_MC_desc"
+			img="data/models/humans/camo_select/usf_camo_rugby_full.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_trooper_rugby.khm" diffuseTex="data/models/humans/jsoc_rugby_mc_sts.dds"/>
+		<RenderObject3D model="data/models/humans/usf_trooper_rugby_feet.khm" diffuseTex="data/models/humans/usf_trooper_rugby_feet.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/jsoc_garmin.khm" diffuseTex="data/models/humans/attachments/jsoc_garmin.dds"/>
+		<Params/>
+	</Scope>
+
+
+
+	<Bind eqp="CAG_Rugby_Shirt">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+	</Bind>
+
+	<Scope name="CAG_Rugby_Shirt" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@Rugby_G3_MC_name"
+			description="@Rugby_G3_MC_desc"
+			img="data/models/humans/camo_select/usf_camo_rugby_mc.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_trooper_rugby.khm" diffuseTex="data/models/humans/jsoc_khakis_g3.dds"/>
+		<RenderObject3D model="data/models/humans/usf_trooper_rugby_feet.khm" diffuseTex="data/models/humans/jsoc_rugby_feet.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/ranger_marksman_wristmap.khm" diffuseTex="data/models/humans/attachments/jsoc_wristmap.dds"/>
+		<Params/>
+	</Scope>
+
+	<Bind eqp="CAG_G4_Combat">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+		<to name="sts1"/>
+		<to name="pj1"/>
+	</Bind>
+
+	<Scope name="CAG_G4_Combat" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@G4_name"
+			description="@G4_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/usf_g4_mc_combat.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/ranger_marksman_wristmap.khm" diffuseTex="data/models/humans/attachments/jsoc_wristmap.dds"/>
+		<ModifiableParams/>
+		<Params>
+		</Params>
+	</Scope>
+
+	<Bind eqp="CAG_AOR2_Syria">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+		<to name="sts1"/>
+		<to name="pj1"/>
+	</Bind>
+
+	<Scope name="CAG_AOR2_Syria" inventoryBinding="Custom1" unlockCost="2"
+			tooltip="@usf_unifrom_G3_aor2_name"
+			description="@usf_cag_unifrom_G3_aor2_desc"
+			img="data/models/humans/camo_select/usf_camo_aor2_syria_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/jsoc_aor2_combat.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/ranger_marksman_wristmap.khm" diffuseTex="data/models/humans/attachments/jsoc_wristmap.dds"/>
+		<ModifiableParams/>
+		<Params>
+		</Params>
+	</Scope>
+
+	<Bind eqp="CAG_Beyond_Combat">
+		<to name="cag1"/>
+		<to name="cag2"/>
+		<to name="cag3"/>
+		<to name="cag4"/>
+		<to name="cag5"/>
+		<to name="cag6"/>
+		<to name="sts1"/>
+		<to name="pj1"/>
+	</Bind>
+
+	<Scope name="CAG_Beyond_Combat" inventoryBinding="Custom1" unlockCostBH="1"
+			tooltip="@NGCU_name"
+			description="@NGCU_desc"
+			img="data/models/humans/camo_select/usf_camo_multicam_combat_ui.dds"
+		>
+		<RenderObject3D model="data/models/humans/usf_shortsleeve.khm" diffuseTex="data/models/humans/jsoc_beyond_new.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/ranger_marksman_wristmap.khm" diffuseTex="data/models/humans/attachments/jsoc_wristmap.dds"/>
+		<ModifiableParams/>
+		<Params>
+		</Params>
+	</Scope>
+</Equipment>

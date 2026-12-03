@@ -1,0 +1,2382 @@
+<Equipment>
+
+We really need to remove most of the old IoV crap - Anthony
+
+	<!-- MK18 CQBR MOD1 -->
+
+	<Ammo name="556FMJM855_MK18CQBR"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+		<Params roundsPerSecond="6.7"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+
+			<Damage start="23" end="19" startDist="0" endDist="100"/>
+
+			<CriticalChancePercent start="30" end="15" startDist="0" endDist="25"/>
+
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855_MK18CQBRSup"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="6.7"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+
+			<Damage start="23" end="19" startDist="0" endDist="100"/>
+
+			<CriticalChancePercent start="30" end="15" startDist="0" endDist="25"/>
+			<CriticalChancePercent start="25" end="17" startDist="25" endDist="50"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+	<Ammo name="556FMJM855A1_MK18CQBR"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="6.7"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="35"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_MK18CQBRSup"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="6.7"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="35"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk318_MK18CQBR"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="6.7"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="35"/>
+			<ArmorPenetration start="60" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk318_MK18CQBRSup"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="6.7"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="35"/>
+			<ArmorPenetration start="60" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk262_MK18CQBR"
+			tooltip="@ammo_556FMJMk262_name"
+			description="@ammo_556FMJMk262_desc"
+			img="data/models/weapons/attachments/mk262_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="6.7"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="32" end="30" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="38" end="25" startDist="0" endDist="50"/>
+			<ArmorPenetration start="45" end="45" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk262_MK18Sup"
+			tooltip="@ammo_556FMJMk262_name"
+			description="@ammo_556FMJMk262_desc"
+			img="data/models/weapons/attachments/mk262_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="6.7"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="1">
+			<Damage start="32" end="30" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="38" end="25" startDist="0" endDist="50"/>
+			<ArmorPenetration start="45" end="45" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+	<Ammo name="Ares_M855A1_SCARL"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="10.92"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="35"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="Ares_M855A1_SCARL_Sup"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="10.92"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="35"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="Ares_Mk318_SCARL"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="10.92"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="35"/>
+			<ArmorPenetration start="60" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="Ares_Mk318_SCARL_Sup"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="10.92"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="35"/>
+			<ArmorPenetration start="60" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+
+	<!-- M4 URGI 11.5 -->
+
+	<Ammo name="556FMJM855_URGI115"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+		<Params roundsPerSecond="7"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+
+			<Damage start="25" end="21" startDist="0" endDist="100"/>
+
+			<CriticalChancePercent start="33" end="21" startDist="0" endDist="27"/>
+
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855_URGI115Sup"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7"
+				audibleSoundRadius="43.5"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+
+			<Damage start="25" end="21" startDist="0" endDist="100"/>
+
+			<CriticalChancePercent start="33" end="21" startDist="0" endDist="27"/>
+
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_URGI115"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="26" end="21" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="36" end="15" startDist="0" endDist="35"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_URGI115Sup"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7"
+				audibleSoundRadius="43.5"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="26" end="21" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="36" end="15" startDist="0" endDist="35"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk318_URGI115"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="38"/>
+			<ArmorPenetration start="60" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk318_URGI115Sup"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7"
+				audibleSoundRadius="43.5"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="38"/>
+			<ArmorPenetration start="60" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk262_URGI115"
+			tooltip="@ammo_556FMJMk262_name"
+			description="@ammo_556FMJMk262_desc"
+			img="data/models/weapons/attachments/mk262_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="7"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="0">
+			<Damage start="34" end="30" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="38" end="25" startDist="0" endDist="50"/>
+			<ArmorPenetration start="45" end="45" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk262_URGI115Sup"
+			tooltip="@ammo_556FMJMk262_name"
+			description="@ammo_556FMJMk262_desc"
+			img="data/models/weapons/attachments/mk262_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="7.9"
+				audibleSoundRadius="43.5"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="1">
+			<Damage start="34" end="30" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="38" end="25" startDist="0" endDist="50"/>
+			<ArmorPenetration start="45" end="45" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+
+	<!-- M4 GL.SSC -->
+	<Ammo name="556FMJM855_M4GLSSC"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7.8"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="27" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="33" end="15" startDist="0" endDist="40"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855_M4GLSSCSup"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="8.1"
+				audibleSoundRadius="42"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="27" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="33" end="15" startDist="0" endDist="40"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_M4GLSSC"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7.8"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="28" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="37" end="15" startDist="0" endDist="55"/>
+			<ArmorPenetration start="54" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_M4GLSSCSup"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="8.1"
+				audibleSoundRadius="42"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="28" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="37" end="15" startDist="0" endDist="55"/>
+			<ArmorPenetration start="54" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk318_M4GLSSC"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7.8"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="40"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk318_M4GLSSCSup"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="8.1"
+				audibleSoundRadius="40"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="40"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk262_M4GLSSC"
+			tooltip="@ammo_556FMJMk262_name"
+			description="@ammo_556FMJMk262_desc"
+			img="data/models/weapons/attachments/mk262_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="7.8"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="0">
+			<Damage start="28" end="23" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="40" end="20" startDist="0" endDist="42"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk262_M4GLSSCSup"
+			tooltip="@ammo_556FMJMk262_name"
+			description="@ammo_556FMJMk262_desc"
+			img="data/models/weapons/attachments/mk262_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="8.1"
+				audibleSoundRadius="40"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="1">
+			<Damage start="28" end="23" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="40" end="20" startDist="0" endDist="42"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+
+
+
+	<!-- M4A1 -->
+	<Ammo name="556FMJM855_M4A1"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7.2"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="28" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="45"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855_M4A1Sup"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7.2"
+				audibleSoundRadius="40"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="28" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="45"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_M4A1"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7.2"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="29" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="38" end="15" startDist="0" endDist="55"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_M4A1Sup"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7.2"
+				audibleSoundRadius="40"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="29" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="38" end="15" startDist="0" endDist="55"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk318_M4A1"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7.2"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="42"/>
+			<ArmorPenetration start="60" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk318_M4A1Sup"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7.2"
+				audibleSoundRadius="40"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="42"/>
+			<ArmorPenetration start="60" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk262_M4A1"
+			tooltip="@ammo_556FMJMk262_name"
+			description="@ammo_556FMJMk262_desc"
+			img="data/models/weapons/attachments/mk262_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="7.2"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="0">
+			<Damage start="36" end="30" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="40" end="27" startDist="0" endDist="60"/>
+			<ArmorPenetration start="45" end="45" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk262_M4A1Sup"
+			tooltip="@ammo_556FMJMk262_name"
+			description="@ammo_556FMJMk262_desc"
+			img="data/models/weapons/attachments/mk262_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="7.2"
+				audibleSoundRadius="40"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="1">
+			<Damage start="36" end="30" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="40" end="27" startDist="0" endDist="60"/>
+			<ArmorPenetration start="45" end="45" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+ <Ammo name="556APM995_M4A1"
+			tooltip="@ammo_556APM995_name"
+			description="@ammo_556APM995_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0"
+                                overpenetrates="1">
+
+			<Damage start="25" end="12" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="26" end="5" startDist="0" endDist="35"/>
+			<ArmorPenetration start="60" end="51" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	  <Ammo name="556APM995_M4A1Sup"
+			tooltip="@ammo_556APM995_name"
+			description="@ammo_556APM995_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="7"
+				audibleSoundRadius="43.5"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1"
+                                overpenetrates="1">
+			<Damage start="29" end="21" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="36" end="5" startDist="0" endDist="35"/>
+			<ArmorPenetration start="60" end="51" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+	<!-- HK416D10 -->
+
+	<Ammo name="556FMJM855_HK416D10"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="13.3"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="23" end="19" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="30" end="15" startDist="0" endDist="25"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_HK416D10"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="13.7"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="35"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk318_HK416D10"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="14.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="35"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk262_HK416D10"
+			tooltip="@ammo_556FMJMk262_name"
+			description="@ammo_556FMJMk262_desc"
+			img="data/models/weapons/attachments/mk262_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="7.2"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="0">
+			<Damage start="25" end="22" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="38" end="12" startDist="0" endDist="25"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+
+
+
+	<!-- IOV HK416 Suppressed -->
+
+	<Ammo name="556FMJM855_HK416D10Sup"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="13.3"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="23" end="19" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="30" end="15" startDist="0" endDist="25"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_HK416D10Sup"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="13.7"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="35"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk318_HK416D10Sup"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="14.5"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="35"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556TCS_Subsonic_HK416D10"
+			tooltip="@ammo_556Subsonic_name"
+			description="@ammo_556Subsonic_desc"
+			img="data/models/weapons/attachments/atomic556tcs_ammo_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="11.6"
+				audibleSoundRadius="9"
+				physicsImpactForce="2.3"
+				damageType="0"
+				silenced="1">
+			<Damage start="26" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="30" end="15" startDist="0" endDist="25"/>
+			<ArmorPenetration start="30" end="20" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJMk262_HK416D10Sup"
+		tooltip="@ammo_556FMJMk262_name"
+		description="@ammo_556FMJMk262_desc"
+		img="data/models/weapons/attachments/mk262_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="7.7"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="1">
+			<Damage start="25" end="22" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="38" end="12" startDist="0" endDist="25"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+<Ammo name="usf_SCAR_Mk318"
+		tooltip="@ammo_556FMJMk318_name"
+		description="@ammo_556FMJMk318_desc"
+		img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+		<Params roundsPerSecond="11"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="25" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="0" startDist="0" endDist="25"/>
+			<ArmorPenetration start="50" end="30" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="usf_SCAR_M855A1"
+		tooltip="@ammo_556FMJM855A1_name"
+		description="@ammo_556FMJM855A1_desc"
+		img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<Params roundsPerSecond="11"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="0">
+			<Damage start="25" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="10" end="6" startDist="0" endDist="50"/>
+			<ArmorPenetration start="65" end="51" startDist="0" endDist="50"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="usf_SCAR_Mk318Sup"
+		tooltip="@ammo_556FMJMk318_name"
+		description="@ammo_556FMJMk318_desc"
+		img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+		<Params roundsPerSecond="11"
+				audibleSoundRadius="40"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="25" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="0" startDist="0" endDist="25"/>
+			<ArmorPenetration start="50" end="30" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="usf_SCAR_M855A1Sup"
+		tooltip="@ammo_556FMJM855A1_name"
+		description="@ammo_556FMJM855A1_desc"
+		img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<Params roundsPerSecond="11"
+				audibleSoundRadius="40"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="1">
+			<Damage start="25" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="10" end="6" startDist="0" endDist="50"/>
+			<ArmorPenetration start="65" end="51" startDist="0" endDist="50"/>
+		</Params>
+	</Ammo>
+
+
+
+<!-- MK17 -->
+	<Ammo name="762FMJM80_Mk17STD"
+			tooltip="@ammo_762FMJM80_name"
+			description="@ammo_762FMJM80_desc"
+			img="data/models/weapons/attachments/m80_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="6.7"
+				audibleSoundRadius="100"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="40" end="30" startDist="0" endDist="35"/>
+			<CriticalChancePercent start="35" end="35" startDist="0" endDist="40"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJM80_Mk17STD_Sup"
+				tooltip="@ammo_762FMJM80_name"
+				description="@ammo_762FMJM80_desc"
+				img="data/models/weapons/attachments/m80_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="6.7"
+				audibleSoundRadius="48"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="40" end="30" startDist="0" endDist="35"/>
+			<CriticalChancePercent start="35" end="35" startDist="0" endDist="40"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJMk319_Mk17STD"
+			tooltip="@ammo_762FMJMk319_name"
+			description="@ammo_762FMJMk319_desc"
+			img="data/models/weapons/attachments/mk319_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="6.7"
+				audibleSoundRadius="100"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="45" end="40" startDist="0" endDist="40"/>
+			<CriticalChancePercent start="35" end="35" startDist="0" endDist="45"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJMk319_Mk17STD_Sup"
+			tooltip="@ammo_762FMJMk319_name"
+			description="@ammo_762FMJMk319_desc"
+			img="data/models/weapons/attachments/mk319_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="6.7"
+				audibleSoundRadius="50"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="45" end="40" startDist="0" endDist="40"/>
+			<CriticalChancePercent start="35" end="35" startDist="0" endDist="45"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJM80_Mk17CQC"
+				tooltip="@ammo_762FMJM80_name"
+				description="@ammo_762FMJM80_desc"
+				img="data/models/weapons/attachments/m80_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="6.3"
+				audibleSoundRadius="100"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="30" startDist="0" endDist="30"/>
+			<CriticalChancePercent start="32" end="32" startDist="0" endDist="30"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJM80_Mk17CQC_Sup"
+			tooltip="@ammo_762FMJM80_name"
+			description="@ammo_762FMJM80_desc"
+			img="data/models/weapons/attachments/m80_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="6.3"
+				audibleSoundRadius="50"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="35" end="30" startDist="0" endDist="30"/>
+			<CriticalChancePercent start="32" end="32" startDist="0" endDist="30"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+	<Ammo name="762FMJMk319_Mk17CQC"
+			tooltip="@ammo_762FMJMk319_name"
+			description="@ammo_762FMJMk319_desc"
+			img="data/models/weapons/attachments/mk319_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="6.3"
+				audibleSoundRadius="100"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="38" end="33" startDist="0" endDist="30"/>
+			<CriticalChancePercent start="38" end="35" startDist="0" endDist="30"/>
+			<ArmorPenetration start="60" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJMk319_Mk17CQC_Sup"
+			tooltip="@ammo_762FMJMk319_name"
+			description="@ammo_762FMJMk319_desc"
+			img="data/models/weapons/attachments/mk319_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="6.3"
+				audibleSoundRadius="50"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="1">
+				<Damage start="38" end="32" startDist="0" endDist="30"/>
+			<CriticalChancePercent start="38" end="35" startDist="0" endDist="30"/>
+			<ArmorPenetration start="60" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJM80A1_MK17STD"
+			tooltip="@ammo_762FMJM80A1_name"
+			description="@ammo_762FMJM80A1_desc"
+			img="data/models/weapons/attachments/m80a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="6.7"
+				audibleSoundRadius="100"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="42" end="34" startDist="0" endDist="50"/>
+			<CriticalChancePercent start="40" end="35" startDist="0" endDist="50"/>
+			<ArmorPenetration start="65" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJM80A1_MK17STD_Sup"
+			tooltip="@ammo_762FMJM80A1_name"
+			description="@ammo_762FMJM80A1_desc"
+			img="data/models/weapons/attachments/m80a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="6.7"
+				audibleSoundRadius="50"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="42" end="34" startDist="0" endDist="50"/>
+			<CriticalChancePercent start="40" end="35" startDist="0" endDist="50"/>
+			<ArmorPenetration start="70" end="65" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJM80A1_MK17QC"
+			tooltip="@ammo_762FMJM80A1_name"
+			description="@ammo_762FMJM80A1_desc"
+			img="data/models/weapons/attachments/m80a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="6.3"
+				audibleSoundRadius="100"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="37" end="33" startDist="0" endDist="40"/>
+			<CriticalChancePercent start="38" end="35" startDist="0" endDist="35"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJM80A1_MK17CQC_Sup"
+			tooltip="@ammo_762FMJM80A1_name"
+			description="@ammo_762FMJM80A1_desc"
+			img="data/models/weapons/attachments/m80a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="6.3"
+				audibleSoundRadius="50"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="37" end="33" startDist="0" endDist="40"/>
+			<CriticalChancePercent start="38" end="35" startDist="0" endDist="35"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+
+<!-- MK46MOD0 -->
+
+	<Ammo name="556FMJM855_MK46"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="16.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="18" end="15" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_MK46"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="16.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="30" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="10" startDist="0" endDist="100"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855_MK46Sup"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="16.5"
+			audibleSoundRadius="45"
+			physicsImpactForce="2.0"
+			damageType="0"
+			silenced="1">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="18" end="15" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_MK46Sup"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="16.5"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="30" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="10" startDist="0" endDist="100"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+<!-- MK46MOD1 -->
+
+	<Ammo name="556FMJM855_MK47"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="13.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="18" end="15" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_MK47"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="13.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="30" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="10" startDist="0" endDist="100"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855_MK47Sup"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="13.5"
+			audibleSoundRadius="45"
+			physicsImpactForce="2.0"
+			damageType="0"
+			silenced="1">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="18" end="15" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_MK47Sup"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="13.5"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="30" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="10" startDist="0" endDist="100"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+	<!-- LAMG -->
+
+	<Ammo name="556FMJM855_LAMG"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="10.2"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="18" end="15" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_LAMG"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="10.2"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="30" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="10" startDist="0" endDist="100"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855_LAMGSup"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="10.2"
+			audibleSoundRadius="45"
+			physicsImpactForce="2.0"
+			damageType="0"
+			silenced="1">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="18" end="15" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_LAMGSup"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="10.2"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="30" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="10" startDist="0" endDist="100"/>
+			<ArmorPenetration start="55" end="55" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<!-- M249 PIP -->
+	<Ammo name="556FMJM855_M249PIP"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="14"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="28" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="15" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855_M249PIP_Sup"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="14"
+				audibleSoundRadius="55"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="28" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="15" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_M249PIP"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="14"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="29" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="55"/>
+			<ArmorPenetration start="55" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_M249PIP_Sup"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+
+		<Params roundsPerSecond="14"
+				audibleSoundRadius="40"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="29" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="55"/>
+			<ArmorPenetration start="55" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+	<!-- IOV M249 Para -->
+	<Ammo name="556FMJM855_FNMinimi"
+			tooltip="@ammo_556FMJM855_name"
+			description="@ammo_556FMJM855_desc"
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="15.8"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="30" end="23" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="15" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+<!-- IOV MK48 MOD1 -->
+
+	<Ammo name="762FMJM80_MK48MOD1"
+			tooltip="@ammo_762FMJM80_name"
+			description="@ammo_762FMJM80_desc"
+			img="data/models/weapons/attachments/m80_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="11.66"
+				audibleSoundRadius="100"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="29" end="27" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="13" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJM80A1_MK48MOD1"
+			tooltip="@ammo_762FMJM80A1_name"
+			description="@ammo_762FMJM80A1_desc"
+			img="data/models/weapons/attachments/m80a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="11.66"
+				audibleSoundRadius="100"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="31" end="29" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="12" end="10" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJM80_MK48MOD1Sup"
+			tooltip="@ammo_762FMJM80_name"
+			description="@ammo_762FMJM80_desc"
+			img="data/models/weapons/attachments/m80_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="11.8"
+				audibleSoundRadius="45"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="29" end="27" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="13" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="762FMJM80A1_MK48MOD1Sup"
+			tooltip="@ammo_762FMJM80A1_name"
+			description="@ammo_762FMJM80A1_desc"
+			img="data/models/weapons/attachments/m80a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="12.5"
+				audibleSoundRadius="45"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="31" end="29" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="12" end="10" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+
+<!--MP7A1 Ammo-->
+<!---Briz note: Holy shit had to scroll all the way down here for a good spot. WTF look at all these copied IOV binds. A complete cluster fuck yeah thanks Brian-->
+
+
+	<Ammo name="usf_ammo_MP7_01"
+			tooltip="4.6x33mm FMJ"
+			description="Supply challenges has limited us to off-the-shelf German military ball ammo, for now. Cheap and simple but does the job."
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+
+		<!-- defines base ROF and sound of weapon -->
+		<Params roundsPerSecond="15.8"
+				audibleSoundRadius="80"
+				physicsImpactForce="1.0"
+				damageType="0"
+				silenced="0">
+
+			<!-- the damage value is linearly interpolated in the given range, between min/max damage -->
+			<Damage start="20" end="18" startDist="0" endDist="100"/>
+
+			<!-- base value, can be modified by AttackType/Abilities/Doctrine/etc. -->
+			<CriticalChancePercent start="28" end="15" startDist="0" endDist="25"/>
+
+			<!-- i.e. divides distance range in (end - start) discrete intervals for AP -->
+			<ArmorPenetration start="65" end="51" startDist="0" endDist="10"/>
+		</Params>
+	</Ammo>
+
+
+	<Ammo name="usf_ammo_MP7_01_Sup"
+			tooltip="4.6x33mm FMJ"
+			description="Supply challenges has limited us to off-the-shelf German military ball ammo, for now. Cheap and simple but does the job."
+			img="data/models/weapons/attachments/m855_ammo_ui.dds"
+		>
+
+		<!-- defines base ROF and sound of weapon -->
+		<Params roundsPerSecond="15.8"
+				audibleSoundRadius="35"
+				physicsImpactForce="1.0"
+				damageType="0"
+				silenced="1">
+
+			<!-- the damage value is linearly interpolated in the given range, between min/max damage -->
+			<Damage start="20" end="18" startDist="0" endDist="100"/>
+
+			<!-- base value, can be modified by AttackType/Abilities/Doctrine/etc. -->
+			<CriticalChancePercent start="28" end="15" startDist="0" endDist="25"/>
+
+			<!-- i.e. divides distance range in (end - start) discrete intervals for AP -->
+			<ArmorPenetration start="65" end="51" startDist="0" endDist="10"/>
+		</Params>
+	</Ammo>
+
+
+
+
+<!-- M240 -->
+
+	<Ammo name="usf_762FMJM80_M240"
+			tooltip="@ammo_762FMJM80_name"
+			description="@ammo_762FMJM80_desc"
+			img="data/models/weapons/attachments/m80_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="9.7"
+				audibleSoundRadius="100"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="29" end="27" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="15" end="13" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="usf_762FMJM80A1_M240"
+			tooltip="@ammo_762FMJM80A1_name"
+			description="@ammo_762FMJM80A1_desc"
+			img="data/models/weapons/attachments/m80a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="9.7"
+				audibleSoundRadius="100"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="31" end="29" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="12" end="10" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+<!-- IOV MCX Virtus -->
+	<Ammo name="556FMJM855A1_MCX"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="13.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="35"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+	<Ammo name="556FMJMk318_MCX"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="13.5"
+				audibleSoundRadius="100"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="35"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="556FMJM855A1_MCXSup"
+			tooltip="@ammo_556FMJM855A1_name"
+			description="@ammo_556FMJM855A1_desc"
+			img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="13.5"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="26" end="20" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="35" end="15" startDist="0" endDist="35"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+	<Ammo name="556FMJMk318_MCXSup"
+			tooltip="@ammo_556FMJMk318_name"
+			description="@ammo_556FMJMk318_desc"
+			img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="13.5"
+				audibleSoundRadius="45"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="35"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+	<Ammo name="556TCS_Subsonic_MCXSup"
+			tooltip="@ammo_556Subsonic_name"
+			description="@ammo_556Subsonic_desc"
+			img="data/models/weapons/attachments/atomic556tcs_ammo_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="12.5"
+				audibleSoundRadius="9"
+				physicsImpactForce="2.3"
+				damageType="0"
+				silenced="1">
+			<Damage start="26" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="30" end="15" startDist="0" endDist="25"/>
+			<ArmorPenetration start="30" end="20" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+<!-- IOV STI1911 -->
+	<Ammo name="iov40FMJ180GR_STI1911Pistol"
+			tooltip="@ammo_40FMJ180GR_name"
+			description="@ammo_40FMJ180GR_desc"
+			img="data/models/weapons/attachments/40fmj_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="7"
+				audibleSoundRadius="50"
+				physicsImpactForce="3.5"
+				damageType="0"
+				silenced="0">
+			<Damage start="27" end="26" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="45" end="45" startDist="0" endDist="100"/>
+			<ArmorPenetration start="30" end="30" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+<!-- IOV 300 BLK -->
+	<Ammo name="300BLKSUB_MCX"
+			tooltip="220GR OTM Subsonic"
+			description="@ammo_300BLK_desc"
+			img="data/models/weapons/attachments/300blksub_ammo_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="12.5"
+				audibleSoundRadius="4.5"
+				physicsImpactForce="2.5"
+				damageType="0"
+				silenced="1">
+			<Damage start="35" end="30" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="50" end="35" startDist="0" endDist="35"/>
+			<ArmorPenetration start="40" end="40" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="300BLKSUP_MCX"
+			tooltip="110GR TSX Supersonic"
+			description="@ammo_300BLKSP_desc"
+			img="data/models/weapons/attachments/300blksup_ammo_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="13.5"
+				audibleSoundRadius="25"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="30" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="15" startDist="0" endDist="45"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="300BLKSUB_RATTLER"
+			tooltip="@ammo_300BLKSUB_name"
+			description="@ammo_300BLKSUB_desc"
+			img="data/models/weapons/attachments/300blksub_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="12"
+				audibleSoundRadius="70"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="55" end="17" startDist="0" endDist="20"/>
+			<CriticalChancePercent start="25" end="0" startDist="0" endDist="12.5"/>
+			<ArmorPenetration start="10" end="10" startDist="0" endDist="60"/>
+		</Params>
+	</Ammo>
+
+	<!-- -->
+	<Ammo name="300BLKSUP_RATTLER"
+			tooltip="@ammo_300BLKSUP_name"
+			description="@ammo_300BLKSUP_desc"
+			img="data/models/weapons/attachments/300blksup_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="12"
+				audibleSoundRadius="70"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="35"/>
+			<ArmorPenetration start="20" end="10" startDist="0" endDist="60"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="300BLKSUB_RATTLERSup"
+			tooltip="@ammo_300BLKSUB_name"
+			description="@ammo_300BLKSUB_desc"
+			img="data/models/weapons/attachments/300blksub_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="12"
+				audibleSoundRadius="6.5"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="55" end="17" startDist="0" endDist="20"/>
+			<CriticalChancePercent start="25" end="0" startDist="0" endDist="12.5"/>
+			<ArmorPenetration start="10" end="10" startDist="0" endDist="60"/>
+		</Params>
+	</Ammo>
+
+	<!-- -->
+	<Ammo name="300BLKSUP_RATTLERSup"
+			tooltip="@ammo_300BLKSUP_name"
+			description="@ammo_300BLKSUP_desc"
+			img="data/models/weapons/attachments/300blksup_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="12"
+				audibleSoundRadius="25"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="35" end="25" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="35"/>
+			<ArmorPenetration start="20" end="10" startDist="0" endDist="60"/>
+		</Params>
+	</Ammo>
+
+
+<!-- IOV CAG1911 -->
+	<Ammo name="45FMJM1911_CAG Pistol"
+			tooltip="@ammo_45FMJM1911_name"
+			description="@ammo_45FMJM1911_desc"
+			img="data/models/weapons/attachments/m1911fmj_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="7"
+				audibleSoundRadius="50"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="34" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="55" end="55" startDist="0" endDist="100"/>
+			<ArmorPenetration start="20" end="10" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="usf_TZZ_sfg_M1911A1"
+			tooltip="@usf_ammo_TZZ_name"
+			description="@usf_ammo_TZZ_desc"
+			img="data/models/weapons/attachments/m1911fmj_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="5.2"
+				audibleSoundRadius="50"
+				physicsImpactForce="5.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="42" end="34" startDist="0" endDist="50"/>
+			<CriticalChancePercent start="45" end="28" startDist="5" endDist="18"/>
+			<ArmorPenetration start="20" end="20" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+<!-- IOV UMP45 -->
+	<Ammo name="45FMJ1911_UMP45"
+			tooltip="@ammo_45FMJM1911_name"
+			description="@ammo_45FMJM1911_desc"
+			img="data/models/weapons/attachments/m1911fmj_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="9.7"
+				audibleSoundRadius="50"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="37" end="34" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="55" end="55" startDist="0" endDist="100"/>
+			<ArmorPenetration start="30" end="20" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="45FMJ1911_UMP45Sup"
+			tooltip="@ammo_45FMJM1911_name"
+			description="@ammo_45FMJM1911Sup_desc"
+			img="data/models/weapons/attachments/m1911fmj_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="9.7"
+				audibleSoundRadius="4.5"
+				physicsImpactForce="4.5"
+				damageType="0"
+				silenced="1">
+			<Damage start="37" end="34" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="55" end="55" startDist="0" endDist="100"/>
+			<ArmorPenetration start="30" end="20" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="45JHP185GR_UMP45"
+			tooltip="@ammo_45JHP185GR_name"
+			description="@ammo_45JHP185GR_desc"
+			img="data/models/weapons/attachments/m1153_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="10"
+				audibleSoundRadius="50"
+				physicsImpactForce="5.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="42" end="34" startDist="0" endDist="50"/>
+			<CriticalChancePercent start="62" end="52" startDist="5" endDist="18"/>
+			<ArmorPenetration start="20" end="10" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="45JHP185GR_UMP45Sup"
+			tooltip="@ammo_45JHP185GR_name"
+			description="@ammo_45JHP185GRSup_desc"
+			img="data/models/weapons/attachments/m1153_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="10"
+				audibleSoundRadius="5.5"
+				physicsImpactForce="5.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="42" end="34" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="62" end="52" startDist="5" endDist="18"/>
+			<ArmorPenetration start="20" end="10" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="45JHP160GR_UMP45"
+			tooltip="@ammo_45JHP160GR_name"
+			description="@ammo_45JHP160GR_desc"
+			img="data/models/weapons/attachments/m1153_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="11.5"
+				audibleSoundRadius="50"
+				physicsImpactForce="5.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="45" end="30" startDist="8" endDist="50"/>
+			<CriticalChancePercent start="61" end="45" startDist="8" endDist="35"/>
+			<ArmorPenetration start="30" end="20" startDist="0" endDist="15"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="45JHP160GR_UMP45Sup"
+			tooltip="@ammo_45JHP160GR_name"
+			description="@ammo_45JHP160GRSup_desc"
+			img="data/models/weapons/attachments/m1153_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="11.5"
+				audibleSoundRadius="13"
+				physicsImpactForce="5.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="45" end="30" startDist="8" endDist="50"/>
+			<CriticalChancePercent start="61" end="45" startDist="8" endDist="35"/>
+			<ArmorPenetration start="30" end="20" startDist="0" endDist="15"/>
+		</Params>
+	</Ammo>
+
+
+<!-- IOV 6.5x25CBJ -->
+	<Ammo name="65x25_ST_CBJ"
+			tooltip="@ammo_65x25CBJST_name"
+			description="@ammo_65x25CBJST_desc"
+			img="data/models/weapons/attachments/65cbjst_ammo_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="11.7"
+				audibleSoundRadius="50"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="20" end="15" startDist="0" endDist="50"/>
+			<CriticalChancePercent start="20" end="15" startDist="0" endDist="65"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="60"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="65x25_ST_CBJ_SUP"
+			tooltip="@ammo_65x25CBJST_name"
+			description="@ammo_65x25CBJST_desc"
+			img="data/models/weapons/attachments/65cbjst_ammo_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="11.7"
+				audibleSoundRadius="10"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="20" end="15" startDist="0" endDist="50"/>
+			<CriticalChancePercent start="20" end="15" startDist="0" endDist="65"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="60"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="65x25_SB_CBJ_SUP"
+			tooltip="@ammo_65x25CBJSB_name"
+			description="@ammo_65x25CBJSB_desc"
+			img="data/models/weapons/attachments/65cbjsb_ammo_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="11.7"
+				audibleSoundRadius="3.5"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="17" end="13" startDist="0" endDist="50"/>
+			<CriticalChancePercent start="15" end="10" startDist="0" endDist="65"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="60"/>
+		</Params>
+	</Ammo>
+	<!-- SIG 6.8 Hybrid XM5 -->
+	<Ammo name="I68XM1168Ball_MCXSpear"
+			tooltip="@ammo_68XM1168Ball_Iname"
+			description="@ammo_68XM1168Ball_Idesc"
+			img="data/models/weapons/attachments/68sigball_ammoI_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="14.2"
+				audibleSoundRadius="120"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="39" end="33" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="29" end="25" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="I68XM1169Match_MCXSpear"
+			tooltip="@ammo_68XM1169Match_Iname"
+			description="@ammo_68XM1169Match_Idesc"
+			img="data/models/weapons/attachments/68sigmatch_ammoI_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="14.2"
+				audibleSoundRadius="120"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="50" end="45" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="33" end="50" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="I68XM1170AP_MCXSpear"
+			tooltip="@ammo_68XM1170AP_Iname"
+			description="@ammo_68XM1170AP_Idesc"
+			img="data/models/weapons/attachments/68sigap_ammoI_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="14.2"
+				audibleSoundRadius="120"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="33" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="50"/>
+			<ArmorPenetration start="70" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="I68XM1168Ball_MCXSpearSup"
+			tooltip="@ammo_68XM1168Ball_Iname"
+			description="@ammo_68XM1168Ball_Idesc"
+			img="data/models/weapons/attachments/68sigball_ammoI_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="14.2"
+				audibleSoundRadius="60"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="39" end="33" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="29" end="25" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="I68XM1169Match_MCXSpearSup"
+			tooltip="@ammo_68XM1169Match_Iname"
+			description="@ammo_68XM1169Match_Idesc"
+			img="data/models/weapons/attachments/68sigmatch_ammoI_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="14.2"
+				audibleSoundRadius="60"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="50" end="45" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="33" end="50" startDist="0" endDist="100"/>
+			<ArmorPenetration start="50" end="50" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="I68XM1170AP_MCXSpearSup"
+			tooltip="@ammo_68XM1170AP_Iname"
+			description="@ammo_68XM1170AP_Idesc"
+			img="data/models/weapons/attachments/68sigap_ammoI_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="14.2"
+				audibleSoundRadius="60"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="33" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="50"/>
+			<ArmorPenetration start="70" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+
+	<!-- SIG 6.8 Hybrid -->
+	<Ammo name="68FMJSIG_LMG68"
+			tooltip="@ammo_68FMJSIG_name"
+			description="@ammo_68FMJSIG_desc"
+			img="data/models/weapons/attachments/68fmjsig_ammo_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="11.67"
+				audibleSoundRadius="120"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="32" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="27" end="20" startDist="0" endDist="100"/>
+			<ArmorPenetration start="70" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="68FMJSIG_LMG68Sup"
+			tooltip="@ammo_68FMJSIG_name"
+			description="@ammo_68FMJSIG_desc"
+			img="data/models/weapons/attachments/68fmjsig_ammo_ui.tga"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="11.67"
+				audibleSoundRadius="60"
+				physicsImpactForce="7.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="35" end="32" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="25" end="20" startDist="0" endDist="100"/>
+			<ArmorPenetration start="70" end="60" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+<!-- CSR20 6.5CM -->
+	<Ammo name="65CM_FNCSR20"
+			tooltip="@ammo_65Creedmoor_name"
+			description="@ammo_65Creedmoor_desc"
+			img="data/models/weapons/attachments/m118lr_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="5"
+				audibleSoundRadius="120"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="50" end="50" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="30" end="50" startDist="0" endDist="10"/>
+			<ArmorPenetration start="65" end="51" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="65CM_FNCSR20Sup"
+			tooltip="@ammo_65Creedmoor_name"
+			description="@ammo_65Creedmoor_desc"
+			img="data/models/weapons/attachments/m118lr_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="5"
+				audibleSoundRadius="45"
+				physicsImpactForce="4.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="50" end="50" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="30" end="50" startDist="0" endDist="10"/>
+			<ArmorPenetration start="65" end="51" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<!--.300 Win Mag-->
+
+	<Ammo name="300_win mag usf"
+	tooltip="@ammo_usf_300_wm_name"
+	description="@ammo_usf_300_wm_desc"
+	img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="0.8"
+				audibleSoundRadius="110"
+				physicsImpactForce="5.0"
+				damageType="0"
+				silenced="0"
+				overpenetrates="1">
+
+			<Damage start="50" end="45" startDist="0" endDist="450"/>
+			<CriticalChancePercent start="35" end="55" startDist="12" endDist="120"/>
+			<ArmorPenetration start="100" end="80" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<!--.338 LAPUA MAGNUM-->
+
+	<Ammo name="338_LAPUA_OTM usf"
+		tooltip="@ammo_usf_338_otm_name"
+		description="@ammo_usf_338_otm_desc"
+		img="data/models/weapons/attachments/usf_lapua338_gb528_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="0.8"
+				audibleSoundRadius="150"
+				physicsImpactForce="5.0"
+				damageType="0"
+				silenced="0">
+
+			<Damage start="55" end="35" startDist="0" endDist="500"/>
+			<CriticalChancePercent start="35" end="50" startDist="12" endDist="75"/>
+			<ArmorPenetration start="65" end="51" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="338_LAPUA_AP usf"
+	tooltip="@ammo_usf_338_ap_name"
+	description="@ammo_usf_338_ap_desc"
+	img="data/models/weapons/attachments/usf_lapua338_ap529_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="0.8"
+				audibleSoundRadius="150"
+				physicsImpactForce="5.0"
+				damageType="0"
+				silenced="0"
+				overpenetrates="0">
+
+			<Damage start="55" end="35" startDist="0" endDist="500"/>
+			<CriticalChancePercent start="35" end="55" startDist="12" endDist="120"/>
+			<ArmorPenetration start="100" end="80" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="338_LAPUA_API usf"
+	tooltip="@ammo_usf_338_api_name"
+	description="@ammo_usf_338_api_desc"
+	img="data/models/weapons/attachments/usf_lapua338_api526_ammo_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params	roundsPerSecond="0.8"
+				audibleSoundRadius="150"
+				physicsImpactForce="5.0"
+				damageType="1"
+				silenced="0"
+				overpenetrates="1">
+
+			<Damage start="75" end="55" startDist="0" endDist="500"/>
+			<CriticalChancePercent start="40" end="35" startDist="15" endDist="120"/>
+			<ArmorPenetration start="90" end="61" startDist="0" endDist="100"/>
+		</Params>
+
+	</Ammo>
+
+<!-- IOV M82A1 -->
+	<Ammo name="50BMG_MK1022_M82A1" unlockCost="0"
+			tooltip="@ammo_50MK1022_name"
+			description="@ammo_50MK1022_desc"
+			img="data/models/weapons/attachments/m80_ammo_ui.dds"
+	>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="1.5"
+				audibleSoundRadius="300"
+				physicsImpactForce="20.0"
+				damageType="0"
+				silenced="0">
+			<Damage start="99" end="99" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="90" end="90" startDist="15" endDist="40"/>
+			<ArmorPenetration start="7" end="7" startDist="0" endDist="100"/>
+		</Params>
+	</Ammo>
+
+	<Ammo name="50BMG_MK211_M82A1" unlockCost="10"
+			tooltip="@ammo_50MK211_name"
+			description="@ammo_50MK211_desc"
+			img="data/models/weapons/attachments/m80a1_ammo_ui.dds"
+	>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="1.5"
+				audibleSoundRadius="300"
+				physicsImpactForce="20.0"
+				damageType="2"
+				silenced="0">
+			<Damage start="100" end="100" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="90" end="90" startDist="15" endDist="40"/>
+			<ArmorPenetration start="10" end="10" startDist="20" endDist="60"/>
+		</Params>
+	</Ammo>
+
+
+<!-- M24 SWS	-->
+
+
+		<Ammo name="762_FMJ_M118_M24 usf"
+			tooltip="@ammo_usf_762_FMJ_M118_M24_name"
+			description="@ammo_usf_762_FMJ_M118_M24_desc"
+			img="data/models/weapons/attachments/m118lr_ammo_ui.dds"
+		>
+
+		<Params	roundsPerSecond="0.6"
+				audibleSoundRadius="100"
+				physicsImpactForce="5.0"
+				damageType="1"
+				silenced="0">
+			<Damage start="50" end="50" startDist="0" endDist="100"/>
+			<CriticalChancePercent start="50" end="75" startDist="0" endDist="15"/>
+			<ArmorPenetration start="50" end="50" startDist="10" endDist="100"/>
+		</Params>
+	</Ammo>
+
+<!-- M590 -->
+
+	<Ammo name="usf_ammo_m590_01"
+			tooltip="@ammo_12GA00BUCK_name"
+			description="@ammo_12GA00BUCK_desc"
+			img="data/models/weapons/attachments/m162_buckshot_ammo_ui.dds"
+		>
+
+		<!-- defines base ROF and sound of weapon -->
+		<Params roundsPerSecond="1.7"
+				audibleSoundRadius="50"
+				physicsImpactForce="3.0"
+				damageType="0"
+				silenced="0">
+
+			<!-- the damage value is linearly interpolated in the given range, between min/max damage -->
+			<Damage start="10" end="3" startDist="0" endDist="50"/>
+
+			<!-- base value, can be modified by AttackType/Abilities/Doctrine/etc. -->
+			<CriticalChancePercent start="12" end="5" startDist="0" endDist="25"/>
+
+			<!-- i.e. divides distance range in (end - start) discrete intervals for AP -->
+			<ArmorPenetration start="40" end="20" startDist="0" endDist="20"/>
+		</Params>
+	</Ammo>
+</Equipment>

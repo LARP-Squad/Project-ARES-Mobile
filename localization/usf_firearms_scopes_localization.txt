@@ -1,0 +1,27 @@
+Descriptions for scopes:
+
+@scope_rmr_pistol_desc=Trijicon Type 2 RMR\n\nRecently selected by USSOCOM for the HRS contract, The RMR type 2 demontrates bomb-proof reliabilty, as shown by Sage Dynamics with his drop-testing.
+@scope_acog_rmr_desc=TA31 ECOS (SU-237 PVS)\n\nThe TA31 ACOG has a proven track record like no other optic. The TA31 ECOS comes with a piggy-backed RMR for close encounters.
+@scope_aimpoint_t1_desc=Aimpoint T1\n\nOne of the toughest optics in the world, it has undergone numerous torture tests, having survived being dropped from a helo, run over by a jeep, and shot at with a shotgun all in one go.
+@scope_aimpoint_t2_desc=Aimpoint T2\n\nThe best micro red dot money can buy, the T2 boasts better glass and night vision settings over its less-costly brother the T1.
+@scope_aimpoint_t1_mag_desc=Aimpoint T1 + G33 3X Magnifier\n\nPair your red dot with a 3X magnifier, to provide better PID out to longer ranges.
+@scope_aimpoint_t2_mag_desc=Aimpoint T2 + G45 5X Magnifier\n\nBuilt to provide faster shooting and a more head-up shooting posture, the FAST mount for the T2 and G45 is what all the cool kids are running these days on Instagram.
+@scope_eotech_553_desc=EOTech 553 (SU-231/PEQ)\n\nThough larger and heavier than it's siblings, the 553 still holds its own, but don't mount it on a MK 17, cause the recoil will kill it.
+@scope_eotech_553_mag_desc=EOTech 553 + G33 Magnifier\n\nWith its 1 MOA center dot, the EOTech's reticle goes well with a magnifier, and can engage target at medium distance.
+@scope_eotech_exps3_desc=EOTech EXPS3-0 (SU231A/PEQ)\n\nWith the 65 MOA "Doughnut of Death," this optic excels in CQB and under NODs, however with worse battery life than Aimpoint red dots.
+@scope_eotech_exps3_mag_desc=EOTech EXPS3-0 + G33 Magnifier\n\nWhen paired with a magnifier, this setup is extremely versatile and lethal, and can engage targets out to 500 yards in the right hands.
+@scope_elcan_specter_4_desc=Elcan Specter DR 1/4X Gen 3 (SU230/PVS-C)\n\nA chonky boii optic that is built like a tank, the Specter DR can go from 1X to 4X with just a flip of a lever, and has also seen its fair share of combat.
+@scope_elcan_specter_4_old_name=Specter DR 1/4X Gen 2
+@scope_elcan_specter_4_old_desc=Elcan Specter DR 1/4X Gen 2 (SU230/PVS)\n\nThe older version of the Elcan Specter DR that is known and loved, however has gradually been replaced by the newer Gen 3 models.
+@scope_elcan_specter_6_desc=Elcan Specter DR 1.5/6X (SU230B/PVS)\n\nWith higher magnification and a 7.62-specific BDC reticle, this optic is at home on both MK17's and MK48's.
+@scope_vortex_desc=Vortex Razor HD-E Gen II  1-6X\n\nAdopted by USSOCOM to provide enhanced lethality of its operators, the Razor is built like a tank. Though heavy at 25 ounces, it will not fail when your life dependes on it. With a RMR on a ring mount, you are now ready for anything.
+@scope_nf_atacr_desc=Nightforce ATACR 1-8X F1(S-VPS FFP)\n\nAwarded as SOCOM’s Squad Variable Power Scope, first focal plane option, Nightforce Optics has always been one of the top names in the optics industry.
+@scope_nf_nxs10_desc=Nightforce NXS 2.5-10X \n\nOriginally issued to be used on the MK12 family of weapons and navy recce guns, the Nightforce NXS 2.5-10x24 is regarded as the holy grail of clone optics, packing performance well beyond its size.
+@scope_leupold_mk4_desc=Leupold Mark 4 LR/T 3.5-10X\n\nOriginally issued with the M110 SASS, this optic has found it way onto different weapon systems, like the MK14 EBR and MK17 rifle.
+@scope_leupold_mk6_desc=Leupold Mark 6 ECOS-O/DAGR (SU-279A/PVS)\n\nPair the Leupold MK6 3-18x with an Aimpoint Micro for a do-all setup. Poached from the M110, this thing is heavy but extremely versatile.
+@scope_sb_pm_desc=Schmidt & Bender PSR 5-25X\n\nOne of the best long range optics in the world, with a hefty price tag only Uncle Sam can afford.
+@scope_atacr_735_desc=Night Force ATACR 7-35X rifle scope with a Wilcox RAPTAR, a powerful fire control system with ballistics solutions including laser range finder capability.
+@usf_scope_tango6_name=Tango6 1-6x
+@usf_scope_tango6_desc=Adopted as the new dedicated optic for squad designated marksmen by the US Army, with all the bells and whistles of a rugged, weather-proof optic built for precision shots and fast holdovers from even moderately trained riflemen.Also comes equipped with an locking illumination turret and illumination settings that work with both clip-­on devices and night vision goggles, making it ideal for night fighting.
+@usf_scope_vortex_10_name=Vortex Razor 1-10x
+@usf_scope_vortex_10_desc=Maintaining the rugged lethality of the Razor, the 1-10X Razor HD Gen III offers greater precision with increased magnification, with enough adjustment in illumination and reticle design to allow for close-quarters use.

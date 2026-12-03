@@ -1,0 +1,121 @@
+<GUIItems>
+
+#GUI Done by JDT
+
+<EventActionBatch name="GAME_GUI_LOADTIME_ACTIONS">
+    <Action type="Show" target="usf_deploy_button_doctrine_trick"/>
+</EventActionBatch>
+
+<EventActionBatch name="GAME_GUI_DEPLOY_SHOW_IN_MENU"> <!-- JDT: Here is enough -->
+    <Action type="Hide" target="#deploy_button_doctrine"/> <!-- JDT: Getting rid of uncontrollable default button -->
+</EventActionBatch>
+
+<!-- Anthony: Callouts for the campaign -->
+<EventActionBatch name="GAME_GUI_DEPLOY_SHOW_IN_CAMPAIGN_SELECTION">
+    <Action type="Hide" target="#deploy_button_doctrine"/>
+</EventActionBatch>
+
+<EventActionBatch name="GAME_GUI_DEPLOY_SHOW_IN_CAMPAIGN_MAP">
+    <Action type="Hide" target="#deploy_button_doctrine"/>
+</EventActionBatch>
+
+<Item name="usf_deploy_button_doctrine_trick" origin="0 -120" hidden="true" align="r" sizeX="396"> <!-- Main Item -->
+    <OnOpen>
+        <Action type="AddMeToParent" target="#unit_header"/>
+        <Action type="Show" target="deploy_button_doctrine_twin"/>
+    </OnOpen>
+
+    <Item name="usf_sfg_ctac_doctrine_button_wrap" align="r"> <!-- US Special Forces CTAC default button wrapper -->
+        <Item name="usf_sfg_doctrine_button_wrap" align="r"> <!-- US Special Forces default button wrapper -->
+            <Item name="usf_reg_doctrine_button_wrap" align="r"> <!-- US Army Rangers default button wrapper -->
+                  <Item name="deploy_button_doctrine_twin" origin="0 -9" align="r" sizeX="406" sizeY="69" hidden="false"> <!-- Default twin -->
+                    <StaticImage>
+                      <RenderObject2D texture="data/textures/gui/square.tga" color="211e1dcc" sizeX="380" sizeY="64" scale="1.07"/>
+                    </StaticImage>
+
+                    <Button origin="8 0" align="l">
+                      <RenderObject2D texture="data/textures/gui/button_hover_01.tga" flipX="false" color="080808cc" scaleX="0.749" scaleY="0.749"/>
+                      <ButtonText origin="8 0" text="@menu_m_doctrine" align="l" font="header_4" textColor="f97b03"/>
+                      <OnHover>
+                        <RenderObject2D texture="data/textures/gui/button_hover_01.tga" flipX="false" color="f97b03" scaleX="0.749" scaleY="0.749"/>
+                        <ButtonText origin="8 0" text="@menu_m_doctrine" align="l" font="header_4" textColor="211e1d"/>
+                      </OnHover>
+                      <OnClick>
+                        <Action type="TriggerEvent" target="GUI_GAME_DEPLOY_ON_DOCTRINE_TOGGLE"/>
+                      </OnClick>
+                    </Button>
+
+                    <StaticImage origin="-28 0" align="r">
+                      <RenderObject2D texture="data/textures/gui/squads/squad_doctrine_point.dds" sizeX="40" sizeY="40" scale="1.07" color="f97b03"/>
+                    </StaticImage>
+
+                    <StaticImage name="#ClassBackgroundLeftBar" origin="-16 0" align="l">
+                      <RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="64" scale="1.07" color="f97b0380"/>
+                    </StaticImage>
+                  </Item> <!-- End (Default twin) -->
+            </Item> <!-- End (US Army Rangers default button wrapper) -->
+        </Item> <!-- End (US Special Forces default button wrapper) -->
+    </Item> <!-- End (US Special Forces CTAC default button wrapper) -->
+
+    <!-- US Army Rangers button replacer -->
+    <Item name="usf_reg_doctrine_button"  origin="0 -9" align="r" sizeX="406" sizeY="69" hidden="true">
+      <StaticImage>
+				<RenderObject2D texture="data/textures/gui/square.tga" color="211e1dcc" sizeX="380" sizeY="64" scale="1.07"/>
+			</StaticImage>
+
+			<StaticImage origin="8 0" align="l" tooltip="@usf_wip_doctrine_textbox_3">
+				<RenderObject2D texture="data/textures/gui/button_hover_01.tga" flipX="false" color="080808cc" scaleX="0.749" scaleY="0.749"/>
+				<StaticText origin="8 0" text="@menu_m_doctrine" align="l" font="header_4" textColor="3D3D3D"/>
+			</StaticImage>
+
+			<StaticImage origin="-28 0" align="r">
+				<RenderObject2D texture="data/textures/gui/squads/squad_doctrine_point.dds" sizeX="40" sizeY="40" scale="1.07" color="f97b03"/>
+			</StaticImage>
+
+			<StaticImage name="#ClassBackgroundLeftBar" origin="-16 0" align="l">
+				<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="64" scale="1.07" color="f97b0380"/>
+			</StaticImage>
+    </Item>
+
+    <!-- US Special Forces button replacer -->
+    <Item name="usf_sfg_doctrine_button"  origin="0 -9" align="r" sizeX="406" sizeY="69" hidden="true">
+      <StaticImage>
+				<RenderObject2D texture="data/textures/gui/square.tga" color="211e1dcc" sizeX="380" sizeY="64" scale="1.07"/>
+			</StaticImage>
+
+			<StaticImage origin="8 0" align="l" tooltip="@usf_wip_doctrine_textbox_3">
+				<RenderObject2D texture="data/textures/gui/button_hover_01.tga" flipX="false" color="080808cc" scaleX="0.749" scaleY="0.749"/>
+				<StaticText origin="8 0" text="@menu_m_doctrine" align="l" font="header_4" textColor="3D3D3D"/>
+			</StaticImage>
+
+			<StaticImage origin="-28 0" align="r">
+				<RenderObject2D texture="data/textures/gui/squads/squad_doctrine_point.dds" sizeX="40" sizeY="40" scale="1.07" color="f97b03"/>
+			</StaticImage>
+
+			<StaticImage name="#ClassBackgroundLeftBar" origin="-16 0" align="l">
+				<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="64" scale="1.07" color="f97b0380"/>
+			</StaticImage>
+    </Item>
+
+    <!-- US Special Forces CTAC button replacer -->
+    <Item name="usf_sfg_ctac_doctrine_button"  origin="0 -9" align="r" sizeX="406" sizeY="69" hidden="true">
+      <StaticImage>
+				<RenderObject2D texture="data/textures/gui/square.tga" color="211e1dcc" sizeX="380" sizeY="64" scale="1.07"/>
+			</StaticImage>
+
+			<StaticImage origin="8 0" align="l" tooltip="@usf_wip_doctrine_textbox_3">
+				<RenderObject2D texture="data/textures/gui/button_hover_01.tga" flipX="false" color="080808cc" scaleX="0.749" scaleY="0.749"/>
+				<StaticText origin="8 0" text="@menu_m_doctrine" align="l" font="header_4" textColor="3D3D3D"/>
+			</StaticImage>
+
+			<StaticImage origin="-28 0" align="r">
+				<RenderObject2D texture="data/textures/gui/squads/squad_doctrine_point.dds" sizeX="40" sizeY="40" scale="1.07" color="f97b03"/>
+			</StaticImage>
+
+			<StaticImage name="#ClassBackgroundLeftBar" origin="-16 0" align="l">
+				<RenderObject2D texture="data/textures/gui/square.tga" sizeX="8" sizeY="64" scale="1.07" color="f97b0380"/>
+			</StaticImage>
+    </Item>
+</Item> <!-- End (Main Item) -->
+
+</GUIItems>

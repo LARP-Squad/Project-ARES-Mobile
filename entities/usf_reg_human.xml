@@ -1,0 +1,1751 @@
+<Entities>
+
+	<Entity name="Rifleman 1A" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>	<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg2">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_cpg"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<!--Doctrine name="usf_test_buff"/>-->
+		</Human>
+	</Entity>
+
+	<Entity name="Automatic Rifleman 1A" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg3">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_MK46_mod0"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Grenadier 1A" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_freeman.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg4">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4_m203"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_gl_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Marksman 1A" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg5">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_pack_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Rifleman 1B" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_freeman.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg6">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_cpg"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Automatic Rifleman 1B" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg7">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_MK46_mod0"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Grenadier 1B" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg8">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4_m203"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_gl_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Marksman 1B" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg9">
+
+          		<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_pack_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Platoon Leader" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_overlord.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg1">
+
+          	<FOV degrees="100" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_cpg"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_lead_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Mortar Strike AresRangers"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Platoon Sergeant" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg10">
+
+          		<FOV degrees="95" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_cpg"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_lead_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Mortar Strike AresRangers"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Rifleman 2A" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg11">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_cpg"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Automatic Rifleman 2A" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg12">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_MK46_mod0"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Grenadier 2A" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_levan.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg13">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4_m203"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_gl_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Marksman 2A" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg14">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_pack_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Rifleman 2B" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg15">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_cpg"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Automatic Rifleman 2B" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg16">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_MK46_mod0"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Greadier 2B" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg17">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4_m203"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_gl_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Marksman 2B" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_chad.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>	<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg18">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_pack_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+
+	<Entity name="Platoon Gunner 1" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg19">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M240"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Platoon Gunner 2" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg20">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M240"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+
+	<Entity name="Goose Gunner 1" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg21">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="usf_Carl_Gustaf"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+
+	<Entity name="Goose Gunner 2" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+        <RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg22">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="ranger_male"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="usf_Carl_Gustaf"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<!-- USAF JTAC -->
+
+	<Entity name="jtac1" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_jtacbody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_thor.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_goatee.khm" diffuseTex="data/models/humans/attachments/usf_beard_ginger.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_oran.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="jtac1">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_cpg"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_forestpaint"/>
+				<Item name="usf_M9_Pistol"/>
+				<Item name="usf_mbav_pack_cb"/>
+				<Item name="Crowbar"/>
+				<Item name="Airstrike A10 AresRangers"/>
+				<Item name="Frag Grenade"/>
+				<Item name="DCU"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="jtac2" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_jtacbody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_levan.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_beard_short.khm" diffuseTex="data/models/humans/attachments/usf_beard_brown.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_blk.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="jtac2">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="0" voicePack="allied_cpg"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_forestpaint"/>
+				<Item name="usf_M9_Pistol"/>
+				<Item name="usf_mbav_pack_cb"/>
+				<Item name="Crowbar"/>
+				<Item name="Airstrike A10 AresRangers"/>
+				<Item name="Frag Grenade"/>
+				<Item name="DCU"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+
+	<!-- Females Troops -->
+
+	<Entity name="Rifleman 1A Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>	<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg2">
+
+							<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+
+			<Doctrine name="usf_test_buff"/>
+		</Human>
+	</Entity>
+
+	<Entity name="Automatic Rifleman 1A Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg3">
+
+							<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_MK46_mod0"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Grenadier 1A Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_freeman.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg4">
+
+							<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4_m203"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_gl_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Marksman 1A Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg5">
+
+							<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_pack_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Rifleman 1B Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_freeman.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg6">
+
+							<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Automatic Rifleman 1B Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg7">
+
+							<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_MK46_mod0"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Grenadier 1B Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg8">
+
+							<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4_m203"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_gl_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Marksman 1B Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg9">
+
+							<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_pack_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Platoon Leader Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_overlord.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>
+		<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg1">
+
+						<FOV degrees="100" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="30.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_lead_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Mortar Strike AresRangers"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Platoon Sergeant Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg10">
+
+							<FOV degrees="95" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_lead_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Mortar Strike AresRangers"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Rifleman 2A Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg11">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Automatic Rifleman 2A Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg12">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_MK46_mod0"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Grenadier 2A Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_levan.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg13">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4_m203"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_gl_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Marksman 2A Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg14">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_pack_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Rifleman 2B Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg15">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Automatic Rifleman 2B Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg16">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_MK46_mod0"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Greadier 2B Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg17">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4_m203"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_gl_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Marksman 2B Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_chad.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D>	<Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg18">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_pack_rg"/>
+				<Item name="Flashbang"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+
+	<Entity name="Platoon Gunner 1 Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg19">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M240"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="Platoon Gunner 2 Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_brian.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg20">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M240"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_mg_rg"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+
+	<Entity name="Goose Gunner 1 Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_lucas.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg21">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="usf_Carl_Gustaf"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+
+	<Entity name="Goose Gunner 2 Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_cubebody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_terry.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro_lens.khm" attachSlot="Bip001 Head" skipGOSSAO="true" blendMode="normal" reflections="true" skipSSAO="true" skipCastShadows="true" disableLighting="true" diffuseTex="data/models/humans/attachments/usf_eyepro.dds"/>
+				<RenderObject3D model="data/models/humans/attachments/usf_eyepro.khm" diffuseTex="data/models/humans/attachments/usf_eyepro.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="reg22">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_black"/>
+				<Item name="usf_mbav_assault_rg"/>
+				<Item name="usf_Carl_Gustaf"/>
+				<Item name="Crowbar"/>
+				<Item name="Frag Grenade"/>
+				<Item name="Crye_AC_MC"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<!-- USAF JTAC -->
+
+	<Entity name="jtac1 Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_jtacbody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_thor.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_oran.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="jtac1">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_forestpaint"/>
+				<Item name="usf_M9_Pistol"/>
+				<Item name="usf_mbav_pack_cb"/>
+				<Item name="Crowbar"/>
+				<Item name="Airstrike A10 AresRangers"/>
+				<Item name="Frag Grenade"/>
+				<Item name="DCU"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+	<Entity name="jtac2 Female" type="Human" editorAutoHeight="false" editorTags="ares">
+		<RenderObject3D model="data/models/humans/usf_jtacbody.khm" diffuseTex=""/>
+		<RenderObject3D model="data/models/humans/usf_severed_head.khm" diffuseTex="data/models/humans/usf_head_levan.dds"/>
+		<RenderObject3D model="data/models/humans/attachments/usf_oakley_blk.khm" diffuseTex="data/models/humans/attachments/usf_oakley.dds" attachSlot="Bip001 Head">
+			<Specular shininess="4" intensity="1.1"/>
+		</RenderObject3D><Breakable template="GenericTrooperGibs" breakOnDamage="explosive" deleteOnDeath="false"/>
+		<PhysicalParams health="100"/>
+		<Human type="GoodGuy"
+			unit="Regiment"
+			class="jtac2">
+
+			<FOV degrees="90" distanceMeters="999" eyeRadiusMeters="0.6"/>
+			<Brain suppressionRecovery="20.0"/>
+			<Id name="@entity_human_ONUexpert" portrait="data/textures/portraits/warcorrespondent.dds" gender="1" voicePack="ranger_female"/>
+			<Concealment default="0" canHide="false"/>
+			<Mobility>
+				<MoveSpeed min="1.1" defaultMetersPerSec="2.2" max="10"/>
+				<TurnSpeed min="6" defaultMetersPerSec="13" max="18"/>
+			</Mobility>
+
+			<!--<Concealment default="3"/>-->
+
+			<Equipment>
+				<Item name="reg_M4block1"/>
+				<Item name="MICH_2000_forestpaint"/>
+				<Item name="usf_M9_Pistol"/>
+				<Item name="usf_mbav_pack_cb"/>
+				<Item name="Crowbar"/>
+				<Item name="Airstrike A10 AresRangers"/>
+				<Item name="Frag Grenade"/>
+				<Item name="DCU"/>
+				<Item name="Empty_NVG"/>
+			</Equipment>
+		</Human>
+	</Entity>
+
+
+</Entities>

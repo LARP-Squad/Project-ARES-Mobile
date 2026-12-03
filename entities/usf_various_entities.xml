@@ -1,0 +1,47 @@
+<!--
+		For help, please refer to "help_entities.txt" in this directory.
+-->
+<Entities>
+	<Entity name="DiscardedM72LAW" type="BasicEntity" hideInEditor="true">
+		<PhysicalParams physicsEnabled="true" solid="false" density="32" />
+		<RenderObject3D model="data/models/weapons/usf_m72_law.khm" diffuseTex="data/models/weapons/usf_m72_law.dds"/>
+	</Entity>
+	
+	<!-- AIR ATTACK-->
+
+	<Entity name="Air Attack Marker USF" type="Projectile" hideInEditor="true">
+		<PhysicalParams solid="false"/>
+		<RenderObject3D model="data/models/equipment/blank_khm.khm" diffuseTex=""/>
+	</Entity>
+
+
+<!-- DROPPED MAGAZINES -->
+
+	<Entity name="pmagMagazine_empty_usf" type="BasicEntity" hideInEditor="true">
+		<PhysicalParams physicsEnabled="true" solid="false" density="32" />
+		<RenderObject3D model="data/models/environment/interior/usf_mag_pmag30_empty.khm" diffuseTex="data/models/environment/interior/usf_mag_pmag30_empty.dds"/>
+	</Entity>
+
+
+	<!-- .50 bullet -->
+	
+	
+	<Entity name="BarretBoolet_usf" type="Projectile" hideInEditor="true">
+		<PhysicalParams solid="false"/>
+		<RenderObject3D model="data/models/equipment/blank_khm.khm" diffuseTex=""/>
+		<RenderObject3D model="data/textures/fx/grenade_40mm.khm" diffuseTex="data/textures/fx/grenade_40mm.dds"/>
+	</Entity>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</Entities>

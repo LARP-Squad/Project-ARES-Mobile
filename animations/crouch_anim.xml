@@ -1,0 +1,34 @@
+<Animations>
+<!--Crouched fire-->
+	<Animation name="crouchfire_aim_usf" loop="false">
+		<File name="data/animations/crouch/crouchfire_usf.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+		<IK type="gunTwoHanded" elbowHeightAdjust="-0.12" />
+	</Animation>
+
+	<Animation name="crouchfire_idle_usf" speedSyncWithUnit="0.5" loop="false">
+		<File name="data/animations/crouch/crouchfire_usf.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+		<IK type="gunTwoHanded" elbowHeightAdjust="-0.12" />
+	</Animation>
+	
+	<Animation name="crouchfire_reload_usf" >
+		<File name="data/animations/crouch/crouchfire_rl_usf.khm"/>
+		<Mask name="data/animations/khm/animation_masks/human_lower_body.khm"/>
+	</Animation>
+
+<!--Long Barrel crouched fire-->
+
+	<Animation name="longBarrel_crouchfire_usf" loop="false">
+		<File name="data/animations/crouch/crouchfire_longBarrel_usf.khm" />
+		<Mask name="data/animations/khm/animation_masks/human_lower_body_crouched.khm"/>
+		<IK type="gunTwoHanded" elbowHeightAdjust="-0.12" />
+	</Animation>
+	
+	<Animation name="longBarrel_crouch_idle_usf" speedSyncWithUnit="0.5" loop="true">
+		<File name="data/animations/crouch/crouchfire_longBarrel_usf.khm" />
+		<Mask name="data/animations/khm/animation_masks/human_lower_body_crouched.khm"/>
+		<IK type="gunTwoHanded" elbowHeightAdjust="-0.12" />
+	</Animation>
+	
+</Animations>

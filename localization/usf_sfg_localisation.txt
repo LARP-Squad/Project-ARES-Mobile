@@ -1,0 +1,242 @@
+
+#WEAPONS
+
+#Original by Rosh
+# @ammo_usf_sakoAP_762_desc=Finnish 7.62x39 AP round, it's very effective at piercing armor.\n\nThough it needs a longer barrel length to achieve its optimal velocity.
+
+#.32 ACP
+
+@ammo_765x17FMJ_name=71gr FMJ
+@ammo_765x17FMJ_desc=A lightweight and compact pistol cartridge, once wildly popular amongst military and police circles worldwide due to its effectiveness.\n\nHowever,its low power prevents it from going toe-to-toe with more modern cartridges, so don't expect much.
+
+@ammo_765x17JHP_name=71gr JHP
+@ammo_765x17JHP_desc= Jacketed Hollow Points increase lethality and accuracy, but may suffer diminishing returns at longer ranges.
+
+@firearm_caliber_usf_32acp_name=7.65x17mm
+
+
+#7.62x51 NATO
+@ammo_usf_762_FMJ_M118_M24_name=M118 173gr FMJBT
+@ammo_usf_762_FMJ_M118_M24_desc=Perhaps the most famous and longest-serving load used by U.S. snipers, this round features a 173-grain FMJ-BT load, and is more than capable of making shots out to a mile, as long as the shooter does his part.
+
+#7.62x25 Tokarev
+@ammo_usf_762x25_TT_AKBS_name=85gr AKBS
+@ammo_usf_762x25_TT_AKBS_desc=A 7.62x25mm Tokarev cartridge with a 5.5 gram non-magnetic bullet in a brass case; intended for sport shooting and hunting.
+@ammo_usf_762x25_TT_FMJ_name=FMJ43 85gr FMJ
+@ammo_usf_762x25_TT_FMJ_desc=A cartridge for recreational shooting and hunting, designed for use with civilian self-loading rifles.
+
+
+
+
+#AK-Pattern
+
+#AKM
+@firearm_usf_akm_name=AKM Rifle
+@firearm_usf_akm_desc=The standard Nowheraki Army rifle for years, procured as part of a Soviet military package in the '70s. Cheap, reliable and relatively simple to use.\n\nThe decent cheekweld afforded by the fixed stock provides decent medium range fire. Though, the sights are limited and reloads are slow, so be wary.
+
+#AMD-65M
+@firearm_usf_amd65m_name=AMD-65M Carbine
+@firearm_usf_amd65m_kit_name=AMD-65M Upgrade Kit
+
+# Original description by Rosh
+# @firearm_usf_amd65m_desc=Compact Hungarian variant of the AKM, DoD selected the AMD-65M to provide a 7.62 carbine rifle for the newly reforming Nowheraki Army. Despite some grumbling within Nowheraki military circles over its performance, the side-folding stock design and shorter barrel makes it a neat little accurate package, in theory at least. An upgrade kit is available.
+
+@firearm_usf_amd65m_desc=Originally used by Hungarian paratroopers, this 12" carbine has been used in considerable quantity by the NMIA.\nHowever, due the extremely short barrel it lacks accuracy and stopping power, even at short ranges, and the metal grip wielded in a not-so protected handguard, makes automatic fire an impossible task after dumping a couple of magazines.
+@firearm_usf_amd65m_kit_desc= Upgrade kit for the AMD.The rifle's metal front handguard lends itself well to a relatively easy refit, with a new rail system purchased for mounting Western optics and other accessories. The wire stock was replaced with a more traditional AR-15 style collapsible buttstock, in lieu of the commandos seeking to emulate their western counterparts.
+
+
+#AR-M1
+@firearm_usf_arm1_name=AR-M1 Rifle
+@firearm_usf_arm1_desc= An AK rifle of Bulgarian design, the AR-M1 boasts an improved AK-47 base with an AK-74 front sight base, flash suppressor, black polymer stock set, luminous spots on the iron sights and a side-rail for mounting optics.\nAn upgrade kit with a new rail system is available.
+@firearm_usf_arm1_kit_name=AR-M1 Upgrade Kit
+@firearm_usf_arm1_kit_desc=An upgraded variant of the Bulgarian AR-M1, it sports a new handguard rail system intended for mounting modern CQB-to medium range optics and accessories, whilst keeping the side-rail for mounting optics intended for extended ranges.
+
+
+#ZASTAVA M70B
+@firearm_usf_zas_m70b_name=M-70B/Rifle Grenade
+@firearm_usf_zas_m70b_desc=Unlicensed derivative of the Type 3 AK-47,the M-70AB2 features a underfolding stock for greater compactability, and leverages an integral folding ladder sight and a detachable grenade launcher spigot for launching rifle grenades. However, the stock's poor checkweld and design hampers its accuracy, and prevents the mounting of side-rail optics.
+@firearm_caliber_usf_762x39x30_name=7.62x39mm/30mm HE
+
+
+
+
+
+
+#5.56x45
+
+#M4A1
+@firearm_m4com_desc=Acquired from your American buddies, these carbines are limited in number but coveted by the Commandos.\n\nARailed handguard and upper receiver allows you to attach Western accessories.While not as fancy as your advisor's new toys, it's still an potent war machine and far from obsolete.
+
+@firearm_m4com_sup_desc=Your American advisors have managed to get you some old but still working NT4 suppressors from KAC, reducing sound signature and muzzle flash, making it easier for you to hide from Jihadi Jamal.
+
+@firearm_m4m203com_desc=Adding a M203 "Noob tube" to the underside of your M4 carbines makes for a heavy but lethal force multiplier, letting you strike down your enemies with Allah's fury in the form of 40mm HE rounds.
+
+@firearm_m4m203com_sup_desc=So you added a suppressor and a grenade launcher to your M4, allowing you to announce Allah's will both loadly and quietly. What's next, a hookah pipe?
+
+#M16A2
+@usf_firearm_m16a2_name=M16A2
+@usf_firearm_m16a2com_desc=Handed out to your unit from armories stocked with DoD surplus, these old-school bad boys still have a lot of life left in them.\n\nWhilst lacking modern rails and options to mount optics, the M16A2's design and 20 inch barrel makes it a reliable, very accurate service rifle, and is extremely lethal in the hands of a skilled marksman.
+
+@usf_firearm_m16a2m203_name=M16A2 M203 GL
+@usf_firearm_m16a2m203com_desc=Attach a M203 to the bottom of your A2 via the iconic heatshield handguard, making your long boi even more heavy and unwieldy. But hey, you get to pretend your hunting the Predator in the jungle instead of infidels in the desert.
+#VHS-K2
+@firearm_usf_vhs_name=VHS-K2 Carbine
+@firearm_usf_vhs_desc=This modern Croatian design represents the latest in bullpup rifle technology. Its compact size lends well to tight angles in urban environments, yet still offers excellent mid-range performance thanks to its long barrel.
+
+@firearm_usf_vhssd_name=VHS-K2 Suppressed
+@firearm_usf_vhssd_desc=Equipped with an old AAC suppressor, masking its sound signature and muzzle flash, this package is especially useful in night-time operations against enemy strongholds and hunting HVTs.
+
+
+
+
+#MACHINE-GUNS
+
+#RPK
+@firearm_usf_rpk_name=MD-64 LMG
+@firearm_usf_rpk_desc=A Romanian variant of the RPK, the long barrelled LMG provides blistering suppressive fire on the enemy, and can fire at greater distances, all the while being a light enough weapon to serve as an DMR. The long barrel does cause some issues in CQB however,with a few optic options thanks to limited optic stock. And watch out for the reduced mag size!
+
+#PKM
+@firearm_usf_pkm_name=PKM GPMG
+@firearm_usf_pkm_desc=A modernized, product-improved version of the PK, the PKM is a big favorite among Nowheraki security forces due to its reliability and reduced weight.\n\nWith the fearsome 7.62×54mmR round and strew of AK optics, the PKM is sure to give insurgents many sleepless nights.
+
+#M249
+@firearm_usf_m249para_name=M249 SAW Para
+@firearm_usf_m249para_desc=An M249 variant intended for airborne troops, the M249 Para has a sliding aluminum buttstock for better stability when standing, and is considerably lighter and shorter than the regular M249, making it much more capable at room-clearing and medium range suppressive fire.\n\nIt also has a top rail for mounting optics.
+
+
+
+
+
+
+
+#SIDEARMS
+@firearm_usf_starbm_name=BM Pistol
+@firearm_usf_starbm_desc=Spanish copy of the M1911 chambered in 9mm, This prized personal sidearm of the Commando leader was gifted from a trusted foreign advisor.\n\nThe inscription on the frame reads: “In loving memory of José M., Spanish Armada officer, and father.”
+
+
+@firearm_usf_skorpion_name=Skorpion vz.61 SMG
+@firearm_usf_skorpion_desc=A curious addition to the commando armory, this Czech machine pistol fires from the closed bolt position, and offers an full-auto capacity at CQB, without much need for aiming.\n\nThe low magazine capacity and lack of stopping power past the 20m mark makes it a poor choice at longer engagements.
+
+@firearm_usf_m9_name=M9 Pistol
+@firearm_usf_m9com_desc=Provided to you by Uncle Sam, the M9 is actually a pretty reliable pistol, as long as you keep it clean and use quality mags, and 9mm is no slouch in the stopping power department.
+
+@firearm_usf_tt33_name=TT-33 Pistol
+@firearm_usf_tt33_desc=A classic '30s pistol, in service with the Nowheraki Army.\n\nA purposefully simple, single-action handgun with no safety measures except for a half-cock notch, allowing it to withstand horrible operating abuse.
+
+@firearm_com_glock17gen4_name=Glock 17
+@firearm_com_glock17gen4_description=The fourth generation of the famous Glock 17, the Nowheraki Commandos highly appreciate the improved ergonomics, more modern controls and comfort in comparison to their M9 issued by uncle Sam.
+
+
+
+#SNIPER RIFLES
+@firearm_usf_m24sws_name=M24 SWS
+@firearm_mk22_name=MK22 PSR
+@firearm_mk22_sup_name=MK22 Suppressed
+@firearm_mk22_desc=Building off of the success of the Barrett 98B, the MK22(MRAD) comes with improvements such as a folding stock for easier transportation and interchangeable barrel capability. Our rifles are chambered in big boy .338 LAPUA.
+@firearm_mk22_sup_desc=With a caliber as big as .338, this thing will still sound pretty loud even with a suppressor.
+@firearm_usf_m24sws_desc=A GWOT classic war horse, the M24 SWS has seen plenty of action since its induction in 1988, and is a reliable bolt-action sniper rifle. However, due to not having a detachable magazine, is slow to reload, and has been outclassed by newer systems.
+@firearm_mk20_name=MK20 SSR
+@firearm_mk20_desc=With the SCAR-H being a lightweight battle rifle favored by US SOF, its larger sibling, the MK20 SSR, has been adopted to serve as a marksman rifle. Hefty but powerful, the Mk20 is well-suited for providing overwatch.
+@firearm_mk20_sup_desc=A can on your otherwise long SCAR-H MK20 does make it a bit unwiedly in CQB, but does help reduce flash and sound signature.
+@firearm_mk13_name=MK13 MOD 5
+@firearm_mk13_desc=A powerful upgrade to the Remington 700 receiver used in the M24 SWS and M40 rifles. The MK13 MOD 5 is a bolt action rifle chambered in .300 Win Mag and is outfitted with a KAC MK11 suppressor, and an Accuracy International Chassis System giving it a similar appearance to the legendary Arctic Warfare sniper rifle.
+c
+#LAUNCHERS
+
+@firearm_usf_rpg7_name=RPG-7 Launcher
+@firearm_usf_rpg7_desc=A certified Eastern hood classic, the RPG-7 has been a staple in Middle-Eastern conflicts for years, thanks to its ruggedness, simplicity, low cost, and effectiveness as an anti-tank weapon.\n\nAmusingly, it also works wonderfully as an anti-personnel weapon.
+@firearm_usf_caliber_40_name=40mm
+@ammo_usf_pgl7_name=PGL-7L 2.6kg HEAT
+@ammo_usf_pgl7_desc= An improved 93 mm HEAT warhead, effective against most vehicles and fortified targets.
+
+
+
+#UTILITY
+
+#HALLIGAN TOOL
+@utility_usf_halligan_name=Halligan Tool
+@utility_usf_halligan_desc=A glorified crowbar used by firefighters to crack doors open, and is now the main breaching tool for the Nowheraki Commandos.\n\nConsists of a claw, a blade and a tapered pick for handling doors and locks.
+
+#RPG BACKPACK
+@utility_usf_rpgpack_name=RPG Backpack
+@utility_usf_rpgpack_desc=Uphold the violence of action by Doubling up as an ammo-bearer for your grenadier's RPG-7 , carrying extra rockets in your rugged backpack.\n\nBeing close to a RPG-7 speeds up its reload.
+
+
+@menu_game_rpgb_usf_ttip=Start passing projectiles
+
+
+
+
+
+
+#HELMETS
+
+
+#HIGH-CUT MICH2k2
+
+@mich2000_cut_name=MICH High Cut
+@mich2000_cut2_desc=A high-cut ''gunfighter'' variant of the MICH 2000.\n\nAdopted by Commandos and Green Berets alike, the MICH was modified into a high-cut helmet in-theater using tools on hand, and completed with shiny new arc rails and a new NV shroud.\n\nThe result? An even lighter helmet, decent protection against pistol rounds, and a pretty sexy look. Just try not to catch a rifle round.\n\nIn service: 2011-2020s.
+@mich2000_cut_name_atu=MICH ''ATU'' HC
+@mich2000_cut2_atu_desc=A black painted MICH high-cut helmet worn by Commandos belonging to the Brigade's anti-terror unit, specializing in counter-terrorism and hostage rescue.\n\nIn service: 2012-2020s.
+
+
+#MICH2k
+
+@com2000_forest_desc=Modular Integrated Communications Helmet.\n\nWhile no longer in use with US Special Forces, the Nowheraki Commando Mission package procured MICHs for the Nowheraki Commandos to improve their capabilities with a lighter combat helmet.\n\nRated for pistol and SMG threats, and offers some protection against rifle round.\n\nColor: Forest Green.\nIn service: 2011-2020s.
+
+
+#PASGT
+
+@pasgt_name=PASGT
+@pasgt_desc=Personnel Armor System for Ground Troop Helmet.\n\nThe old US service combat helmet of the 80s, the PASGT is a heavy kelvar helmet that offers protection against shrapnel and some ballistic threats. Rated for Level IIIA.\n\nColor: Black.\nIn service: 2006-2011.
+@usf_pasgt_tan_desc=Personnel Armor System for Ground Troop Helmet.\n\nThe old US service combat helmet of the 80s, the PASGT is a heavy kelvar helmet that offers protection against shrapnel and some ballistic threats. Rated for Level IIIA.\n\nColor: Tan.\nIn service: 2006-2011.
+
+
+@usf_kick_hockers_and_rule_the_day=The classic way of door breaching, Multiple good solid kicks can easily overwhelm most doors to a certain extent\n\n....try to not twist you ankle though.
+
+
+
+#VESTS
+
+
+
+#MBAV
+@vest_mbav_com_desc=Eagle Industries Modular Body Armor Vest.\n\nStandard NWSOF body armor, replacing the old flak vests and kevlar body armor of the old regime.\n\nThe rising threat from the Insurgency and external forces has convinced your Green Beret advisors to secure Level IV ESAPI plates for better protection.Provides enhanced coverage but reduces mobility.\n\nColor: Coyote Brown.\nIn service: 2011-Present.
+
+@vest_mbav_blk_name=Eagle MBAV
+@vest_mbav_com2_desc=Eagle Industries Modular Body Armor Vest.\n\nStandard NWSOF body armor, replacing the old flak vests and kevlar body armor of the old regime.\n\nThe MBAV is installed with level III SAPI plates, providing all-around coverage.\n\nColor: Black.\nIn service: 2008-Present.
+
+
+#MMAC
+@vest_mmac_blk_name=LBT-6094
+@vest_mmac_blk_desc=LBT-6094 Plate Carrier\n\nAfter much wrangling with senior command over unit funds, Commando Battalions managed to acquire these modern western armor carriers.\n\nLightweight in exchange for no armor on the sides.\n\nColor: Black\nIn service: 2013-Present.
+
+@vest_mmac_cb_name=LBT-6094
+@vest_mmac_cb_desc=LBT-6094 Plate Carrier\n\nAfter much wrangling with senior command over unit funds, Commando Battalions managed to acquire these modern western armor carriers.\n\nThe growing threat from the Insurgency and external forces has led your Green Beret advisors to secure Level IV ESAPI plates for better protection. Provides enhanced front and back coverage.\n\nColor: Coyote Brown\nIn service: 2013-Present.
+@usf_vest_mmac_4_cb_desc=LBT-6094 Plate Carrier
+
+
+#SCOPES
+#AIMPOINT COMPM2
+@scope_usf_comp2_name=Red Dot 1x
+@scope_usf_comp2_desc=Aimpoint CompM2 (M68 CCO)\n\nRed-dot optic that offers quick and accurate target acquisition. A solid sight for closer-quarters and medium shooting.\n\nNSN: 1240-01-411-1265
+
+#M4 CARRY HANDLE
+@scope_m4carryhandle_name=Carry Handle
+@scope_m4carryhandle_desc=The classic detachable carry handle with intergrated irons. Doesn't offer much compared to the more modern optics it was replaced by, and the rear sight aperture is pretty thick, but it gets the job done.
+
+#ACOG TA01
+@scope_usf_acogta01_name=ACOG 4x
+@scope_usf_acogta01_desc=TA01 NSN\n\nOriginally issued with the Block I kit back in 1997, the TA01 NSN ACOG has tritium illumination for shooting at night, and an etched simple crosshair reticle for daytime use. Simple and easy to use, with bombproof reliabilty, this optic is a favorite of units all over the globe.\n\nNSN: 1240-01-574-4384
+
+#PGO-7
+@scope_usf_pgo7_name=PGO-7 2.7x
+@scope_usf_pgo7_desc=Optics designed for the RPG-7 Launcher.\n\nDue the lack of combat optics, some have been adapted to fit in the rifles as an ad-hoc solution.\n\nHowever, their weight and not particularly comfortable reticle makes them a poor choice for short distance engagements.
+
+#RPG IRON SIGHTS
+@scope_usf_rpgironsight_name=Iron Sights
+@scope_usf_rpgironsight_desc=The Orginal iron sights on the launcher may be crude and rudimentary and made out of stamped sheet metal, but hey, just point and shoot!
+
+#KOBRA RED DOT
+@scope_usf_kobra_name=Kobra 1x
+@scope_usf_kobra_desc=While neither a pure red dot or a collimator sight, the Kobra comes with 4 reticle options, is plenty enough reliable, and well liked by its users.

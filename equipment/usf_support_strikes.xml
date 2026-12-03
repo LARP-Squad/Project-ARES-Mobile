@@ -1,0 +1,3123 @@
+<Equipment>
+
+
+
+
+	<Ammo name="offmap_ammo_usf"
+		tooltip="OFF-MAP AMMO"
+		description="This does nothing"
+		img="data/models/weapons/attachments/ammo_m855_ui.dds"
+		>
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+
+		<Params roundsPerSecond="1"
+				audibleSoundRadius="0"
+				physicsImpactForce="2.0"
+				damageType="0"
+				silenced="1">
+			<Damage start="0" end="0" startDist="0" endDist="0"/>
+			<CriticalChancePercent start="25" end="0" startDist="0" endDist="0"/>
+			<ArmorPenetration start="0" end="0" startDist="0" endDist="0"/>
+		</Params>
+	</Ammo>
+
+
+	<Bind eqp="Mortar Strike AresRangers">
+		<!--Bind-->
+
+		<to name="338_SniperRifle"/>
+		<!-- doesn't do anything, needed to avoid errors -->
+
+		<to name="IronSights"/>
+
+	</Bind>
+
+	<Firearm name="Mortar Strike AresRangers" inventoryBinding="SupportGear1" category="rpg" unlockCost="0"
+			tooltip="@gear_usf_mortar_name"
+			description="@gear_usf_mortar_desc"
+			img="data/models/equipment/usf_mortar_support_ui.dds"
+			img_tooltip="data/textures/gui/tooltip/hud_tooltip_rpg.tga"
+			movie="data/movies/usf_mortar.ogv"
+
+
+			animationSet="artillery_map"
+			crouchOnUse="false"
+
+		>
+		<RenderObject3D model="data/models/equipment/usf_map.khm"  skipGOSSAO="true" diffuseTex="data/models/equipment/usf_map.dds">
+			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-6"/>
+
+		<ModifiableParams
+			projectilesPerMagazine="2"
+
+			reloadTime="3000"
+			reloadEmptyTime="3000"
+			changeInTime="800"
+			changeOutTime="800"
+			readyTime="700"
+			guardTime="400"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_60mmMortar"
+			operationInfoText="@firearm_operation_singleshotthrow_name"
+			ai_rangeMin="10.0"
+			ai_rangeOptimal="15.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="true"
+			hasLaser="false"
+			noWarningVoiceline="true"
+		/>
+
+		<AttackTypesProjectile>
+			<AttackType name="CIA_RPG_QuickAimClose" rangeMeters="20"/>
+			<AttackType name="CIA_RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<Projectile
+			bodyTemplate="Air Attack Marker USF"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="blank"
+			soundVoiceOnLaunch=""
+			soundOnSpawn="mortarConfirm_usf"
+			soundFollow="blank"
+
+			ai_aimForCover="false"
+			ai_launchBlastRadius="3.0"
+
+			minVelocity="15.0"
+			maxVelocity="60.0"
+			acceleration="8.0"
+			mass="0.0"
+			friendlyFire="false"
+			triggerOnImpact="true"
+
+			roundsPerSecond="2.0"
+			accuracyPercent="550"
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="3"
+			audibleDetonationSoundRadius="0"
+			>
+
+			<!-- spawn these when exploding -->
+
+
+			<Shrapnel projectileSource="mortarBarrage_step1_usf" min="3" max="-1" spreadRadius="6.0" />
+
+			<EffectRange radiusMeters="0.1">
+				<DamageEffect chancePercent="0" damage="0" damageType="0"/>
+			</EffectRange>
+
+		</Projectile>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<!-- <Reload name="rifle_reld"/> -->
+			<!-- <ReloadEmpty name="rifle_reldempt"/> -->
+			<!-- <Fire name="type56_fire"/> -->
+			<!-- <ShellDrop name="rifle_shell_drop"/> -->
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+<Grenade name="mortarBarrage_step1_usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="mortarStarting_usf"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			soundVoiceOnLaunch="VOX_TRPR_GEAR_FLASH"
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="4000"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+
+			mass="999" >
+
+			<Shrapnel projectileSource="mortarBarrage_step1-5_usf" min="1" max="1" spreadRadius="6.5" />
+
+			<EffectRange radiusMeters="0.5">
+				<StunEffect chancePercent="0" innerRangeTimeMSec="0" outerRangeTimeMSec="0"/>
+				<SuppressEffect amount="20"/>
+			</EffectRange>
+
+		</Projectile>
+	</Grenade>
+
+<Grenade name="mortarBarrage_step1-5_usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="blank"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			soundVoiceOnLaunch="VOX_TRPR_GEAR_FLASH"
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="4000"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			mass="8" >
+
+			<Shrapnel projectileSource="mortarBarrage_step2_usf" min="1" max="1" spreadRadius="4.2" />
+
+			<EffectRange radiusMeters="0.5">
+				<StunEffect chancePercent="0" innerRangeTimeMSec="0" outerRangeTimeMSec="0"/>
+				<SuppressEffect amount="20"/>
+			</EffectRange>
+
+		</Projectile>
+	</Grenade>
+
+<Grenade name="mortarBarrage_step2_usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="mortarExplosion_usf"
+			soundOnSpawn="mortarIncoming_usf"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			soundVoiceOnLaunch="VOX_TRPR_GEAR_FLASH"
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="2100"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25"
+			noWarningVoiceline="true"
+			mass="6" >
+
+
+			<FX
+				particles="BarrageExplosion_usf"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<Shrapnel projectileSource="mortarBarrage_step3_usf" min="1" max="1" spreadRadius="8.0" />
+
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="2"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+				<SuppressEffect amount="20"/>
+				<SmokeEffect durationMSec="1030" />
+			</EffectRange>
+			<EffectRange radiusMeters="6.2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="800" outerRangeTimeMSec="500"/>
+				<DamageEffect chancePercent="85" damage="60" damageType="1"/>
+				<ScatterEffect chancePercent="100" armorPenetration="2"/>
+				<SuppressEffect amount="45"/>
+			</EffectRange>
+			<EffectRange radiusMeters="10">
+				<DamageEffect chancePercent="45" damage="20" damageType="0"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SuppressEffect amount="10"/>
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+
+
+<Grenade name="mortarBarrage_step3_usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="mortarFiring_usf"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			soundVoiceOnLaunch="VOX_TRPR_GEAR_FLASH"
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="500"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			mass="8" >
+
+			<Shrapnel projectileSource="mortarBarrage_step3-5_usf" min="1" max="1" spreadRadius="3.5" />
+
+			<EffectRange radiusMeters="0.5">
+				<StunEffect chancePercent="0" innerRangeTimeMSec="0" outerRangeTimeMSec="0"/>
+				<SuppressEffect amount="20"/>
+			</EffectRange>
+
+		</Projectile>
+	</Grenade>
+
+
+<Grenade name="mortarBarrage_step3-5_usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="blank"
+			soundOnSpawn="blank"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			soundVoiceOnLaunch="VOX_TRPR_GEAR_FLASH"
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="4000"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			mass="8" >
+
+			<Shrapnel projectileSource="mortarBarrage_step4_usf" min="1" max="1" spreadRadius="0.1" />
+
+			<EffectRange radiusMeters="0.5">
+				<StunEffect chancePercent="0" innerRangeTimeMSec="0" outerRangeTimeMSec="0"/>
+				<SuppressEffect amount="20"/>
+			</EffectRange>
+
+		</Projectile>
+	</Grenade>
+
+<Grenade name="mortarBarrage_step4_usf" inventoryBinding="UtilityPouch"
+		animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			trailParticles=""
+			pathIconTexture="data/textures/gui/contextual/pathicon_flashbang_active.tga"
+
+			soundExplosion="mortarExplosion_usf"
+			soundOnSpawn="mortarIncoming_usf"
+			soundFollow="blank"
+			soundHitFloor="blank"
+
+			soundVoiceOnLaunch="VOX_TRPR_GEAR_FLASH"
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="2000"
+
+			physicsDetonationForce="12"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="25"
+			noWarningVoiceline="true"
+			mass="3" >
+
+
+			<FX
+				particles="BarrageExplosion_usf"
+				entity1="ExplosionLight"
+				entity2="explosion_mark"
+				randRotation2="true"
+				entity3="FX_dust_small"
+				deleteAfterMS3="20000"
+				anim2D="">
+			</FX>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="999" damageType="2"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+				<SuppressEffect amount="20"/>
+				<SmokeEffect durationMSec="1030" />
+			</EffectRange>
+			<EffectRange radiusMeters="6.2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="800" outerRangeTimeMSec="500"/>
+				<DamageEffect chancePercent="85" damage="60" damageType="1"/>
+				<ScatterEffect chancePercent="100" armorPenetration="2"/>
+				<SuppressEffect amount="45"/>
+			</EffectRange>
+			<EffectRange radiusMeters="10">
+				<DamageEffect chancePercent="45" damage="20" damageType="0"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SuppressEffect amount="10"/>
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+
+
+	<Bind eqp="Airstrike A10 AresRangers">
+		<!--Bind-->
+
+		<to name="offmap_ammo_usf"/>
+		<!-- doesn't do anything, needed to avoid errors -->
+
+		<to name="IronSights"/>
+
+	</Bind>
+
+	<Firearm name="Airstrike A10 AresRangers" inventoryBinding="SupportGear1" category="rpg" unlockCost="0"
+			tooltip="@utility_usf_a10_name"
+			description="@utility_usf_a10_desc"
+			img="data/models/equipment/usf_brrrrrrt_support_ui.dds"
+			img_tooltip="data/textures/gui/tooltip/hud_tooltip_rpg.tga"
+			animationSet="bino"
+			movie="data/movies/usf_JTAC_airstrike.ogv"
+		>
+		<RenderObject3D model="data/models/equipment/binoculars_esp.khm" attachSlot="vest_back_left"  skipGOSSAO="true" diffuseTex="data/models/equipment/binoculars_esp.dds">
+			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-6"/>
+
+		<ModifiableParams
+			projectilesPerMagazine="2"
+
+			reloadTime="3000"
+			reloadEmptyTime="3000"
+			changeInTime="800"
+			changeOutTime="800"
+			readyTime="700"
+			guardTime="400"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_gau8_name"
+			operationInfoText="@firearm_operation_singleshotthrow_name"
+			ai_rangeMin="10.0"
+			ai_rangeOptimal="15.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypesProjectile>
+			<AttackType name="CIA_RPG_QuickAimClose" rangeMeters="20"/>
+			<AttackType name="CIA_RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<Projectile
+			bodyTemplate="Air Attack Marker USF"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="a10_flyby_usf"
+			soundVoiceOnLaunch=""
+			soundOnSpawn="a10_pilot_usf"
+			soundFollow="blank"
+
+			ai_aimForCover="false"
+			ai_launchBlastRadius="3.0"
+
+			minVelocity="15.0"
+			maxVelocity="60.0"
+			acceleration="8.0"
+			mass="0.0"
+			friendlyFire="false"
+			triggerOnImpact="true"
+
+			roundsPerSecond="2.0"
+			accuracyPercent="550"
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="3"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="Step1_A10Strike" min="1" max="-1" spreadRadius="3.0" />
+
+			<EffectRange radiusMeters="16">
+				<DamageEffect chancePercent="1" damage="1" damageType="0"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="20">
+				<StunEffect chancePercent="1" innerRangeTimeMSec="1000" outerRangeTimeMSec="400"/>
+				<DamageEffect chancePercent="1" damage="1" damageType="0"/>
+			</EffectRange>
+		</Projectile>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<!-- <Reload name="rifle_reld"/> -->
+			<!-- <ReloadEmpty name="rifle_reldempt"/> -->
+			<!-- <Fire name="type56_fire"/> -->
+			<!-- <ShellDrop name="rifle_shell_drop"/> -->
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+	<Grenade name="Step1_A10Strike" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="a10_pilot_attack_usf"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="12000"
+
+			physicsDetonationForce="10"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="Step2_A10Strike" min="1" max="1" spreadRadius="0" />
+
+
+			<EffectRange radiusMeters="2.0">
+				<!-- <StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/> -->
+				<ScatterEffect chancePercent="0"/>
+				<SuppressEffect amount="60"/>
+				<!-- <SmokeEffect durationMSec="1030" /> -->
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+	<Grenade name="Step2_A10Strike" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="a10_brrrrt_delayed_usf"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="2900"
+
+			physicsDetonationForce="10"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+
+			<Shrapnel projectileSource="Step3_A10Strike" min="8" max="15" spreadRadius="6" />
+
+
+			<EffectRange radiusMeters="2.0">
+				<!-- <StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/> -->
+				<ScatterEffect chancePercent="0"/>
+				<SuppressEffect amount="60"/>
+				<!-- <SmokeEffect durationMSec="1030" /> -->
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+	<Grenade name="Step3_A10Strike" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="blank"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="1100"
+
+			physicsDetonationForce="10"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="a10_brrrrrrrrt_damage" min="8" max="10" spreadRadius="0" />
+
+
+			<EffectRange radiusMeters="2.0">
+				<!-- <StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/> -->
+				<ScatterEffect chancePercent="0"/>
+				<SuppressEffect amount="60"/>
+				<!-- <SmokeEffect durationMSec="1030" /> -->
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+
+	<Grenade name="a10_brrrrrrrrt_damage" inventoryBinding="UtilityPouch"
+			animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="MolotovShrapnel"
+
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="60"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+
+			soundExplosion="a10_ricochet_usf"
+			soundHitFloor="blank"
+			noWarningVoiceline="true"
+		>
+
+			<FX
+				particles="Gau8_usf"
+				randRotation1="true"
+			/>
+
+			<Shrapnel projectileSource="a10_brrrrrrrrt_damage2" min="1" max="1" spreadRadius="1.5" />
+
+			<EffectRange radiusMeters="0.5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="100" damageType="2" armorPenetration="300"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+			<EffectRange radiusMeters="1.2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="300"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+			<EffectRange radiusMeters="5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="800" outerRangeTimeMSec="500"/>
+				<ScatterEffect chancePercent="100" rangeMeters="5" armorPenetration="0"/>
+				<SuppressEffect amount="45"/>
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+		<Grenade name="a10_brrrrrrrrt_damage2" inventoryBinding="UtilityPouch"
+			animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="MolotovShrapnel"
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="2700"
+
+			physicsDetonationForce="60"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+
+			soundExplosion="a10_ricochet_usf"
+			soundHitFloor="blank"
+			noWarningVoiceline="true"
+		>
+
+			<FX
+				particles="Gau8_usf"
+				randRotation1="true"
+			/>
+
+			<EffectRange radiusMeters="0.5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="300"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+			<EffectRange radiusMeters="1.2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="300" damageType="2" armorPenetration="300"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+			<EffectRange radiusMeters="2.5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="800" outerRangeTimeMSec="500"/>
+				<DamageEffect chancePercent="50" damage="45" damageType="1"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SuppressEffect amount="20"/>
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+<!-- F18 STRIKE -->
+
+
+	<Bind eqp="Airstrike F18 AresRangers">
+		<!--Bind-->
+
+		<to name="offmap_ammo_usf"/>
+		<!-- doesn't do anything, needed to avoid errors -->
+
+		<to name="IronSights"/>
+
+	</Bind>
+
+	<Firearm name="Airstrike F18 AresRangers" inventoryBinding="SupportGear1" category="rpg" unlockCost="8"
+			tooltip="@utility_usf_f18_name"
+			description="@utility_usf_f18_desc"
+			img="data/models/equipment/usf_f18_support_ui.dds"
+			img_tooltip="data/textures/gui/tooltip/hud_tooltip_rpg.tga"
+			animationSet="bino"
+			movie="data/movies/usf_JTAC_airstrike.ogv"
+		>
+		<RenderObject3D model="data/models/equipment/binoculars_esp.khm" attachSlot="vest_back_left"  skipGOSSAO="true" diffuseTex="data/models/equipment/binoculars_esp.dds">
+			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-6"/>
+
+		<ModifiableParams
+			projectilesPerMagazine="2"
+
+			reloadTime="3000"
+			reloadEmptyTime="3000"
+			changeInTime="800"
+			changeOutTime="800"
+			readyTime="700"
+			guardTime="400"
+		/>
+
+		<Params
+			caliberInfoText="@firearm_caliber_pavewayIII_name"
+			operationInfoText="@firearm_operation_singleshotthrow_name"
+			ai_rangeMin="10.0"
+			ai_rangeOptimal="15.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypesProjectile>
+			<AttackType name="CIA_RPG_QuickAimClose" rangeMeters="20"/>
+			<AttackType name="CIA_RPG_QuickAim" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<Projectile
+			bodyTemplate="Air Attack Marker USF"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="f18_flyby_esp"
+			soundVoiceOnLaunch=""
+			soundOnSpawn="f18_confirm_esp"
+			soundFollow="blank"
+
+			ai_aimForCover="false"
+			ai_launchBlastRadius="0.0"
+
+			minVelocity="15.0"
+			maxVelocity="60.0"
+			acceleration="8.0"
+			mass="0.0"
+			friendlyFire="false"
+			triggerOnImpact="true"
+
+			roundsPerSecond="2.0"
+			accuracyPercent="550"
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="3"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="Step1_F18Strike" min="1" max="-1" spreadRadius="3.0" />
+
+			<EffectRange radiusMeters="20">
+				<DamageEffect chancePercent="1" damage="1" damageType="0"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="35">
+				<StunEffect chancePercent="1" innerRangeTimeMSec="1000" outerRangeTimeMSec="400"/>
+				<DamageEffect chancePercent="1" damage="1" damageType="0"/>
+			</EffectRange>
+		</Projectile>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+			<Equip name="rifle_eqp"/>
+			<!-- <Reload name="rifle_reld"/> -->
+			<!-- <ReloadEmpty name="rifle_reldempt"/> -->
+			<!-- <Fire name="type56_fire"/> -->
+			<!-- <ShellDrop name="rifle_shell_drop"/> -->
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+
+	<Grenade name="Step1_F18Strike" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="10000"
+
+			physicsDetonationForce="10"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="paveway3_drop_esp"
+				anim2D="">
+			</FX>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="Step2_F18Strike" min="1" max="1" spreadRadius="0" />
+
+
+			<EffectRange radiusMeters="2.0">
+				<!-- <StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/> -->
+				<ScatterEffect chancePercent="0"/>
+				<SuppressEffect amount="30"/>
+				<!-- <SmokeEffect durationMSec="1030" /> -->
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+	<Grenade name="Step2_F18Strike" inventoryBinding="UtilityPouch"
+			animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+
+			trailParticles=""
+			lightTemplate=""
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="2400"
+
+			physicsDetonationForce="60"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="999"
+
+			soundOnSpawn="f18_trail_esp"
+			soundExplosion="f18_explosion_esp"
+			soundHitFloor="blank"
+			soundFollow=""
+			noWarningVoiceline="true"
+			soundVoiceOnLaunch="VOX_TRPR_GEAR_FRAG">
+
+			<!-- spawn these when exploding -->
+
+			<FX
+				particles="explosion_paveway3_esp"
+				anim2D="">
+			</FX>
+
+			<Shrapnel projectileSource="Step3_F18Strike" min="2" max="3" spreadRadius="7" />
+
+
+			<EffectRange radiusMeters="10">
+				<DamageEffect chancePercent="100" damage="1500" damageType="2"  armorPenetration="600"/>
+			</EffectRange>
+			<EffectRange radiusMeters="17">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="5000" outerRangeTimeMSec="3000"/>
+				<DamageEffect chancePercent="80" damage="200" damageType="1"  armorPenetration="600"/>
+				<SuppressEffect amount="80"/>
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+	<Grenade name="Step3_F18Strike" inventoryBinding="UtilityPouch"
+			animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="Air Attack Marker USF"
+
+			trailParticles=""
+			lightTemplate=""
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="600"
+			mass="4.0"
+
+			physicsDetonationForce="7"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+
+			soundOnSpawn="blank"
+			soundExplosion="f18_debris_esp"
+			soundHitFloor="blank"
+			soundFollow=""
+			noWarningVoiceline="true"
+			soundVoiceOnLaunch="VOX_TRPR_GEAR_FRAG">
+
+			<!-- spawn these when exploding -->
+
+			<EffectRange radiusMeters="13.5">
+				<DamageEffect chancePercent="100" damage="500" damageType="2"  armorPenetration="0"/>
+			</EffectRange>
+			<EffectRange radiusMeters="15.0">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="5000" outerRangeTimeMSec="3000"/>
+				<DamageEffect chancePercent="80" damage="100" damageType="0"  armorPenetration="5"/>
+				<SuppressEffect amount="80"/>
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+	<!--
+
+		Project of AC130 strike.
+
+		It is going to be made using a grenade as body, opposed to the usual "rpg" where you need visual with the target.
+		The reason is that it is a plane orbiting around the AO with guns aimed directly at the target, so they don't really need the
+		ground team input.
+
+		It can be changed later if we find out that the grenade fire falls too short and we can end up doing BLU on BLU
+
+			OBJECTIVES:
+
+			- Grenade marker for the plane (discarded)
+			- RPG launcher (done)
+			- Flyby sound for the plane, needs to be rather long, probably around a minute (done; current time=2'40")
+			+ EXTRA - JTAC small chatter requesting support (done)
+			- Small chatter indicating the orders are received and shit's about to hit the fan (done)
+			- 40mm barrage (~6 shots) (done)
+			- 105mm single shot (done)*
+			- 40mm barrage (~6 shots) (done; adjust timers)**
+			- 25mm burst (2 bursts, ~25 shots) (done)
+
+		* The 105 should be pretty much the same radius of the F18 JDAM, although it would impact only "once", instead of creating multiple
+			subexplosions, to ensure we don't break the game (again), from the current 15m radius, reducing it to 11 or 10 would be enough.
+
+		** The 40mm doesn't pack that much of a punch, so it should count more as "mortar shells" than anything designed to mow structures.
+			A small damage area against buildings (~3m, it's about the same as the lethal area of a vanilla frag) and the rest (~8m) count as
+			fragmentation.
+
+
+		To be completely accurate, the 25mm should be the first to appear, used mostly to calibrate the rest of guns, but sadly,
+		the Shrapnel mechanic doesn't allow it, or we would end up with ~20 rounds of 40mm and 105mm fired at the same time,
+		so it has been placed at the end of the strike.
+
+			EXTRAS:
+
+			- Some radio chatter for the crew (doesn't matter if realistic or Hollywood)(done)
+			- Some radio chatter for the pilot (doesn't matter if realistic or Hollywood)(done)
+			- Some radio chatter for the JTAC (done)
+			- Background noise for the 40mm (done)
+			- Background noise for the 105mm (done)
+			- Background noise for the 25mm (done)
+
+			All "Background noise" should be "filtered" from the radio, so you hear it thrice:
+				1) From the radio
+				2) Delayed due distance from the plane
+				3) Impacting
+
+			So 3 sounds are needed for each gun: close, far and explosion.
+
+
+	-->
+
+
+	<Bind eqp="Airstrike AC130-105 JSOC">
+		<!--Bind-->
+
+		<to name="338_SniperRifle"/>
+		<!-- doesn't do anything, needed to avoid errors -->
+
+		<to name="IronSights"/>
+
+	</Bind>
+
+	<!--	discardWithEntityWhenEmpty="usf_discardEq" -->
+
+	<Firearm name="Airstrike AC130-105 JSOC" inventoryBinding="SupportGear1" category="rpg" unlockCost="8"
+			tooltip="@jsoc_supportAC130_name"
+			description="@jsoc_supportAC130_desc"
+			img="data/models/equipment/usf_support_ac130_ui.dds"
+			img_tooltip="data/textures/gui/tooltip/hud_tooltip_rpg.tga"
+
+
+			animationSet="bino"
+			crouchOnUse="false"
+
+		>
+		<RenderObject3D model="data/models/equipment/binoculars_esp.khm"  skipGOSSAO="true" diffuseTex="data/models/equipment/binoculars_esp.dds">
+			<Specular shininess="32" intensity="4.0"/>
+		</RenderObject3D>
+
+		<MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0"/>
+		<ConcealmentModifier add="-6"/>
+
+		<ModifiableParams
+
+			projectilesPerMagazine="1"
+
+			reloadTime="3000"
+			reloadEmptyTime="3000"
+			changeInTime="800"
+			changeOutTime="800"
+			readyTime="700"
+			guardTime="400"
+		/>
+
+		<Params
+			caliberInfoText="@jsoc_caliber_AC130_105_name"
+			operationInfoText="@firearm_operation_singleshotthrow_name"
+			ai_rangeMin="10.0"
+			ai_rangeOptimal="15.0"
+			ai_rangeMax="100.0"
+			ai_stopWhenShooting="true"
+			hasLaser="true"
+		/>
+
+		<AttackTypesProjectile>
+			<AttackType name="jsoc_jtac_requestSlow" rangeMeters="9999"/>
+		</AttackTypesProjectile>
+
+		<Projectile
+			bodyTemplate="Air Attack Marker USF"
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="ac130_egineFar_jsoc"
+			soundVoiceOnLaunch="blank"
+			soundOnSpawn="ac130_jtacRequest_jsoc"
+			soundFollow="blank"
+
+			ai_aimForCover="false"
+			ai_launchBlastRadius="3.0"
+
+			minVelocity="15.0"
+			maxVelocity="60.0"
+			acceleration="8.0"
+			mass="0.0"
+			friendlyFire="false"
+			triggerOnImpact="true"
+
+			roundsPerSecond="2.0"
+			accuracyPercent="550"
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<!-- spawn these when exploding -->
+
+			<Shrapnel projectileSource="ac130_st01_camera_usf" min="1" max="1" spreadRadius="1.0" />
+
+			<EffectRange radiusMeters="0.1">
+				<DamageEffect chancePercent="0" damage="0" damageType="0"/>
+			</EffectRange>
+
+		</Projectile>
+
+		<Sounds>
+			<!-- max 4 variants for each action -->
+
+			<Equip name="ac130_pilot_jsoc"/>
+			<!-- <Reload name="rifle_reld"/> -->
+			<!-- <ReloadEmpty name="rifle_reldempt"/> -->
+			<!-- <Fire name="type56_fire"/> -->
+			<!-- <ShellDrop name="rifle_shell_drop"/> -->
+			<Empty name="gen_empty"/>
+		</Sounds>
+	</Firearm>
+
+
+
+	<Grenade name="ac130_st01_camera_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_cctv_jsoc"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="5300"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st02_40mm_01_usf" min="1" max="1" spreadRadius="0" />
+
+
+			<EffectRange radiusMeters="0">
+				<!-- <StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/> -->
+				<ScatterEffect chancePercent="0"/>
+				<!-- <SmokeEffect durationMSec="1030" /> -->
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+
+	<Grenade name="ac130_st02_40mm_01_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_bofors1_jsoc"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="4300"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st02_40mm_02_usf" min="1" max="1" spreadRadius="1" />
+
+
+			<EffectRange radiusMeters="0">
+				<!-- <StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/> -->
+				<ScatterEffect chancePercent="0"/>
+				<!-- <SmokeEffect durationMSec="1030" /> -->
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st02_40mm_02_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="blank"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="1215"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st02_40mm_03_usf" min="1" max="1" spreadRadius="3" />
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- first actual shot-->
+
+	<Grenade name="ac130_st02_40mm_03_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="215"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st02_40mm_04_usf" min="1" max="1" spreadRadius="2" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st02_40mm_04_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="blank"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="310"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st02_40mm_05_usf" min="1" max="1" spreadRadius="4" />
+
+		</Projectile>
+	</Grenade>
+
+
+
+<!-- Second shot -->
+
+	<Grenade name="ac130_st02_40mm_05_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st02_40mm_06_usf" min="1" max="1" spreadRadius="3" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="100" damageType="2"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="6"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+<!-- Third shot -->
+
+	<Grenade name="ac130_st02_40mm_06_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st02_40mm_07_usf" min="1" max="1" spreadRadius="2" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="30"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="70"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="30" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st02_40mm_07_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="blank"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="412"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st02_40mm_08_usf" min="1" max="1" spreadRadius="3" />
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Fourth shot -->
+
+	<Grenade name="ac130_st02_40mm_08_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st02_40mm_09_usf" min="1" max="1" spreadRadius="1.5" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+<!-- Fith shot -->
+
+	<Grenade name="ac130_st02_40mm_09_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st02_40mm_10_usf" min="1" max="1" spreadRadius="2" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="100" damageType="2"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="6"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Sixth shot -->
+
+	<Grenade name="ac130_st02_40mm_10_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st03_105mm_01_usf" min="1" max="1" spreadRadius="2" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- 105MM MAIN GUN FIRST SHOT -->
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st03_105mm_01_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_105Gunner2_jsoc"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="350"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st03_105mm_02_usf" min="1" max="1" spreadRadius="2" />
+
+		</Projectile>
+	</Grenade>
+
+
+<!--105 fire-->
+
+	<Grenade name="ac130_st03_105mm_02_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="ac130_105Inco_jsoc"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="1100"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="explosion_paveway3_esp"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st04_40mm_01_usf" min="1" max="1" spreadRadius="0" />
+
+
+			<EffectRange radiusMeters="5.4">
+				<DamageEffect chancePercent="100" damage="1100" damageType="2" armorPenetration="400"/>
+				<SuppressEffect amount="50"/>
+				<SmokeEffect durationMSec="1900" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="6">
+				<StunEffect chancePercent="50" innerRangeTimeMSec="1000" outerRangeTimeMSec="400"/>
+				<DamageEffect chancePercent="90" damage="80" damageType="1"/>
+				<ScatterEffect chancePercent="100"/>
+				<SuppressEffect amount="60"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="8">
+				<StunEffect chancePercent="50" innerRangeTimeMSec="1000" outerRangeTimeMSec="400"/>
+				<DamageEffect chancePercent="75" damage="60" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100"/>
+				<SuppressEffect amount="60"/>
+			</EffectRange>
+
+		</Projectile>
+	</Grenade>
+
+
+
+<!-- SECOND 40MM BARRAGE -->
+
+	<Grenade name="ac130_st04_40mm_01_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_bofors1_jsoc"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="4300"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st04_40mm_02_usf" min="1" max="1" spreadRadius="3" />
+
+
+			<EffectRange radiusMeters="0">
+				<!-- <StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/> -->
+				<ScatterEffect chancePercent="0"/>
+				<!-- <SmokeEffect durationMSec="1030" /> -->
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st04_40mm_02_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="blank"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="1215"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st04_40mm_03_usf" min="1" max="1" spreadRadius="0" />
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- first actual shot-->
+
+	<Grenade name="ac130_st04_40mm_03_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="215"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st04_40mm_04_usf" min="1" max="1" spreadRadius="2" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st04_40mm_04_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="blank"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="310"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st04_40mm_05_usf" min="1" max="1" spreadRadius="3" />
+
+		</Projectile>
+	</Grenade>
+
+
+
+<!-- Second shot -->
+
+	<Grenade name="ac130_st04_40mm_05_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st04_40mm_06_usf" min="1" max="1" spreadRadius="2.3" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+<!-- Third shot -->
+
+	<Grenade name="ac130_st04_40mm_06_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st04_40mm_07_usf" min="1" max="1" spreadRadius="1" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st04_40mm_07_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="blank"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="412"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st04_40mm_08_usf" min="1" max="1" spreadRadius="3" />
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Fourth shot -->
+
+	<Grenade name="ac130_st04_40mm_08_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st04_40mm_09_usf" min="1" max="1" spreadRadius="1" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+<!-- Fith shot -->
+
+	<Grenade name="ac130_st04_40mm_09_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st04_40mm_10_usf" min="1" max="1" spreadRadius="2" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Sixth shot -->
+
+	<Grenade name="ac130_st04_40mm_10_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="ac130_boforsInco_jsoc"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st05_105mm_01_usf" min="1" max="1" spreadRadius="1.5" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- 105MM MAIN GUN SECOND SHOT -->
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st05_105mm_01_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_105Rdy_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_105Gunner2_jsoc"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="350"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st05_105mm_02_usf" min="1" max="1" spreadRadius="3" />
+
+		</Projectile>
+	</Grenade>
+
+
+<!--105 fire-->
+
+	<Grenade name="ac130_st05_105mm_02_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="ac130_105Inco_jsoc"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="1100"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="explosion_paveway3_esp"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st06_40mm_01_usf" min="1" max="1" spreadRadius="3" />
+
+
+			<EffectRange radiusMeters="5.4">
+				<DamageEffect chancePercent="100" damage="1100" damageType="2" armorPenetration="400"/>
+				<SuppressEffect amount="50"/>
+				<SmokeEffect durationMSec="1900" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="6">
+				<StunEffect chancePercent="50" innerRangeTimeMSec="1000" outerRangeTimeMSec="400"/>
+				<DamageEffect chancePercent="90" damage="80" damageType="1"/>
+				<ScatterEffect chancePercent="100"/>
+				<SuppressEffect amount="60"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="8">
+				<StunEffect chancePercent="50" innerRangeTimeMSec="1000" outerRangeTimeMSec="400"/>
+				<DamageEffect chancePercent="75" damage="60" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100"/>
+				<SuppressEffect amount="60"/>
+			</EffectRange>
+
+		</Projectile>
+	</Grenade>
+
+
+	<Grenade name="ac130_st06_40mm_01_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_bofors1_jsoc"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="4300"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st06_40mm_02_usf" min="1" max="1" spreadRadius="3" />
+
+
+			<EffectRange radiusMeters="0">
+				<!-- <StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/> -->
+				<ScatterEffect chancePercent="0"/>
+				<!-- <SmokeEffect durationMSec="1030" /> -->
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st06_40mm_02_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="blank"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="1215"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st06_40mm_03_usf" min="1" max="1" spreadRadius="0" />
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- first actual shot-->
+
+	<Grenade name="ac130_st06_40mm_03_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="215"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st06_40mm_04_usf" min="1" max="1" spreadRadius="2" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st06_40mm_04_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="blank"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="310"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st06_40mm_05_usf" min="1" max="1" spreadRadius="3" />
+
+		</Projectile>
+	</Grenade>
+
+
+
+<!-- Second shot -->
+
+	<Grenade name="ac130_st06_40mm_05_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st06_40mm_06_usf" min="1" max="1" spreadRadius="3" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+<!-- Third shot -->
+
+	<Grenade name="ac130_st06_40mm_06_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st06_40mm_07_usf" min="1" max="1" spreadRadius="0" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st06_40mm_07_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="blank"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="412"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st06_40mm_08_usf" min="1" max="1" spreadRadius="4" />
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Fourth shot -->
+
+	<Grenade name="ac130_st06_40mm_08_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st06_40mm_09_usf" min="1" max="1" spreadRadius="2" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+<!-- Fith shot -->
+
+	<Grenade name="ac130_st06_40mm_09_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_boforsInco_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st06_40mm_10_usf" min="1" max="1" spreadRadius="3" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- Sixth shot -->
+
+	<Grenade name="ac130_st06_40mm_10_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="ac130_boforsInco_jsoc"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="40mmExpl_usf"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st07_105mm_01_usf" min="1" max="1" spreadRadius="3" />
+
+
+			<EffectRange radiusMeters="0.8">
+				<DamageEffect chancePercent="100" damage="150" damageType="2" armorPenetration="100"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="1.2">
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="75"/>
+				<ScatterEffect chancePercent="100" armorPenetration="7"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="2.5">
+				<DamageEffect chancePercent="75" damage="75" damageType="0" armorPenetration="60"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" armorPenetration="0"/>
+				<SmokeEffect durationMSec="300" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="4">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="750"/>
+				<DamageEffect chancePercent="75" damage="40" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100" rangeMeters="3" />
+			</EffectRange>
+
+
+		</Projectile>
+	</Grenade>
+
+
+<!-- 105MM MAIN GUN THIRD SHOT -->
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st07_105mm_01_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_105Rdy_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_105Gunner2_jsoc"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="350"
+			noWarningVoiceline="true"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st07_105mm_02_usf" min="1" max="1" spreadRadius="5" />
+
+		</Projectile>
+	</Grenade>
+
+
+<!--105 fire-->
+
+	<Grenade name="ac130_st07_105mm_02_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundHitFloor="blank"
+			soundFollow="ac130_105Inco_jsoc"
+			soundExplosion="ac130_boforsImpact_jsoc"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="1100"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+			<FX
+				particles="explosion_paveway3_esp"
+				entity1="ExplosionLight"
+				entity2="scorch_mark_large"
+				randRotation1="true"
+				deleteAfterMS3="20000"
+			/>
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st08_vulcan_01_usf" min="1" max="1" spreadRadius="3" />
+
+
+			<EffectRange radiusMeters="5.4">
+				<DamageEffect chancePercent="100" damage="1100" damageType="2" armorPenetration="400"/>
+				<SuppressEffect amount="50"/>
+				<SmokeEffect durationMSec="1900" />
+			</EffectRange>
+
+			<EffectRange radiusMeters="6">
+				<StunEffect chancePercent="50" innerRangeTimeMSec="1000" outerRangeTimeMSec="400"/>
+				<DamageEffect chancePercent="90" damage="80" damageType="1"/>
+				<ScatterEffect chancePercent="100"/>
+				<SuppressEffect amount="60"/>
+			</EffectRange>
+
+			<EffectRange radiusMeters="8">
+				<StunEffect chancePercent="50" innerRangeTimeMSec="1000" outerRangeTimeMSec="400"/>
+				<DamageEffect chancePercent="75" damage="60" damageType="0" armorPenetration="5"/>
+				<ScatterEffect chancePercent="100"/>
+				<SuppressEffect amount="60"/>
+			</EffectRange>
+
+		</Projectile>
+	</Grenade>
+
+<!-- VULCAN 25MM BARRAGE -->
+
+<!-- Does nothing, just there to correctly time the 40mm sounds -->
+	<Grenade name="ac130_st08_vulcan_01_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundOnSpawn="ac130_cctvTracking_jsoc"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			soundExplosion="ac130_secondary_jsoc"
+			friendlyFire="false"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="715"
+
+			physicsDetonationForce="0"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st08_vulcan_02_usf" min="1" max="1" spreadRadius="3" />
+
+		</Projectile>
+	</Grenade>
+
+
+	<Grenade name="ac130_st08_vulcan_02_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="a10_brrrrt_delayed_usf"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="2900"
+
+			physicsDetonationForce="10"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+
+			<Shrapnel projectileSource="ac130_st08_vulcan_03_usf" min="8" max="15" spreadRadius="6" />
+
+
+			<EffectRange radiusMeters="2.0">
+				<!-- <StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/> -->
+				<ScatterEffect chancePercent="0"/>
+				<SuppressEffect amount="30"/>
+				<!-- <SmokeEffect durationMSec="1030" /> -->
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+	<Grenade name="ac130_st08_vulcan_03_usf" inventoryBinding="UtilityPouch" 	animationSet="grenade">
+
+		<Projectile
+			bodyTemplate="InvisibleProjectile"
+			pathIconTexture="data/textures/gui/contextual/pathicon_stinger_active.tga"
+
+			trailParticles=""
+			lightTemplate=""
+
+			soundExplosion="blank"
+			soundHitFloor="blank"
+			soundFollow="blank"
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="1100"
+
+			physicsDetonationForce="10"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+			noWarningVoiceline="true"
+			>
+
+
+			<!-- spawn these when exploding -->
+			<Shrapnel projectileSource="ac130_st08_vulcan_04_usf" min="8" max="10" spreadRadius="0" />
+
+
+			<EffectRange radiusMeters="2.0">
+				<!-- <StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/> -->
+				<ScatterEffect chancePercent="0"/>
+				<SuppressEffect amount="30"/>
+				<!-- <SmokeEffect durationMSec="1030" /> -->
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+
+	<Grenade name="ac130_st08_vulcan_04_usf" inventoryBinding="UtilityPouch"
+			animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="MolotovShrapnel"
+
+			friendlyFire="true"
+			triggerOnImpact="true"
+
+			physicsDetonationForce="10"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+
+			soundExplosion="a10_ricochet_usf"
+			soundHitFloor="blank"
+			noWarningVoiceline="true"
+		>
+
+			<FX
+				particles="Gau8_usf"
+				randRotation1="true"
+			/>
+
+			<Shrapnel projectileSource="ac130_st08_vulcan_05_usf" min="1" max="1" spreadRadius="1.5" />
+
+			<EffectRange radiusMeters="0.5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="100" damageType="2" armorPenetration="70"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+			<EffectRange radiusMeters="1.2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="70"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+			<EffectRange radiusMeters="5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="800" outerRangeTimeMSec="500"/>
+				<ScatterEffect chancePercent="100" rangeMeters="5" armorPenetration="0"/>
+				<SuppressEffect amount="45"/>
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+
+		<Grenade name="ac130_st08_vulcan_05_usf" inventoryBinding="UtilityPouch"
+			animationSet="grenade"
+		>
+
+		<Projectile
+			bodyTemplate="MolotovShrapnel"
+
+			friendlyFire="true"
+			triggerOnImpact="false"
+			triggerTimeAfterTargetHitMsec="2700"
+
+			physicsDetonationForce="10"
+			audibleLaunchSoundRadius="0"
+			audibleDetonationSoundRadius="0"
+
+			soundExplosion="a10_ricochet_usf"
+			soundHitFloor="blank"
+			noWarningVoiceline="true"
+		>
+
+			<FX
+				particles="Gau8_usf"
+				randRotation1="true"
+			/>
+
+			<EffectRange radiusMeters="0.5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="100" damageType="2" armorPenetration="70"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+			<EffectRange radiusMeters="1.2">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="1500" outerRangeTimeMSec="1500"/>
+				<DamageEffect chancePercent="100" damage="100" damageType="1" armorPenetration="70"/>
+				<ScatterEffect chancePercent="100" armorPenetration="3"/>
+			</EffectRange>
+			<EffectRange radiusMeters="5">
+				<StunEffect chancePercent="100" innerRangeTimeMSec="800" outerRangeTimeMSec="500"/>
+				<ScatterEffect chancePercent="100" rangeMeters="5" armorPenetration="0"/>
+				<SuppressEffect amount="45"/>
+			</EffectRange>
+		</Projectile>
+	</Grenade>
+</Equipment>
